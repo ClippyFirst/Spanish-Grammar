@@ -79,3 +79,29 @@ For each mapping, the next pass must read the complete canonical article and cor
 - [PCIC — Pronunciación A1–A2 inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm): detailed phonetic/prosodic descriptors.
 
 **Status:** top-level structural mapping complete; descriptor-level and claim-level audit remains open. No article bodies changed.
+
+
+## 9. Source-level spot check — pronunciation, prosody and communicative functions
+
+The following live article bodies were inspected on the audit branch:
+
+| Article | Observed content | PCIC implication |
+|---|---|---|
+| `fundamentals/alphabet-pronunciation.mdx` (3,746 chars) | Five-vowel system, selected consonant contrasts, j/g, c/z/s, r/rr, ll/y, h, regional seseo/distinción and yeísmo, plus a short stress section. | Useful orientation page, but not a full phoneme/allophone inventory or systematic articulation-basis description. |
+| `fundamentals/reading-rules.mdx` (2,942 chars) | Orthographic reading rules for c/g/q, r/rr, y/ll, b/v and x; some spelling-to-sound correspondences. | Complements the alphabet article; does not substitute for allophony, syllable phonology or prosody. |
+| `spelling/diphthongs-hiatus.mdx` (2,646 chars) | Open/closed vowels, diphthongs, triphthongs, hiatus, syllable division and written accent interaction. | A real owner for syllable structure and vowel sequences; still check stress assignment and resyllabification in connected speech. |
+| `spelling/stress-and-accents-review.mdx` (2,845 chars) | A quick review of stress classes, diacritic tilde, diphthongs/hiatus and common traps. | Explicitly a review aid, not the primary comprehensive account; use `spelling/accent-marks.mdx` as the canonical orthographic owner. |
+| `sentence-structure/questions.mdx` (4,362 chars) | Polar/wh questions, qué/cuál, direct/indirect questions, echo questions, politeness and tag questions. | Provides some question-related intonation context, but a dedicated intonation inventory remains unproven. |
+| `sentence-structure/modality-speech-acts.mdx` (4,981 chars) | Epistemic/deontic modality, volition, imperative/exhortation, politeness, mitigation, speaker stance and information source. | Strong functional material for opinions, attitudes and influencing interlocutors; still needs PCIC function-to-exponent mapping and interactional examples. |
+| `sentence-structure/interjections.mdx` (3,722 chars) | Interjection classes, contrast with exclamative clauses and discourse markers, punctuation, register and variation. | Useful interactional coverage; not equivalent to a systematic discourse-marker, turn-taking or repair inventory. |
+| `sentence-structure/reported-speech.mdx` (3,590 chars) | Reported statements, questions and directives; tense reference, deixis and Ukrainian contrast. | Supports discourse interpretation and reporting functions; does not close the full PCIC pragmatic-strategy inventory. |
+
+### Refined dispositions
+
+- **Syllable and stress:** there is more than a bare alphabet overview: diphthongs/hiatus and orthographic accent rules have dedicated articles. However, the PCIC distinction between written accentuation, phonological stress and prosodic phrasing must remain explicit. Syllabification in citation forms is not proof of resyllabification in connected speech.
+- **Intonation:** questions and speech-act articles provide partial/embedded evidence. No inspected page establishes a systematic map of melodic-unit segmentation, declarative/interrogative/exclamative contours, list intonation, vocative contours and intonation by illocutionary force.
+- **Rhythm, pauses and timing:** no dedicated owner was identified in the 208-article inventory. Keep this as a likely in-scope gap candidate until a complete body/path search rules out distributed coverage.
+- **Phonemes and variants:** the alphabet and reading-rules articles cover selected contrasts and regional variants, but not yet a complete phoneme/allophone inventory with environments and variation.
+- **Functions/pragmatics:** modality/speech acts, questions, reported speech and interjections are real content, not merely catalog placeholders. The unresolved work is to map the PCIC function/strategy descriptors to exact sections, contexts, exponents and register labels rather than to add duplicate overview pages.
+
+**No Spanish article body was changed.** These are source-level audit refinements, not final closure or missing-topic declarations.

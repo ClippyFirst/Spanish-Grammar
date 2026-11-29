@@ -135,3 +135,8 @@ The repository may be described as **broadly structured** based on its 208 artic
 - [CEFR Companion Volume](https://www.coe.int/en/web/common-european-framework-reference-languages)
 - [Historical topic coverage matrix](../../roadmap/TOPICS-COVERAGE-MATRIX-2026.md)
 - [Comprehensive competency audit](./COMPREHENSIVE-COMPETENCY-AUDIT-2026-10-18.md)
+
+
+## 8. Detailed heading-level map
+
+The companion [PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md](./PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md) now maps all 15 PCIC grammar headings, five pronunciation/prosody headings, four orthography headings, six function groups and three pragmatic-strategy groups to candidate canonical article families. It distinguishes strong structural homes from partial phrase-level, prosodic and pragmatic coverage. This companion is a heading-level map only; exact descriptor-to-section reconciliation and claim-level source review remain open.

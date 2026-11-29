@@ -105,3 +105,10 @@ The inspected pages `modality-speech-acts.mdx`, `discourse-fillers.mdx` and `int
 ## 9. Exact-main CI interpretation
 
 The latest accessible workflow on baseline SHA `774c5133fc0297a9e885e95144b237ce875e519a` failed at `actions/configure-pages` because GitHub returned 404 for the Pages site. `npm ci` and `npm run qa` were skipped. No grammar QA conclusion can be drawn from that run. The next technical verification must run `npm run qa` independently of the Pages deployment configuration and record its exact SHA/result.
+
+
+## 10. PCIC inventory crosswalk
+
+A first-pass crosswalk for all 13 PCIC inventory areas is now recorded in [PCIC-INVENTORY-CROSSWALK-2026-11-29.md](./PCIC-INVENTORY-CROSSWALK-2026-11-29.md). It separates the five components (grammatical, pragmatic-discursive, notional, cultural and learning) and prevents the common mistake of treating all 13 PCIC sections as grammar topics.
+
+The key domain-level finding is that grammar and orthography have strong structural homes, while pronunciation/prosody, functions and pragmatic tactics/strategies are distributed and not yet proven complete. The inspected pronunciation articles cover alphabet/selected phonemes and a short stress treatment, but do not visibly establish systematic coverage of intonation, syllable structure, rhythm, pauses and phrase-level prosody. Genres, notional, cultural and learning inventories are recorded as adjacent or out-of-core scope pending an explicit product-scope decision.

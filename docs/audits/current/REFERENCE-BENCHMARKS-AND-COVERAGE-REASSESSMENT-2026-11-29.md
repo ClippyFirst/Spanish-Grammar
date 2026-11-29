@@ -1,0 +1,65 @@
+# Reference benchmarks and coverage reassessment — 2026-11-29
+
+**Repository:** `ClippyFirst/Spanish-Grammar`  
+**Baseline branch:** `main`  
+**Baseline commit:** `774c5133fc0297a9e885e95144b237ce875e519a`  
+**Audit work branch:** `audit/coverage-benchmark-2026-11-29`  
+**Status:** initial evidence register and reassessment checkpoint; **not** a completion certificate.
+
+## 1. Governing reference
+
+### Primary benchmark
+- Instituto Cervantes, **Plan Curricular del Instituto Cervantes (PCIC)**: https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/default.htm
+- PCIC introduction and level/inventory design: https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/introduccion.htm
+- PCIC pronunciation/prosody inventory: https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm
+
+PCIC is a benchmark, not a requirement to create one page for every inventory bullet. Reconcile its grammatical forms, functions, meanings, pronunciation/prosody, orthography and pragmatic/discourse dimensions with canonical pages and embedded sections. Keep out-of-scope inventories explicitly marked rather than silently counted as covered.
+
+### Supporting framework
+- Council of Europe, **CEFR Companion Volume (2020)**: https://www.coe.int/en/web/common-european-framework-reference-languages
+- RAE/ASALE, *Nueva gramática de la lengua española* (NGLE), *Glosario de términos gramaticales* (GTG), *Diccionario panhispánico de dudas* (DPD), and *Ortografía de la lengua española* for claim-level source review.
+- Corpus evidence is for attestation, distribution and contextual naturalness; it must not be used as a substitute for grammatical analysis or normative authority.
+
+## 2. Existing repository evidence
+
+- Current main contains 208 canonical Spanish MDX articles (inventory count; re-count before any later release decision).
+- `docs/roadmap/TOPICS-COVERAGE-MATRIX-2026.md` reconciles a historical 323-item checklist to 208 canonical pages. It explicitly describes itself as a structural mapping, not a claim-level fact-check.
+- `docs/audits/current/COMPREHENSIVE-COMPETENCY-AUDIT-2026-10-18.md` defines 24 competencies. It judges the topic map sufficient as a foundation, while source verification, regional precision, Ukrainian editing, examples and browser QA remain incomplete.
+- The historical regional matrix is a framework; country-/community-level cells must not be treated as verified merely because regions are listed.
+- No open pull requests were returned in the live repository check on 2026-11-29.
+
+## 3. Required audit distinctions
+
+For every PCIC requirement, record:
+1. canonical page/section;
+2. disposition: `covered`, `embedded`, `partial`, `missing`, `out-of-scope`, or `needs-research`;
+3. whether the mapping is structural only or content-reviewed;
+4. source locator for high-risk claims;
+5. relevant variety, register, medium and geographic scope;
+6. Ukrainian contrast status and whether any learner-error claim is empirically supported.
+
+Do not equate a canonical URL, frontmatter source link, green CI, or a checklist mapping with verified grammar.
+
+## 4. First-pass priorities
+
+1. Build a fresh PCIC-to-canonical crosswalk from the live PCIC inventories; preserve PCIC's distinction between form, meaning, function and level of systematic treatment.
+2. Audit high-risk grammar: articles/determiners, clitics and `se`, tense/aspect contrasts, subjunctive selection, preposition government, personal `a`, conditionals and agreement.
+3. Audit varieties at the level warranted by the claim: Spain, named Latin American regions/countries and specific speech communities; avoid continent-wide shortcuts.
+4. Check pronunciation/prosody separately from spelling; determine whether each PCIC pronunciation inventory item has a usable explanation or a documented scope exclusion.
+5. Inspect examples and Ukrainian translations individually in priority topics; distinguish attested learner errors from plausible transfer risks.
+6. Keep technical QA, browser/accessibility QA and linguistic verification as separate gates.
+
+## 5. CI snapshot and limitation
+
+The latest accessible Pages workflow on the baseline SHA failed at `actions/configure-pages` with “Get Pages site failed” / 404 before `npm ci` or `npm run qa` ran. This is a Pages configuration/availability blocker, **not** evidence of a grammar-content failure and not a QA pass. Re-run the repository QA independently once the audit branch has a runnable environment; verify the exact SHA.
+
+## 6. Completion rule
+
+Do not call this repository grammar-complete until every in-scope benchmark requirement has a canonical disposition, high-risk claims have precise source review, examples/translations and variation labels have been checked, and the technical and user-facing release gates have separate evidence.
+
+## 7. Audit references
+
+- [PCIC](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/default.htm)
+- [CEFR Companion Volume](https://www.coe.int/en/web/common-european-framework-reference-languages)
+- [Current competency audit](../current/COMPREHENSIVE-COMPETENCY-AUDIT-2026-10-18.md)
+- [Master execution plan and handoff](../current/MASTER-EXECUTION-PLAN-AND-CHAT-HANDOFF.md)

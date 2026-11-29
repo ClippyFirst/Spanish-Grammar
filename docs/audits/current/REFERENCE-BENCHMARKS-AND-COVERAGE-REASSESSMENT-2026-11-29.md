@@ -112,3 +112,8 @@ The latest accessible workflow on baseline SHA `774c5133fc0297a9e885e95144b237ce
 A first-pass crosswalk for all 13 PCIC inventory areas is now recorded in [PCIC-INVENTORY-CROSSWALK-2026-11-29.md](./PCIC-INVENTORY-CROSSWALK-2026-11-29.md). It separates the five components (grammatical, pragmatic-discursive, notional, cultural and learning) and prevents the common mistake of treating all 13 PCIC sections as grammar topics.
 
 The key domain-level finding is that grammar and orthography have strong structural homes, while pronunciation/prosody, functions and pragmatic tactics/strategies are distributed and not yet proven complete. The inspected pronunciation articles cover alphabet/selected phonemes and a short stress treatment, but do not visibly establish systematic coverage of intonation, syllable structure, rhythm, pauses and phrase-level prosody. Genres, notional, cultural and learning inventories are recorded as adjacent or out-of-core scope pending an explicit product-scope decision.
+
+
+## 11. Detailed PCIC heading-level map
+
+The companion [PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md](./PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md) now maps all 15 grammar headings, five pronunciation/prosody headings, four orthography headings, six functions groups and three pragmatic-strategy headings to candidate canonical article families. The map explicitly marks phrase-level syntax, rhythm/pauses, abbreviations/acronyms and interactional pragmatics as partial or candidate gaps requiring article-body verification. This remains structural evidence, not a claim-level completion certificate.

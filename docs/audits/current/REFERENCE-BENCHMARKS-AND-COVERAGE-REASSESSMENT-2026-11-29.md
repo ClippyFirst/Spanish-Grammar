@@ -117,3 +117,14 @@ The key domain-level finding is that grammar and orthography have strong structu
 ## 11. Detailed PCIC heading-level map
 
 The companion [PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md](./PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md) now maps all 15 grammar headings, five pronunciation/prosody headings, four orthography headings, six functions groups and three pragmatic-strategy headings to candidate canonical article families. The map explicitly marks phrase-level syntax, rhythm/pauses, abbreviations/acronyms and interactional pragmatics as partial or candidate gaps requiring article-body verification. This remains structural evidence, not a claim-level completion certificate.
+
+
+### Source-level spot-check update — pronunciation/prosody and functions
+
+A focused read of eight source pages refined the earlier domain-level assessment. The repository has dedicated content for diphthongs/triphthongs/hiatus and syllable division, so the syllable domain is not simply absent. Questions also include intonation-related material, while modality/speech acts and interjections cover real communicative functions, mitigation, register and variation. These are partial/embedded homes rather than proof of complete PCIC coverage.
+
+The likely outstanding prosodic weakness is now more specifically **systematic intonation and connected-speech prosody**: melodic-unit segmentation, contour inventories by sentence type and illocutionary force, rhythm, pauses, timing, speech rate and resyllabification in connected speech. No dedicated rhythm/pause/timing owner was identified in the current 208-page inventory. The alphabet article's brief stress section and the stress-review page must not be confused with the full phonological/prosodic system.
+
+The article-level review also confirms useful coverage of epistemic/deontic modality, volition, directives, politeness, mitigation and stance; reported speech covers tense reference, deixis, indirect questions and directives. The next PCIC pass should map each descriptor to exact article sections and examples rather than creating duplicate general pages.
+
+See the companion detailed map, section 9, for page lengths, observed headings and per-domain dispositions. No article body was changed.

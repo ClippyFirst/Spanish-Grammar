@@ -63,3 +63,45 @@ Do not call this repository grammar-complete until every in-scope benchmark requ
 - [CEFR Companion Volume](https://www.coe.int/en/web/common-european-framework-reference-languages)
 - [Current competency audit](../current/COMPREHENSIVE-COMPETENCY-AUDIT-2026-10-18.md)
 - [Master execution plan and handoff](../current/MASTER-EXECUTION-PLAN-AND-CHAT-HANDOFF.md)
+
+
+## 8. Live content inventory and preliminary PCIC domain observations
+
+A fresh recursive tree count on baseline main confirms **208 MDX articles across 17 categories**:
+
+| Category | MDX articles |
+|---|---:|
+| adjectives | 11 |
+| adverbs | 5 |
+| articles | 6 |
+| conjunctions | 6 |
+| fundamentals | 10 |
+| micro-constructions | 4 |
+| moods | 14 |
+| nouns | 8 |
+| periphrases | 7 |
+| prepositions | 11 |
+| pronouns | 18 |
+| regional | 13 |
+| sentence-structure | 36 |
+| spelling | 11 |
+| tenses | 14 |
+| verbs | 27 |
+| word-formation | 7 |
+| **Total** | **208** |
+
+This distribution shows a broad grammatical backbone. It is not itself a coverage score: a category with fewer pages may still be complete through deep articles, while a large category may contain gaps.
+
+### Preliminary PCIC crosswalk hypotheses (not yet closed)
+
+- **Grammar inventory:** strong visible homes across nouns, articles, adjectives, pronouns, verbs, moods, tenses, prepositions, conjunctions, sentence structure and micro-constructions.
+- **Orthography:** explicit spelling category; needs a requirement-level crosswalk, including punctuation and accentuation.
+- **Pronunciation/prosody:** the inspected `alphabet-pronunciation.mdx` covers vowels, selected consonants, regional realizations and a short stress section. The visible article structure does not itself establish full coverage of syllabification, intonation contours, phrase-level prosody, rhythm and connected-speech processes. These remain targeted audit questions, not yet confirmed missing topics.
+- **Functions/pragmatics/discourse:** there are useful homes for modality/speech acts, discourse connectors, fillers, interjections and questions. The PCIC functional and pragmatic inventories still need an explicit mapping; do not count a related article as full coverage without checking each function and its linguistic realization.
+- **Genres and learning strategies:** these are broader PCIC inventories, not automatically mandatory grammar-reference content. Record them as adjacent/out-of-scope unless the product scope explicitly includes them.
+
+The inspected pages `modality-speech-acts.mdx`, `discourse-fillers.mdx` and `interjections.mdx` provide promising functional/discourse coverage, but their presence does not close the PCIC inventory.
+
+## 9. Exact-main CI interpretation
+
+The latest accessible workflow on baseline SHA `774c5133fc0297a9e885e95144b237ce875e519a` failed at `actions/configure-pages` because GitHub returned 404 for the Pages site. `npm ci` and `npm run qa` were skipped. No grammar QA conclusion can be drawn from that run. The next technical verification must run `npm run qa` independently of the Pages deployment configuration and record its exact SHA/result.

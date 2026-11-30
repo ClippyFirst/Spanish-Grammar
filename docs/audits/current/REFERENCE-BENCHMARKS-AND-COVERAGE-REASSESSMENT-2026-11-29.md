@@ -180,3 +180,17 @@ The Spanish audit now includes a full body-level sweep of all 208 MDX articles u
 The refined disposition is: rhythm/pauses/timing = **strong likely in-scope gap candidate**; connected-speech resyllabification = **unproven / likely partial**; intonation = **partial/distributed**; syllable division, vowel sequences and lexical/written stress = **real but bounded coverage**; phoneme/allophone variation = **partial/distributed**. Regional phonetic pages and isolated stress examples do not constitute a complete phonological/prosodic curriculum.
 
 No content files were changed. Before creating a new article, the next audit step is a descriptor-to-claim map against the official PCIC progression, including examples, learner operations and CEFR levels. This remains an evidence-based gap candidate, not an unapproved content implementation.
+
+
+## 15. PCIC descriptor progression confirms prosody as an A1–C2 curriculum
+
+The official PCIC inventories for A1–A2, B1–B2 and C1–C2 were re-opened and compared heading by heading. This makes an important correction to the prioritization: **rhythm, pauses and the phonological group are explicitly present already at A1–A2**, not only at advanced levels. B1–B2 adds pause–syntax/information correspondence and tempo; C1–C2 adds paralinguistic pauses and adaptation of rhythm/tempo to discourse structures.
+
+The descriptor-to-claim matrix is now recorded in section 10.4 of PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md. It distinguishes five PCIC headings: articulatory base, intonation, syllable/stress, rhythm/pauses/time, and phonemes/variants. Repository evidence is classified as follows:
+- Articulatory base: partial/distributed.
+- Intonation: partial/distributed; grammatical/pragmatic contexts exist, but no systematic melodic-unit/contour curriculum.
+- Syllable/stress: real but bounded coverage; syllabification and written/lexical stress exist, but connected-speech resyllabification and phrase-level stress remain unproven.
+- Rhythm/pauses/time: strong likely in-scope gap beginning at A1–A2; no substantive article-level owner found.
+- Phonemes/variants: partial/distributed, with selected sounds and regional contrasts but no complete allophone inventory.
+
+This is a sharper implementation priority than a generic “pronunciation article” proposal. Any new work should be staged by PCIC level and include perception/production tasks, not merely descriptive notes. No Spanish article body or frontmatter was changed; implementation still requires a scoped decision.

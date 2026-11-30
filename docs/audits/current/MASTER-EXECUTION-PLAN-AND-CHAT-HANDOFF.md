@@ -1131,6 +1131,23 @@ This checkpoint adds the latest French reverse-content comparison. It does not a
 - PR #14 (Portuguese), #5 (French) and #32 (Spanish) remain open, draft and unmerged.
 
 
+## 2026-11-30 continuation checkpoint — PCIC prosody guide and exact-head QA
+
+### Spanish-Grammar — bounded rhythm/pause guide created
+
+- The previously bounded PCIC §4.1–4.2 gap has now been addressed in a separate dependent draft PR: [PR #33 — Add draft guide to Spanish rhythm, pauses and tempo](https://github.com/ClippyFirst/Spanish-Grammar/pull/33).
+- Adds `src/content/es/fundamentals/rhythm-pauses-timing.mdx` and links it from the existing alphabet/pronunciation overview. The page follows the PCIC progression across A1–A2, B1–B2 and C1–C2: rhythm perception/production, pause types, `grupo fónico`, pause–syntax/information-structure alignment, tempo, and paralinguistic/discourse-sensitive pauses.
+- The page remains explicitly `draft`; no taxonomy, canonical IDs or route architecture was added. Connected-speech resyllabification/linking remains a separate follow-up candidate and is not silently bundled into this guide.
+- PR #33 exact HEAD `da259725448ba0bda33716e13d8226097eb47c14` passed the full GitHub Actions QA workflow: run [46453004188](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46453004188). This is a successful build/QA signal, not specialist linguistic sign-off.
+- PR #32 remains the separate structural PCIC crosswalk/audit PR; exact HEAD `bcde9089199133b79768327d26803f01f3219b8c` passed QA run [46397336827](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46397336827).
+
+### Current Spanish PR state
+
+- PR #32 — audit/crosswalk, open/draft/unmerged, QA green on exact HEAD.
+- PR #33 — bounded draft guide, open/draft/unmerged, QA green on exact HEAD.
+- Neither PR is merged. The article remains draft; review the source alignment, examples and rendered navigation before any publication-status change.
+
+
 ## 2026-11-30 content implementation checkpoint — rhythm, pauses and tempo
 
 This checkpoint supersedes the earlier instruction to wait for separate approval before creating the bounded PCIC prosody page. The user has approved proceeding with the outstanding work.
@@ -1142,4 +1159,3 @@ This checkpoint supersedes the earlier instruction to wait for separate approval
 - This handoff-only commit advances the PR #33 head. Recheck QA for the exact resulting SHA before describing the new tip as green.
 
 **Next concrete action:** continue the PCIC descriptor map outside the rhythm/pause page. First verify whether connected-speech resyllabification/linking (PCIC 3.1.2 and 5.3) is already covered by any current owner; if not, define its scope separately and distinguish phonetic resyllabification from orthographic syllabification and vowel coalescence. Do not silently fold it into the rhythm article. Keep article status at `draft` until claims, examples, translations and variety labels have been reviewed.
-

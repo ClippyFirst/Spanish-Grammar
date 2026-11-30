@@ -156,3 +156,18 @@ No Spanish article body or frontmatter was changed. This is a more specific audi
 A recursive audit-branch tree check found no dedicated article path for prosody, intonation, phonetics, phonology or rhythm. A targeted read of discourse fillers/connectors, questions, question formation, tag questions, word order and interjections found adjacent communicative material but no systematic melodic-contour, pause, tempo or phonological-group instruction. The tag-question page does discuss how intonation/context changes pragmatic force (confirmation, surprise, reproach, insistence), but does not teach contour shapes or perception/production.
 
 This strengthens the conclusion that rhythm/pauses/timing is a likely in-scope gap candidate and that intonation remains partial/distributed. It is not yet a final missing-topic declaration: a broad body-level search across all 208 MDX files remains necessary before creating any new article.
+
+
+## 13. Full-tree prosody search — 208 Spanish MDX articles
+
+A recursive tree check confirmed 208 articles under `src/content/es/`. A broad body-level search across all 208 files found no dedicated or sufficiently explicit treatment of rhythm, pause types, timing/speech rate, phonological groups or connected-speech resyllabification. The search included Spanish/English terms for rhythm, pauses, tempo, speech rate, phonological/prosodic groups, resyllabification, connected speech, intonation contours, lexical stress, syllabification and prosody.
+
+The result refines, rather than erases, the earlier partial-coverage findings:
+- `diphthongs-hiatus.mdx` genuinely covers syllable division, diphthongs, triphthongs and hiatus.
+- `accent-marks.mdx` and `stress-and-accents-review.mdx` cover written accentuation and stress classes; they do not close phrase stress, rhythm or timing.
+- `question-formation.mdx`, `questions.mdx` and `tag-questions.mdx` include intonation-relevant material, but not a systematic contour inventory or melodic-unit segmentation.
+- `word-order.mdx` connects information structure and intonation; `interjections.mdx` and discourse-filler/connector pages cover pragmatic phenomena, not the PCIC pause/rhythm/tempo system.
+
+**Updated assessment:** syllable/vowel-sequence and orthographic-stress coverage is real but partial; intonation remains distributed and partial; rhythm/pauses/timing is a strong likely in-scope gap candidate; connected-speech resyllabification remains unproven. The exact dispositions and scan limitations are recorded in section 10.2 of PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md.
+
+No Spanish article body or frontmatter was changed. This is an audit finding and implementation candidate, not an authorization to add content without a scoped decision.

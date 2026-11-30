@@ -171,3 +171,12 @@ The result refines, rather than erases, the earlier partial-coverage findings:
 **Updated assessment:** syllable/vowel-sequence and orthographic-stress coverage is real but partial; intonation remains distributed and partial; rhythm/pauses/timing is a strong likely in-scope gap candidate; connected-speech resyllabification remains unproven. The exact dispositions and scan limitations are recorded in section 10.2 of PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md.
 
 No Spanish article body or frontmatter was changed. This is an audit finding and implementation candidate, not an authorization to add content without a scoped decision.
+
+
+## 14. Multilingual body-level prosody scan — completed across 208 articles
+
+The Spanish audit now includes a full body-level sweep of all 208 MDX articles under `src/content/es/`, including Ukrainian-language terms as well as Spanish and English vocabulary. Context review distinguished genuine adjacent coverage from lexical false positives. The only pause-specific content found concerns discourse fillers and punctuation; neither teaches pause types, duration, phonological groups, tempo/speech rate or pause–syntax correspondence. Prosodic mentions in relative-clause interpretation and emphatic reduplication are local observations, not a general system.
+
+The refined disposition is: rhythm/pauses/timing = **strong likely in-scope gap candidate**; connected-speech resyllabification = **unproven / likely partial**; intonation = **partial/distributed**; syllable division, vowel sequences and lexical/written stress = **real but bounded coverage**; phoneme/allophone variation = **partial/distributed**. Regional phonetic pages and isolated stress examples do not constitute a complete phonological/prosodic curriculum.
+
+No content files were changed. Before creating a new article, the next audit step is a descriptor-to-claim map against the official PCIC progression, including examples, learner operations and CEFR levels. This remains an evidence-based gap candidate, not an unapproved content implementation.

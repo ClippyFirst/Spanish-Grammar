@@ -140,3 +140,21 @@ The PCIC's five pronunciation/prosody headings are not five interchangeable topi
 - Keep written accentuation, lexical stress, phrase stress and intonation as separate evidence dimensions.
 
 **No article content or frontmatter was changed.** This section records source-level descriptor findings and targeted coverage questions; it does not certify PCIC completion.
+
+
+### Section 10.1. Repository-tree and adjacent-page search — rhythm, pauses and intonation
+
+A recursive tree read of the current audit-branch commit found 453 tracked repository entries and no dedicated file named for prosody, intonation, phonetics, phonology or rhythm. The pronunciation-related content is concentrated in the alphabet/pronunciation article, spelling/stress articles and regional phonology articles. This file-name check is not a complete body search, so it is supporting evidence only.
+
+A targeted body check then covered:
+- conjunctions/discourse-fillers.mdx;
+- conjunctions/discourse-connectors.mdx;
+- sentence-structure/questions.mdx;
+- sentence-structure/question-formation.mdx;
+- sentence-structure/tag-questions.mdx;
+- sentence-structure/word-order.mdx and word-order-review.mdx;
+- sentence-structure/interjections.mdx.
+
+The tag-question page has a useful section on how the same tag can express confirmation, surprise, reproach, insistence or a check of shared knowledge. This is pragmatic/intonational awareness, but it does not describe acoustic contour shapes or teach perception/production of melodic patterns. The question and word-order pages explain syntax and discourse function; the inspected bodies do not supply a systematic intonation or pause inventory. The discourse-fillers and connectors pages classify lexical/discourse functions rather than rhythm, timing or prosodic phrasing. The interjection article notes context dependence, but does not close the PCIC contour descriptors.
+
+**Refined judgement:** the likely rhythm/pauses/timing gap is better supported than in the initial filename-only pass. No dedicated owner was found, and the inspected adjacent pages do not close the A1–C2 descriptors for rhythm, obligatory/virtual/filled pauses, phonological groups, tempo and pause-syntax correspondence. Before opening an implementation task, complete a broad body-level search across all 208 MDX files for pause, rhythm, tempo, stress-group, syllable resyllabification and connected-speech terms, then record any genuinely embedded treatments. Do not count a mention of intonation in a tag-question explanation as full coverage.

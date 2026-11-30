@@ -149,3 +149,10 @@ The repository has real syllable/stress coverage through diphthongs-hiatus and a
 **Refined status:** syllable/stress is partial but not absent; intonation remains partial/distributed; rhythm/pauses/timing is a likely in-scope gap candidate pending a full article-body search; articulation and phoneme variants remain partial/distributed. The full descriptor-level table and the level progression are in PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md, section 10.
 
 No Spanish article body or frontmatter was changed. This is a more specific audit backlog, not a completion certificate.
+
+
+### Repository-tree/body-search update — rhythm and intonation
+
+A recursive audit-branch tree check found no dedicated article path for prosody, intonation, phonetics, phonology or rhythm. A targeted read of discourse fillers/connectors, questions, question formation, tag questions, word order and interjections found adjacent communicative material but no systematic melodic-contour, pause, tempo or phonological-group instruction. The tag-question page does discuss how intonation/context changes pragmatic force (confirmation, surprise, reproach, insistence), but does not teach contour shapes or perception/production.
+
+This strengthens the conclusion that rhythm/pauses/timing is a likely in-scope gap candidate and that intonation remains partial/distributed. It is not yet a final missing-topic declaration: a broad body-level search across all 208 MDX files remains necessary before creating any new article.

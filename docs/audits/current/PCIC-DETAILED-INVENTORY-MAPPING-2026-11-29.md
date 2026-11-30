@@ -279,3 +279,69 @@ A second pass inspected the full bodies of the highest-signal candidate pages on
 5. **Do not collapse pronunciation into spelling:** a future content plan should keep phoneme/allophone inventory, orthographic decoding, syllable/stress, intonation, rhythm/pauses and connected speech as related but distinct descriptor families.
 
 This body-level verification supports a focused prosody gap proposal, but does not itself authorize article creation or edits. Before implementation, define a bounded page architecture and map each in-scope PCIC descriptor to its owner and example.
+
+
+## 10.6. Bounded architecture and descriptor-to-owner map — rhythm, pauses and timing
+
+The official PCIC descriptor pages were checked directly at all three level bands. The domain is explicitly present from A1–A2, not merely an advanced phonetics enrichment:
+
+- [PCIC A1–A2 pronunciation inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm), especially §4.1–4.2.
+- [PCIC B1–B2 pronunciation inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_b1-b2.htm), especially §4.1–4.2.
+- [PCIC C1–C2 pronunciation inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm), especially §4.1–4.2.
+
+### Exact descriptor progression and current owners
+
+| PCIC descriptor | Level and required content | Current repository owner/evidence | Disposition |
+|---|---|---|---|
+| 4.1 Perception and production of rhythm in spoken language | A1–A2: perceive the Spanish rhythmic tendency and compare rhythm profiles; B1–B2: understand the rhythmic profile (including lack of systematic vowel reduction) and reproduce simple regular sequences; C1–C2: adapt rhythmic patterns and recognize rhythmic alteration. | `fundamentals/alphabet-pronunciation.mdx` states that unstressed vowels are not systematically reduced, but does not teach speech rhythm, rhythmic grouping or production. `stress-and-accents-review.mdx` concerns lexical stress and written accent rules. | **Strong gap candidate** — neither is a rhythm owner. |
+| 4.2 Perception and production of pauses and the phonological group | A1–A2: obligatory pauses (meaning/structure and enumeration), virtual pauses, filled pauses (hesitation vowels/consonants, lengthened demonstratives, discourse markers/interjections), concept and extent of the phonological group. | `conjunctions/discourse-fillers.mdx` explains pragmatic fillers and turn management; it does not teach pause types or phonological-group boundaries. `punctuation-capitalization.mdx` explicitly warns that a comma is not simply a pause. | **Strong gap candidate** — adjacent mentions do not close the descriptor. |
+| 4.2 Pause distribution and syntactic/information structure | B1–B2: groups that normally resist pauses (article+noun, noun+adjective, verb+clitic, preposition+complement, compound tense/periphrasis, etc.); pauses aligned with syntax and information structure, including restrictive vs non-restrictive relatives. | `sentence-structure/relative-clauses.mdx` is draft-status; `word-order.mdx` and punctuation explain written/syntactic structure, not audible pause placement. | **Uncovered as pronunciation instruction**; draft content is not closure. |
+| 4.1–4.2 Rhythm, pauses and tempo in discourse | B1–B2: predominant tempo (PCIC describes a measured/andante tempo) and rhythmic sequences; C1–C2: paralinguistic/emotional pauses and adapting tempo to discourse structure (e.g. slower public address, faster parentheticals). | No article teaches tempo or the pragmatic/structural functions of pause duration. | **Strong gap candidate** across B1–C2. |
+
+### Boundary map — adjacent PCIC prosody domains
+
+| PCIC domain | Existing owner(s) | What is genuinely covered | What must stay separate |
+|---|---|---|---|
+| 1.1 Articulatory base | `fundamentals/alphabet-pronunciation.mdx`; regional pages | Selected vowel/consonant articulations and regional variants. | A complete articulatory-base progression and all phonetic variation are not established by the short alphabet overview. |
+| 2.1–2.4 Intonation | `sentence-structure/questions.mdx`; `tag-questions.mdx`; `modality-speech-acts.mdx`; `sentence-structure/interjections.mdx` | Local question/tag contours, speech-act force, politeness and context-sensitive intonation notes. | No systematic melodic-unit segmentation method or complete contour progression. Do not fold all intonation into the rhythm page. |
+| 3.1–3.2 Syllable and stress | `spelling/diphthongs-hiatus.mdx`; `spelling/accent-marks.mdx`; `stress-and-accents-review.mdx`; `alphabet-pronunciation.mdx` | Syllable division, diphthongs/triphthongs/hiatus, lexical stress classes and written accent rules. | Written tilde is not phonetic stress; lexical stress is not phrase rhythm. |
+| 5.1–5.2 Phonemes and variants | `fundamentals/alphabet-pronunciation.mdx`; regional pages | Selected vowel/consonant contrasts and selected regional realizations. | A complete phoneme/variant inventory remains broader than the current learner overview. |
+| 5.3 Sound linking within the phonological group; 5.4 phonosyntax | `alphabet-pronunciation.mdx`; `reading-rules.mdx` | Syllabification and some segmental reading rules. | Connected-speech resyllabification/linking and phonosyntax remain unproven. Keep this as a separate follow-up gap candidate rather than silently expanding the rhythm/pause article. |
+
+### Minimal page architecture — proposed, not implemented
+
+**One focused owner is sufficient for PCIC §4:**
+
+- **Proposed path:** `src/content/es/fundamentals/rhythm-pauses-timing.mdx`
+- **Proposed title:** “Ритм, паузи й темп іспанського мовлення”
+- **Proposed category:** `fundamentals` (reuse the existing content category; no new navigation taxonomy is proposed in this audit).
+- **Scope:** PCIC 4.1 and 4.2 only. It must not become a general “prosody” article that duplicates intonation, syllable/stress or segmental pronunciation.
+
+Recommended internal sections:
+1. Rhythm in spoken Spanish: rhythmic tendency, no simplistic absolute “syllable-timed language” rule, no systematic vowel reduction, and listening/production patterns.
+2. Pause taxonomy: obligatory/structural, virtual/optional and filled pauses; distinguish silence from hesitation/fillers.
+3. The phonological group: definition, extent and how boundaries interact with meaning and syntax.
+4. No-pause groupings: common syntactic/phonological units that should not be split by an arbitrary pause.
+5. Pause–syntax–information structure: lists, vocatives, parentheticals, subordinate clauses and restrictive/non-restrictive relatives.
+6. Tempo and discourse: measured vs faster delivery, emotional/paralinguistic pauses, and adapting rhythm to communicative purpose.
+7. Practice ladder: A1–A2 perception and controlled imitation; B1–B2 phrase grouping and production; C1–C2 discourse-sensitive performance and self-monitoring.
+
+Cross-link rather than duplicate:
+- questions, tag questions, speech acts and interjections for intonation/illocution;
+- stress/accent and diphthong/hiatus pages for syllable and lexical stress;
+- discourse fillers for lexicalized hesitation markers;
+- punctuation and relative-clause pages for written/syntactic context, while explicitly stating that punctuation is not a direct pause transcription.
+
+**Separate follow-up candidate, not part of this page:** connected-speech linking/resyllabification under PCIC 3.1.2 and 5.3. Do not add it to the rhythm page unless a later architecture decision explicitly approves that combined scope.
+
+### Review and evidence requirements
+
+Before implementation, the new owner should:
+- cite PCIC descriptors and a specialist Spanish phonetics/prosody reference for rhythm, pause taxonomy and phonological groups;
+- avoid presenting “Spanish is syllable-timed” as an absolute or exceptionless classification;
+- distinguish phonological/syntactic boundary, rhetorical pause, filled pause and hesitation;
+- include spoken audio or carefully designed listening/production tasks, not only written punctuation examples;
+- label regional variation where PCIC explicitly notes varieties;
+- keep phonetic stress, written accentuation, intonation contours and rhythm conceptually separate.
+
+**Decision:** the bounded PCIC §4 gap is now sufficiently specified to support a separate implementation proposal. No article, folder, navigation, taxonomy or content was created or changed in this audit checkpoint.

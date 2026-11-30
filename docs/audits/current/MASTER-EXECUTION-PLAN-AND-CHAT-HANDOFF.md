@@ -1143,3 +1143,18 @@ This checkpoint supersedes the earlier instruction to wait for separate approval
 
 **Next concrete action:** continue the PCIC descriptor map outside the rhythm/pause page. First verify whether connected-speech resyllabification/linking (PCIC 3.1.2 and 5.3) is already covered by any current owner; if not, define its scope separately and distinguish phonetic resyllabification from orthographic syllabification and vowel coalescence. Do not silently fold it into the rhythm article. Keep article status at `draft` until claims, examples, translations and variety labels have been reviewed.
 
+
+
+## 2026-11-30 content implementation checkpoint — connected-speech resyllabification
+
+The separate PCIC resyllabification gap identified in the prior checkpoint has now been addressed by [PR #34 — Add draft guide to connected-speech resyllabification](https://github.com/ClippyFirst/Spanish-Grammar/pull/34).
+
+- Adds `src/content/es/fundamentals/connected-speech-resyllabification.mdx` and related-topic links from the pronunciation overview, within-word syllable guide and rhythm/pauses page.
+- Covers PCIC A1–A2/B1–B2 §3.1.2 and C1–C2 §3.1.1; distinguishes phonetic resyllabification across word boundaries from orthographic syllabification, vowel linking/`sinalefa`, assimilation and deletion.
+- Includes the research caveat that consonant-specific and dialect-specific acoustic realization is more complex than a categorical “every coda moves” rule.
+- The article remains `review_status: draft`; no canonical taxonomy ID or status upgrade was introduced.
+- The first QA attempt identified malformed Markdown emphasis around phoneme notation. This was corrected by using code notation for /s/, /n/ and /l/. The content-only exact HEAD `82cdfd09b248c64cd748606f51bae404971c217d` then passed the full QA workflow (run 46453675883).
+- This handoff-only commit advances the PR #34 head. Recheck QA on the resulting exact SHA before calling the latest tip green.
+
+**Next concrete action:** continue PCIC mapping beyond syllable structure. Review the intonation and speech-act descriptors against existing question, discourse-marker and prosody owners; identify overlaps before adding any new page. Keep the current pages in draft until claim-level linguistic review and variety labeling are complete.
+

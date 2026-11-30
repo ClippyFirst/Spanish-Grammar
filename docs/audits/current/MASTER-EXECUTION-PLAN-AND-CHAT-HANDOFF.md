@@ -1188,3 +1188,22 @@ The PCIC interaction gap identified in the prior checkpoint is now addressed by 
 
 **Next concrete action:** continue the PCIC construction/interpretation-of-discourse inventory. Check existing reference, deixis, anaphora, information-structure and discourse-relation owners at body level; only propose another page if a specific descriptor family has no adequate owner. Keep any new content in draft pending claim-level review.
 
+
+
+## 2026-11-30 discourse-reference ownership check
+
+A body-level pass over the existing owners found no immediate need for another standalone reference/deixis article:
+
+| PCIC function | Existing owner(s) | Current disposition |
+|---|---|---|
+| Deixis and demonstrative reference | `pronouns/demonstrative-pronouns.mdx` | Dedicated page; already related to definite/indefinite articles and subject-pronoun omission |
+| First mention and anaphoric definiteness | `articles/definite-indefinite.mdx` | Dedicated page; cites NGLE §15.4 on anaphora and first mention |
+| Subject reference, omission, contrast and focus | `pronouns/personal-pronouns-omission.mdx` | Dedicated page with contrast, correction, focus and ambiguity sections |
+| Relative reference and antecedents | `pronouns/relative-pronouns.mdx` | Dedicated page with relative forms, antecedents and restrictive/explanatory clauses |
+| Information structure (topic/focus) | `sentence-structure/word-order.mdx` | Dedicated section on topic and focus |
+| Discourse relations and reformulation | `conjunctions/discourse-connectors.mdx` | Dedicated page for contrast, consequence, addition and reformulation |
+
+**Decision:** retain these existing owners; do not create a duplicate umbrella article on reference/deixis at this stage. The remaining work is to verify multi-sentence reference chains and improve navigation only where a concrete missing path is found.
+
+**Next concrete action:** review the interaction of demonstratives, definite articles and subject-pronoun omission in multi-sentence examples, then make only evidence-backed cross-link or example changes. No new page until a specific PCIC descriptor remains ownerless.
+

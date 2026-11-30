@@ -953,7 +953,7 @@ New sections completed in this continuation:
 
 Concrete findings to retain:
 - The `comecar-a` catalog title advertises começar a / continuar a / deixar de, but the selected page body explains only começar a. Treat this as a real catalog/body mismatch; do not count a title as substantive coverage.
-- `infinitival-reduced-clauses`, `gerundial-reduced-clauses) and `modal-clauses` have catalog rows while their module entries are marked `status: draft`. The inspected loader selects pages by catalog ID from all modules without filtering editorial status. This is a publication-policy question; no code was changed.
+- `infinitival-reduced-clauses`, `gerundial-reduced-clauses` and `modal-clauses` have catalog rows while their module entries are marked `status: draft`. The inspected loader selects pages by catalog ID from all modules without filtering editorial status. This is a publication-policy question; no code was changed.
 - Draft rhetorical-question and sentence-type/intonation pages are similarly catalog-linked despite `status: draft`.
 - The next structural section is R, sentence structure and syntax (unit 413 onward). Keep syntax, information structure, clitic order, ellipsis, subordination and discourse functions distinct.
 
@@ -961,11 +961,11 @@ Concrete findings to retain:
 
 The reverse-content disposition document now records further source-to-canonical comparisons. Newly confirmed/high-value findings:
 - `subordination.md` has stale in-body FR-475–FR-484 labels that conflict with the current matrix. These labels must not be copied into frontmatter or used as mapping evidence. A separate FR-485–FR-494 collision had already been recorded in `indirect-speech.md`.
-- `verb-groups.md) concerns morphological conjugation groups I/II/III. Its correct owner is FR-291 `verb-types.md`, not FR-007 `verb-phrase.md` or FR-450 `verb-group-expansion.md` (syntactic groupe verbal). The earlier candidate mapping is corrected in the audit.
-- `complex-sentences.md`, `subordination.md), `relative-clauses.md) and `temporal-conjunctions.md) contain synthesis, algorithms, examples and exercises not demonstrably preserved by shorter canonical owners.
-- `reading-rules.md) is a cross-topic decoding overview; preserve its integrated reading algorithm while distributing phonological phenomena to the relevant canonical pages.
+- `verb-groups.md` concerns morphological conjugation groups I/II/III. Its correct owner is FR-291 `verb-types.md`, not FR-007 `verb-phrase.md` or FR-450 `verb-group-expansion.md` (syntactic groupe verbal). The earlier candidate mapping is corrected in the audit.
+- `complex-sentences.md`, `subordination.md`, `relative-clauses.md` and `temporal-conjunctions.md` contain synthesis, algorithms, examples and exercises not demonstrably preserved by shorter canonical owners.
+- `reading-rules.md` is a cross-topic decoding overview; preserve its integrated reading algorithm while distributing phonological phenomena to the relevant canonical pages.
 - The demonstrative and indefinite pronoun overviews span multiple canonical owners; the two-verb infinitive-pronoun guide is substantially more detailed than the short canonical pronoun-order page. Preserve its clitic-host decision procedure, two-complement cases, faire/laisser/perception examples and Ukrainian contrast.
-- All inspected canonical targets remain `status: review). No mass status upgrade, article edit, deletion, redirect or route change has been made.
+- All inspected canonical targets remain `status: review`. No mass status upgrade, article edit, deletion, redirect or route change has been made.
 - Continue reviewing the remaining orphan/review articles by content clusters. Before any migration or retirement, compare unique examples, diagnostics, exercises and Ukrainian contrasts at claim level; do not treat a matrix path as proof of content equivalence.
 
 ### Spanish-Grammar — PCIC prosody reassessment

@@ -158,3 +158,42 @@ A targeted body check then covered:
 The tag-question page has a useful section on how the same tag can express confirmation, surprise, reproach, insistence or a check of shared knowledge. This is pragmatic/intonational awareness, but it does not describe acoustic contour shapes or teach perception/production of melodic patterns. The question and word-order pages explain syntax and discourse function; the inspected bodies do not supply a systematic intonation or pause inventory. The discourse-fillers and connectors pages classify lexical/discourse functions rather than rhythm, timing or prosodic phrasing. The interjection article notes context dependence, but does not close the PCIC contour descriptors.
 
 **Refined judgement:** the likely rhythm/pauses/timing gap is better supported than in the initial filename-only pass. No dedicated owner was found, and the inspected adjacent pages do not close the A1–C2 descriptors for rhythm, obligatory/virtual/filled pauses, phonological groups, tempo and pause-syntax correspondence. Before opening an implementation task, complete a broad body-level search across all 208 MDX files for pause, rhythm, tempo, stress-group, syllable resyllabification and connected-speech terms, then record any genuinely embedded treatments. Do not count a mention of intonation in a tag-question explanation as full coverage.
+
+
+### 10.2. Broad body-level search across all 208 Spanish articles
+
+A recursive tree read identified **208 MDX articles** under `src/content/es/`. A body-level lexical scan was run across all 208 files for Spanish/English terminology associated with:
+- rhythm and pauses (`ritmo`, `pausa(s)`, `rhythm`, `pause(s)`);
+- timing and speech rate (`tempo del habla`, `velocidad del habla`, `speech rate`);
+- phonological/prosodic groups (`grupo fónico`, `grupo prosódico`, `phonological group`);
+- connected speech and syllable-boundary processes (`resilabificación`, `sinalefa`, `encadenamiento`, `habla conectada`, `connected speech`);
+- intonation and contour (`entonación`, `contorno melódico`, `intonation`, `contour`);
+- lexical/phonological stress and syllabification (`acento léxico`, `acento prosódico`, `silabeo`, `sílaba(s)`, `prosodia`).
+
+The lexical scan did not find a dedicated treatment of rhythm, pause types, timing/speech rate, phonological groups or connected-speech resyllabification. Two matches require careful interpretation:
+- `diphthongs-hiatus.mdx` is a genuine syllable/vowel-sequence owner: it treats syllable division, diphthongs, triphthongs and hiatus. This is real coverage, not a gap.
+- A match for `tempo` in `articles/special-cases.mdx` was a false positive inside the phrase about temporal expressions, not prosodic tempo.
+
+The scan was supplemented by direct reading of the high-signal pages and nearby candidates:
+- `fundamentals/alphabet-pronunciation.mdx`: vowels, selected consonant contrasts, regional realizations and a short stress section; no systematic prosodic phrasing or contour inventory.
+- `fundamentals/reading-rules.mdx`: orthographic grapheme-to-sound rules; not a connected-speech or rhythm account.
+- `spelling/diphthongs-hiatus.mdx`: syllable division and vowel sequences; does not establish resyllabification in connected speech.
+- `spelling/stress-and-accents-review.mdx` and `spelling/accent-marks.mdx`: stress classes and written accentuation; neither is a full account of phrase stress, rhythm or timing.
+- `sentence-structure/question-formation.mdx`, `questions.mdx` and `tag-questions.mdx`: intonation is relevant to questions and tag pragmatics, but no contour shapes or systematic perception/production progression are taught.
+- `sentence-structure/word-order.mdx`: information structure and intonation can help explain alternative orders, but this is not an intonation curriculum.
+- `sentence-structure/interjections.mdx`, `conjunctions/discourse-fillers.mdx` and `discourse-connectors.mdx`: useful pragmatic/discourse content, but filler inventories are not equivalent to a pause/rhythm/tempo system.
+
+### 10.2.1. Refined PCIC dispositions
+
+| Descriptor family | Updated status | Evidence and boundary |
+|---|---|---|
+| Syllable and vowel sequences | **Partial, with real coverage** | Diphthongs, triphthongs, hiatus and syllable division have a dedicated page. This does not establish connected-speech resyllabification or all PCIC syllable-structure descriptors. |
+| Lexical stress and written accent | **Partial, with real coverage** | Accentuation rules and stress classes are present. Written tilde, lexical stress, phrase stress and prosodic phrasing must not be conflated. |
+| Intonation | **Partial / distributed** | Question and tag-question pages include intonational relevance and pragmatic force. No systematic contour inventory, melodic-unit segmentation or levelled production/perception sequence was found. |
+| Rhythm, pauses and timing | **Strong likely in-scope gap candidate** | No dedicated owner or sufficiently explicit body-level treatment was found for rhythm, pause types, phonological groups, speech rate/tempo and pause-syntax correspondence. Discourse fillers cover only one adjacent subset. |
+| Connected speech / resyllabification | **Unproven / likely partial** | No dedicated owner or systematic explanation was found in the 208-file scan. Syllable division in citation forms does not establish boundary resyllabification in running speech. |
+| Phonemes and variants | **Partial / distributed** | The alphabet and regional pages cover selected phonemes and regional contrasts, but a complete phoneme/allophone inventory with conditioning environments remains unproven. |
+
+**Conclusion:** the broad search supports promoting rhythm/pauses/timing from a filename-only suspicion to a strong likely in-scope gap candidate. It still does not authorize creating a new article without first checking the intended scope and the precise PCIC descriptor set. If implemented, the focused owner should cover perception and production, rhythm, pause types, tempo/speech rate, phonological groups, syntax/information-structure interactions and regional/register notes; do not overload the alphabet or spelling pages.
+
+**Limitations:** this is a systematic lexical/body scan plus targeted manual inspection, not a semantic proof that no indirect explanation exists. A term may be expressed without the searched label; any newly discovered candidate should be assessed by explanation, examples, constraints and level progression rather than word occurrence alone.

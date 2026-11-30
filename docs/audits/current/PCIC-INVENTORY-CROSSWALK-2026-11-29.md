@@ -176,3 +176,31 @@ One focused page under the existing `fundamentals` category is the smallest adeq
 - exclusions: detailed intonation contours, lexical stress/tilde, segmental phoneme inventory and connected-speech resyllabification remain cross-linked or separately assessed.
 
 The companion detailed map specifies the section outline, exact descriptor progression, cross-links and review requirements. No article or navigation change was made. This is a bounded proposal for a later implementation decision, not an instruction to create the page now.
+
+
+## 2.1 Live-tree baseline recheck — 2026-12-01
+
+A fresh recursive Git tree inventory was run against the current PR #32 head `c82d242d343687e1e0900ce5ab423c2f7ec8aa07` (the audit/integration base). The result is **208 article MDX files across 17 category directories**, with no nested/out-of-pattern MDX files under `src/content/es/`:
+
+| Category | Live count |
+|---|---:|
+| adjectives | 11 |
+| adverbs | 5 |
+| articles | 6 |
+| conjunctions | 6 |
+| fundamentals | 10 |
+| micro-constructions | 4 |
+| moods | 14 |
+| nouns | 8 |
+| periphrases | 7 |
+| prepositions | 11 |
+| pronouns | 18 |
+| regional | 13 |
+| sentence-structure | 36 |
+| spelling | 11 |
+| tenses | 14 |
+| verbs | 27 |
+| word-formation | 7 |
+| **Total** | **208** |
+
+This matches the earlier `main` baseline count in Section 2 exactly. The count verifies the repository's current article/category structure only; it does not verify PCIC descriptor coverage or claim-level correctness. The tree response was complete (`truncated: false`).

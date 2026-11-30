@@ -1147,3 +1147,23 @@ This checkpoint adds the latest French reverse-content comparison. It does not a
 - PR #33 — bounded draft guide, open/draft/unmerged, QA green on exact HEAD.
 - Neither PR is merged. The article remains draft; review the source alignment, examples and rendered navigation before any publication-status change.
 
+
+
+## Live refresh — 2026-11-30, PR dependency and exact-HEAD audit
+
+The following state was checked directly against GitHub after PRs #33–#37 were opened. All six PRs remain open, draft and unmerged. Every PR has zero submitted reviews and zero inline review threads.
+
+| PR | Base branch / SHA | Head branch / SHA | Exact-HEAD QA | Integration state |
+|---|---|---|---|---|
+| [#32](https://github.com/ClippyFirst/Spanish-Grammar/pull/32) | `main` / `774c5133fc0297a9e885e95144b237ce875e519a` | `audit/coverage-benchmark-2026-11-29` / `e6a512c4ba3457c3c2492ebcb6d98c803da600c0` | QA success | Mergeable; audit base |
+| [#33](https://github.com/ClippyFirst/Spanish-Grammar/pull/33) | #32 head / `e6a512c4ba3457c3c2492ebcb6d98c803da600c0` | `content/add-spanish-rhythm-pauses-timing` / `b873ef632f9350950775051f6ae59d7ddc7ad75c` | QA success | Mergeable; stacked on #32 |
+| [#34](https://github.com/ClippyFirst/Spanish-Grammar/pull/34) | #33 head / `b873ef632f9350950775051f6ae59d7ddc7ad75c` | `content/add-spanish-connected-speech-resyllabification` / `b269c003cc4a25dc6c5abdef0b845ed2f45b0e9c` | QA success | Mergeable; stacked on #33 |
+| [#35](https://github.com/ClippyFirst/Spanish-Grammar/pull/35) | #34 head / `b269c003cc4a25dc6c5abdef0b845ed2f45b0e9c` | `content/add-spanish-intonation-guide` / `6bf7483c20d10624bdee467577f7015403e76232` | QA success | Mergeable; stacked on #34 |
+| [#36](https://github.com/ClippyFirst/Spanish-Grammar/pull/36) | PR metadata still records prior base SHA `c181d945bb5cae096e382a326d1969dca6f7d942`; current base branch #35 is `6bf7483c20d10624bdee467577f7015403e76232` | `content/add-spanish-conversation-management` / `7d1d06dbec6f9a88bd7e631de919fc35d4ec84f9` | No run on exact current HEAD; earlier QA on `1ceeeb82773a9caa7c2ed95280734a10b3333c16` is historical only | GitHub reports `mergeable: false`; compare against current #35 head is diverged, 11 commits ahead / 7 behind |
+| [#37](https://github.com/ClippyFirst/Spanish-Grammar/pull/37) | #36 head / `7d1d06dbec6f9a88bd7e631de919fc35d4ec84f9` | `content/review-spanish-discourse-reference` / `e754d5c4240b73b802a58fdc4b424ee74102d215` | QA success | Mergeable against the current #36 head; remains dependent on #36 |
+
+**Disposition:** the #32 → #33 → #34 → #35 → #36 → #37 chain is not ready for integration. PR #36 must first be reconciled with the latest #35 base; after that, re-evaluate #37 against the changed #36 head. No branch synchronization, merge, close, retarget or main-branch change was performed in this audit.
+
+The exact-HEAD QA results are technical checks only. They do not establish claim-level correctness of the rhythm, resyllabification, intonation, conversation-management or discourse-reference content, and do not authorize changing any article from draft to verified.
+
+**Next audit action:** reconcile the #36/#35 dependency, then independently review the new PCIC content at claim/example level, with particular attention to regional prosody, interactional formulas, register and Ukrainian translations. Keep all new pages draft until that review is documented.

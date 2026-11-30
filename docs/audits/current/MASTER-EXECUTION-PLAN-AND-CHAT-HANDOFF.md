@@ -1054,3 +1054,49 @@ Sections AH and AI are now complete in the structural crosswalk:
 - Spanish branch HEAD b27d057b6f5c7771d59bba5cf7ecd3d4c8b04d57: QA run 46383515182 succeeded on exact HEAD.
 
 This handoff update itself creates a new Spanish documentation commit. Re-fetch the new Spanish HEAD and its QA run before describing the new tip as green. No PR was merged and all three PRs remain drafts.
+
+
+## 2026-11-30 superseding checkpoint — three-repository continuation
+
+This checkpoint supersedes the earlier 2026-11-30 notes where they describe the Portuguese crosswalk as still ending at unit 853 or the Spanish prosody gap as awaiting the broad body scan. Work remains audit-only on `audit/coverage-benchmark-2026-11-29`; `main` is unchanged, all three PRs remain open/draft/unmerged, and no article body, route, redirect or taxonomy change was made.
+
+### Portuguese-Grammar — structural inventory pass completed
+
+- The incremental `INVENTORY-CATALOG-CROSSWALK-2026-11-29.md` now covers all **889/889** canonical inventory units through sections AJ–AL.
+- Final structural disposition: **604 dedicated/plausible embedded candidate owners; 285 partial units**. This is not claim-level linguistic closure.
+- Section AJ (854–863): one plausible embedded owner (ellipsis); nine partial.
+- Section AK (864–875): one dedicated owner (compound prepositional locutions); eleven partial.
+- Section AL (876–889): one dedicated/plausible embedded owner (discourse markers); thirteen partial.
+- Correction from the first AL comparison: null direct/oblique objects, null possessors, VP ellipsis, bare nominals and Brazilian topic-subject constructions all have substantive dedicated page bodies in `src/content/pages/core-production-3.ts`, but each is **draft**. The null-subject subtype and secondary-stress candidates are also draft; minimal answers has review/draft candidate bodies that need reconciliation.
+- Latest branch SHA: `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7`; PR #14 remains draft/unmerged.
+- Exact-HEAD CI is **pending**: Reference QA run `46396477893` and Validate static site run `46396477886` are queued on this SHA. Earlier SHA `96945eaa716607a6a19c23fd8c430b9737e53578` passed Reference QA and static validation, but that does not verify the latest documentation commits.
+
+### French-Grammar — two further reverse-content clusters compared
+
+- The reverse disposition register still covers all 54 files outside the forward canonical matrix (49 review, 5 deprecated); this is classification, not permission to delete or redirect.
+- New extraction cluster comparison:
+  - `extraction-long-distance.md` is largely duplicative of canonical FR-735;
+  - `extraction.md` contains useful diagnostic framing (extraction vs inversion/question strategy; extraction vs dislocation) that should be preserved only where absent from FR-735;
+  - FR-688 remains a distinct owner for long-distance dependency/agreement diagnostics.
+- New nominal/verbless utterance cluster comparison:
+  - `nominal-utterances.md` is a cross-topic synthesis of FR-733 (phrase/énoncé), FR-734 (nominal/verbless/elliptical utterances) and FR-458 (recoverable ellipsis);
+  - `verbless-nominal-utterances.md` is a shorter duplicate candidate;
+  - preserve the distinction between a contextually complete verbless utterance and ellipsis requiring recoverable omitted material.
+- **Systemic content-integrity blocker:** literal `§§MDEMPH<number>§§` placeholders occur throughout both clusters and in their canonical destination bodies. The extraction cluster counts are 55/7/46/38 across four files; the utterance cluster counts are 50/6/63/41/20 across five files. These are not learner-facing examples. Verify whether they are literal source tokens or a transformation artifact and restore source material from authoritative references before migration or closure. No replacements were guessed.
+- Latest branch SHA: `c41d25045dbe490e2f22c72a69c6eb8ac95475f8`; PR #5 remains draft/unmerged. No CI run was returned for this latest documentation-only SHA; do not claim current-head CI green.
+
+### Spanish-Grammar — PCIC prosody gap bounded
+
+- The full 208-article body scan and multilingual lexical sweep continue to support rhythm/pauses/timing as the strongest likely in-scope gap.
+- Direct official PCIC checks at A1–A2, B1–B2 and C1–C2 now ground the descriptor progression: rhythm perception/production; obligatory, virtual and filled pauses; phonological-group concept/extent; no-pause syntactic groupings; pause–syntax/information-structure alignment; tempo; paralinguistic/emotional pauses and discourse-sensitive tempo adaptation.
+- A bounded one-page architecture is recorded in `PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md`: proposed `src/content/es/fundamentals/rhythm-pauses-timing.mdx`, reusing the existing `fundamentals` category and covering PCIC §4.1–4.2 only. It explicitly excludes detailed intonation contours, lexical stress/tilde, segmental phoneme inventory and connected-speech resyllabification.
+- Existing owners are mapped as partial/distributed: alphabet/pronunciation for selected segmental contrasts; questions/tag questions/speech acts/interjections for local intonation; diphthong/hiatus and accent pages for syllable/lexical stress; discourse fillers for hesitation markers; punctuation for written structure. None closes the rhythm/pause descriptors.
+- Connected-speech resyllabification/linking under PCIC 3.1.2 and 5.3 remains a separate follow-up candidate, not silently bundled into the rhythm article.
+- No new article or taxonomy was created. Latest branch SHA: `87b466dde7663b211eda0414b71b7bdae25af457`; PR #32 remains draft/unmerged. The earlier SHA `728e7de318670993dcaa6e2be9d6acced7e55351` passed QA; no CI run was returned for the latest documentation-only SHA.
+
+### Shared controls and next actions
+
+1. Poll Portuguese exact-HEAD CI and record the final outcomes for `bb7aece5...`.
+2. Continue French reverse-content comparisons in priority order, with the placeholder-token issue treated as a blocker to any content migration; do not change source articles or redirects.
+3. Continue Spanish PCIC descriptor mapping outside pronunciation/prosody; do not implement the proposed rhythm page until the user separately approves content creation.
+4. Update each PR summary/handoff only when exact branch/CI state is verified. Never merge PRs or alter `main` without separate explicit approval.

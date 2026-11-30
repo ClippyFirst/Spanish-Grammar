@@ -1147,3 +1147,15 @@ This checkpoint adds the latest French reverse-content comparison. It does not a
 - PR #33 — bounded draft guide, open/draft/unmerged, QA green on exact HEAD.
 - Neither PR is merged. The article remains draft; review the source alignment, examples and rendered navigation before any publication-status change.
 
+
+## 2026-11-30 content implementation checkpoint — rhythm, pauses and tempo
+
+This checkpoint supersedes the earlier instruction to wait for separate approval before creating the bounded PCIC prosody page. The user has approved proceeding with the outstanding work.
+
+- [PR #33 — Add draft guide to Spanish rhythm, pauses and tempo](https://github.com/ClippyFirst/Spanish-Grammar/pull/33) adds `src/content/es/fundamentals/rhythm-pauses-timing.mdx` and links it from the pronunciation overview.
+- Scope is PCIC §4.1–4.2 only: rhythm, pause types, phonological groups, pause–syntax/information-structure alignment and tempo. Intonation contours, lexical stress, segmental inventory and connected-speech resyllabification remain separate.
+- The page remains `review_status: draft`; it is a bounded content implementation, not claim-level certification or publication readiness.
+- The duplicate manually authored `Пов'язані теми` block was removed because the layout renders frontmatter related links. The full QA workflow then passed on pre-handoff content SHA `f07da5dabb6ffc7f50d779d2b6bea06546dc14c0` (run 46449467354).
+- This handoff-only commit advances the PR #33 head. Recheck QA for the exact resulting SHA before describing the new tip as green.
+
+**Next concrete action:** continue the PCIC descriptor map outside the rhythm/pause page. First verify whether connected-speech resyllabification/linking (PCIC 3.1.2 and 5.3) is already covered by any current owner; if not, define its scope separately and distinguish phonetic resyllabification from orthographic syllabification and vowel coalescence. Do not silently fold it into the rhythm article. Keep article status at `draft` until claims, examples, translations and variety labels have been reviewed.

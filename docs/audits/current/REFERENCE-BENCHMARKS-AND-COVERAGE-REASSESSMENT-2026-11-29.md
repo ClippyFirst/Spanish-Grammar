@@ -128,3 +128,24 @@ The likely outstanding prosodic weakness is now more specifically **systematic i
 The article-level review also confirms useful coverage of epistemic/deontic modality, volition, directives, politeness, mitigation and stance; reported speech covers tense reference, deixis, indirect questions and directives. The next PCIC pass should map each descriptor to exact article sections and examples rather than creating duplicate general pages.
 
 See the companion detailed map, section 9, for page lengths, observed headings and per-domain dispositions. No article body was changed.
+
+
+## 12. PCIC pronunciation/prosody descriptor-level reassessment
+
+The A1–A2, B1–B2 and C1–C2 pronunciation/prosody inventories were inspected directly:
+- https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm
+- https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_b1-b2.htm
+- https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm
+
+This confirms that the five PCIC headings have a meaningful descriptor progression:
+1. articulatory setting and regional habits;
+2. melodic-unit segmentation and intonation contours by sentence type and speech act;
+3. syllable structure, resyllabification and lexical/phonological stress;
+4. rhythm, timing, pause types, phonological groups and tempo;
+5. phoneme/allophone realization and regional/social variation.
+
+The repository has real syllable/stress coverage through diphthongs-hiatus and accent-marks, and partial intonation/function coverage through questions, modality/speech acts and interjections. However, written accentuation is not a substitute for phonological stress or prosodic phrasing. Likewise, filled pauses/discourse fillers do not by themselves close the PCIC rhythm, tempo, phonological-group and pause-syntax inventory.
+
+**Refined status:** syllable/stress is partial but not absent; intonation remains partial/distributed; rhythm/pauses/timing is a likely in-scope gap candidate pending a full article-body search; articulation and phoneme variants remain partial/distributed. The full descriptor-level table and the level progression are in PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md, section 10.
+
+No Spanish article body or frontmatter was changed. This is a more specific audit backlog, not a completion certificate.

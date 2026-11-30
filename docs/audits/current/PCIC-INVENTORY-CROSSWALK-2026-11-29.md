@@ -149,3 +149,30 @@ The companion detailed map now includes a page-by-page body verification of the 
 The questions and tag-question pages teach local intonational/pragmatic contexts; the discourse-fillers page mentions pause-related functions; the punctuation page explicitly warns that a comma is not simply a pause. These are useful adjacent owners, not a complete prosody curriculum. The relative-clauses page inspected in this pass is draft-status and is not counted as verified evidence.
 
 The strongest in-scope gap candidate remains rhythm and pauses, which PCIC introduces already at A1–A2. A focused pronunciation/prosody architecture should be scoped before adding any article; do not overload the alphabet or reading-rules pages, and do not collapse pronunciation, orthography and prosody into one undifferentiated topic.
+
+
+## 10. Pronunciation/prosody descriptor-to-owner crosswalk and bounded gap architecture
+
+A direct check of the official PCIC pronunciation inventories confirms that rhythm, pauses and the phonological group are explicit from A1–A2 and develop through B1–B2 and C1–C2. The progression includes obligatory, virtual and filled pauses; phonological-group extent; pause restrictions within syntactic groups; pause–syntax/information-structure correspondence; tempo; and paralinguistic/emotional pauses. [PCIC index](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm), [A1–A2 inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm), [B1–B2 inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_b1-b2.htm), [C1–C2 inventory](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm).
+
+### Current disposition by domain
+
+| PCIC domain | Existing owner(s) | Disposition |
+|---|---|---|
+| Articulatory base | `fundamentals/alphabet-pronunciation.mdx`; regional pages | Partial; selected segmental contrasts and regional realizations, not a full articulatory progression. |
+| Intonation | `questions.mdx`, `tag-questions.mdx`, `modality-speech-acts.mdx`, `interjections.mdx` | Partial/distributed; local contours and speech-act notes, no systematic melodic-unit and contour curriculum. |
+| Syllable and lexical stress | `diphthongs-hiatus.mdx`, `accent-marks.mdx`, `stress-and-accents-review.mdx`, `alphabet-pronunciation.mdx` | Real but partial coverage; written accent rules remain distinct from phonetic stress and phrase rhythm. |
+| Rhythm, pauses and timing | `discourse-fillers.mdx`, `punctuation-capitalization.mdx` | **Strong likely in-scope gap**; filler mentions and punctuation warnings do not teach rhythm, pause types, phonological groups, tempo or pause–syntax alignment. |
+| Phonemes and variants | `alphabet-pronunciation.mdx`; regional pages | Partial selected coverage. |
+| Connected speech/resyllabification | `alphabet-pronunciation.mdx`; `reading-rules.mdx` | Unproven; keep separate from the rhythm/pause gap until exact PCIC 3.1.2 and 5.3 descriptor mapping is completed. |
+
+### Bounded implementation proposal — not yet authorized
+
+One focused page under the existing `fundamentals` category is the smallest adequate owner for PCIC §4:
+
+- proposed path: `src/content/es/fundamentals/rhythm-pauses-timing.mdx`;
+- proposed scope: PCIC 4.1–4.2 only;
+- progression: A1–A2 rhythm perception and pause types; B1–B2 phonological groups, no-pause combinations, pause–syntax/information alignment and tempo; C1–C2 paralinguistic pauses and discourse-sensitive rhythm/tempo;
+- exclusions: detailed intonation contours, lexical stress/tilde, segmental phoneme inventory and connected-speech resyllabification remain cross-linked or separately assessed.
+
+The companion detailed map specifies the section outline, exact descriptor progression, cross-links and review requirements. No article or navigation change was made. This is a bounded proposal for a later implementation decision, not an instruction to create the page now.

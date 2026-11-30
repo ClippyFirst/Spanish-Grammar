@@ -140,3 +140,12 @@ The repository may be described as **broadly structured** based on its 208 artic
 ## 8. Detailed heading-level map
 
 The companion [PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md](./PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md) now maps all 15 PCIC grammar headings, five pronunciation/prosody headings, four orthography headings, six function groups and three pragmatic-strategy groups to candidate canonical article families. It distinguishes strong structural homes from partial phrase-level, prosodic and pragmatic coverage. This companion is a heading-level map only; exact descriptor-to-section reconciliation and claim-level source review remain open.
+
+
+## 9. Pronunciation/prosody crosswalk — direct body verification checkpoint
+
+The companion detailed map now includes a page-by-page body verification of the main candidate owners. It confirms that syllable division, diphthongs/triphthongs/hiatus and lexical/written stress have real coverage, while phrase stress, melodic-unit segmentation, systematic intonation contours, rhythm, pause types, phonological groups, tempo and connected-speech resyllabification remain partial or unproven.
+
+The questions and tag-question pages teach local intonational/pragmatic contexts; the discourse-fillers page mentions pause-related functions; the punctuation page explicitly warns that a comma is not simply a pause. These are useful adjacent owners, not a complete prosody curriculum. The relative-clauses page inspected in this pass is draft-status and is not counted as verified evidence.
+
+The strongest in-scope gap candidate remains rhythm and pauses, which PCIC introduces already at A1–A2. A focused pronunciation/prosody architecture should be scoped before adding any article; do not overload the alphabet or reading-rules pages, and do not collapse pronunciation, orthography and prosody into one undifferentiated topic.

@@ -1118,3 +1118,14 @@ This checkpoint adds the latest French reverse-content comparison. It does not a
 - Portuguese exact HEAD `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7`: Reference QA run `46396477893` succeeded; Validate static site run `46396477886` was still in progress at the last poll.
 - Spanish pre-handoff HEAD `cf65a8f6f457a8dc177bd063a1b15b37f6506047`: QA run `46397064028` was in progress. This handoff update advances the Spanish audit branch; verify the workflow on the resulting HEAD before reporting final CI status.
 - All three PRs remain open/draft/unmerged. No merge was performed.
+
+
+## 2026-11-30 final verification checkpoint — CI outcomes
+
+- Portuguese exact branch HEAD `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7` passed both required workflows:
+  - Reference QA `46396477893` — success.
+  - Validate static site `46396477886` — success.
+- Spanish QA run `46397064028` completed successfully on `cf65a8f6f457a8dc177bd063a1b15b37f6506047`. The current Spanish audit branch subsequently advanced with documentation-only handoff updates; no grammar article or code changed after that successful QA. No run was returned for the final handoff-only HEAD.
+- French has no workflow run returned for its latest documentation-only audit commits. CI status is unverified, not green.
+- The three `main` branch SHAs remained unchanged at the last check: Portuguese `a0ddc6db8580aa93e8d14bcf1154d23d3788013b`, French `1359e9c8a0673f2f77b13bbe416a24a2a716b04a`, Spanish `774c5133fc0297a9e885e95144b237ce875e519a`.
+- PR #14 (Portuguese), #5 (French) and #32 (Spanish) remain open, draft and unmerged.

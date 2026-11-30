@@ -1173,3 +1173,18 @@ The PCIC intonation gap identified in the prior checkpoint is now addressed by [
 
 **Next concrete action:** move beyond the prosody inventory. Use the PCIC functional inventory to map communicative functions to existing grammatical exponents, starting with social interaction and discourse structuring (greetings, address, turn-taking, repair, reformulation and sequencing). Do not create another article until the current owners have been checked at body level and a specific gap is demonstrated.
 
+
+
+## 2026-11-30 content implementation checkpoint — conversation management
+
+The PCIC interaction gap identified in the prior checkpoint is now addressed by [PR #36 — Add draft guide to Spanish conversation management](https://github.com/ClippyFirst/Spanish-Grammar/pull/36).
+
+- Adds `src/content/es/fundamentals/conversation-management.mdx` and related-topic links from discourse connectors, discourse fillers, forms of address, modality/speech acts, questions, interjections and intonation.
+- Covers opening/closing contact, taking/holding/yielding turns, polite interruption, backchanneling, clarification requests, self-repair and register-sensitive mitigation.
+- Sequencing and reformulation remain in the existing discourse-connectors page; turn-holding fillers remain in discourse-fillers. The new page links to those owners instead of duplicating their inventories.
+- The first QA attempt found unquoted colons in the three YAML title fields. They were quoted; exact content HEAD `1ceeeb82773a9caa7c2ed95280734a10b3333c16` then passed full QA (run 46456766724).
+- The article remains `review_status: draft`; no canonical ID or status upgrade was introduced.
+- This handoff-only commit advances the PR #36 head. Recheck QA on the resulting exact SHA before calling the latest tip green.
+
+**Next concrete action:** continue the PCIC construction/interpretation-of-discourse inventory. Check existing reference, deixis, anaphora, information-structure and discourse-relation owners at body level; only propose another page if a specific descriptor family has no adequate owner. Keep any new content in draft pending claim-level review.
+

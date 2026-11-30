@@ -252,3 +252,30 @@ The official PCIC pronunciation inventories confirm that the five headings are a
 #### Implementation implication
 
 If a new owner is approved, prioritize a focused pronunciation/prosody sequence rather than a single overloaded alphabet article. The first scope should include A1–A2 rhythm and pause foundations, melodic-unit segmentation and basic contours, syllable/stress vs written accent, and the articulatory/phoneme baseline. B1–B2 and C1–C2 additions should then extend syntax–prosody alignment, tempo, discourse pause functions, register and regional variation. This is a scoped implementation recommendation, not authorization to modify article bodies.
+
+
+## 10.5. Direct page-body verification — pronunciation/prosody owners
+
+A second pass inspected the full bodies of the highest-signal candidate pages on the audit branch. This confirms the difference between real segmental/orthographic coverage and the still-unproven prosodic inventory.
+
+| Page | Verified content in body | What it does not establish |
+|---|---|---|
+| fundamentals/alphabet-pronunciation.mdx | Five-vowel baseline; selected consonants and grapheme contrasts (j/g, c/z/s, r/rr, ll/y, h); selected regional contrasts; a short lexical-stress note. | No syllable inventory, melodic-unit segmentation, intonation contour system, rhythm, pause taxonomy, phonological group or connected-speech progression. |
+| fundamentals/reading-rules.mdx | Orthographic decoding rules for c/g/q/gu/gü, r/rr, y/ll, b/v and x, with selected learner errors. | Grapheme-to-sound rules do not establish phonological processes in running speech, phrase-level prosody or a full allophone inventory. |
+| spelling/diphthongs-hiatus.mdx | Syllable division, diphthongs, triphthongs, hiatus and their relationship to written accentuation. | Syllabification in lexical forms does not establish cross-word resyllabification, rhythmic grouping or phrase stress. |
+| spelling/accent-marks.mdx and stress-and-accents-review.mdx | Lexical stress classes (aguda, llana/grave, esdrújula, sobresdrújula), written accent rules and diacritic distinctions. | Orthographic tilde rules do not establish intonational prominence, tonic/atonic grammatical categories or phrase-level stress. |
+| sentence-structure/questions.mdx and tag-questions.mdx | Question strategies, question-word forms, confirmation tags and contextual notes on intonation/pragmatic interpretation. | No systematic inventory of melodic units or declarative/interrogative/exclamative/imperative contours with perception and production progression. |
+| conjunctions/discourse-fillers.mdx | Discourse markers and fillers, including their role in organizing a turn and signalling a pause/reformulation. | Mentioning a pause is not teaching obligatory/virtual/filled pause types, phonological groups, rhythm, timing or tempo. |
+| spelling/punctuation-capitalization.mdx | Explicit warning that a comma is not simply a pause; syntactic punctuation and clause boundaries. | Punctuation rules are not a substitute for prosodic phrasing or speech rhythm. |
+| sentence-structure/word-order.mdx | Topic/focus, marked order and information structure. | Information structure is relevant to prosody but does not itself teach acoustic contours or their production. |
+| sentence-structure/relative-clauses.mdx | A draft page with syntactic and punctuation treatment of relative clauses. | Its current draft status and syntactic focus mean it is not evidence of a verified prosody owner. |
+
+### Refined disposition
+
+1. **Segmental and orthographic foundations are present:** selected phoneme/grapheme correspondences, regional realizations, syllable division, vowel sequences and lexical stress are genuinely taught.
+2. **Prosody remains partial/distributed:** question and speech-act pages provide local contexts, but there is no systematic progression for melodic units and intonation contours.
+3. **Rhythm and pauses remain the strongest confirmed gap candidate:** the inspected discourse-fillers and punctuation pages do not cover the PCIC A1–A2 foundations (rhythm perception, obligatory/virtual/filled pauses and phonological group), nor B1–C2 extensions (syntax/information-structure alignment, tempo and paralinguistic pause functions).
+4. **Connected-speech resyllabification remains unproven:** the current syllable article treats lexical syllabification and vowel sequences, not cross-word boundary processes.
+5. **Do not collapse pronunciation into spelling:** a future content plan should keep phoneme/allophone inventory, orthographic decoding, syllable/stress, intonation, rhythm/pauses and connected speech as related but distinct descriptor families.
+
+This body-level verification supports a focused prosody gap proposal, but does not itself authorize article creation or edits. Before implementation, define a bounded page architecture and map each in-scope PCIC descriptor to its owner and example.

@@ -1100,3 +1100,21 @@ This checkpoint supersedes the earlier 2026-11-30 notes where they describe the 
 2. Continue French reverse-content comparisons in priority order, with the placeholder-token issue treated as a blocker to any content migration; do not change source articles or redirects.
 3. Continue Spanish PCIC descriptor mapping outside pronunciation/prosody; do not implement the proposed rhythm page until the user separately approves content creation.
 4. Update each PR summary/handoff only when exact branch/CI state is verified. Never merge PRs or alter `main` without separate explicit approval.
+
+
+## 2026-11-30 later continuation checkpoint — French quotation cluster and CI follow-up
+
+This checkpoint adds the latest French reverse-content comparison. It does not authorize content migration, redirects, deletion, PR merge or changes to `main`.
+
+### French-Grammar — quotation cluster
+
+- Compared unmapped `quotation.md` and `quoting.md` against canonical FR-620 `quotation-punctuation.md` and FR-057 `direct-indirect-speech-punctuation.md`.
+- FR-620 owns quotation typography (guillemets, spaces, colon, dialogue dash and punctuation); FR-057 owns direct/indirect speech punctuation. The broader `quotation.md` also covers verbatim vs embedded citation, source framing, nested quotation and deictic/pronoun/tense shifts, so its content must be split across quotation and reported-speech owners after exact destination verification. The shorter `quoting.md` is largely duplicative.
+- Literal `§§MDEMPH<number>§§` placeholders were counted in `quotation.md` (26), `quoting.md` (6) and FR-620 (15); FR-057 had none. Together with extraction and nominal-utterance clusters, this confirms the placeholder issue affects multiple canonical and orphan pages. Treat it as a content-integrity blocker; do not invent replacements.
+- Latest French branch SHA at this checkpoint: `8dd15128ae6c4f11a95f9d97b89f2a4df202f960`; PR #5 remains open/draft/unmerged. No workflow run was returned for the latest documentation-only commit.
+
+### Current CI follow-up before this handoff update
+
+- Portuguese exact HEAD `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7`: Reference QA run `46396477893` succeeded; Validate static site run `46396477886` was still in progress at the last poll.
+- Spanish pre-handoff HEAD `cf65a8f6f457a8dc177bd063a1b15b37f6506047`: QA run `46397064028` was in progress. This handoff update advances the Spanish audit branch; verify the workflow on the resulting HEAD before reporting final CI status.
+- All three PRs remain open/draft/unmerged. No merge was performed.

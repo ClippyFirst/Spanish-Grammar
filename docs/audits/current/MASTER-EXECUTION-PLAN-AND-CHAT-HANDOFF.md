@@ -991,3 +991,45 @@ Current refined assessment:
 ### Handoff QA rule
 
 This handoff update creates a new documentation-only commit. Verify the exact resulting Spanish audit HEAD and its QA workflow before describing the current tip as green. A successful run on `8a2d01e4bc6c5a194e961d6f6eaf9f3cbc3b51be` does not certify the new handoff commit.
+
+
+## 2026-11-30 continuation checkpoint — three-repository audit
+
+This checkpoint supersedes the earlier Portuguese progress and next-action snapshot above where they conflict. All work remains documentation-only on the existing audit branches.
+
+### Portuguese-Grammar — section AG completed
+
+- Structural crosswalk now covers units **1–813 of 889**.
+- Running totals: **597 dedicated/plausible embedded candidate owners and 216 partial units**. These are structural mappings, not content closure.
+- Section AG (conjunctions/connective expressions, units 782–813) identifies the key taxonomic risk: coordinating conjunctions must be distinguished from mobile connective adverbs and discourse markers. It also records incomplete correlative patterns and four draft-status clause owners.
+- Both INVENTORY-CATALOG-CROSSWALK-2026-11-29.md and REFERENCE-BENCHMARKS-AND-COVERAGE-REASSESSMENT-2026-11-29.md were updated.
+- Next: section AH, interjections and exclamative expressions (units 814–830), then section AI (831–853), followed by AJ (854–889). Structural mapping must still be followed by claim-level review.
+
+### French-Grammar — pronunciation/reading-rule cluster expanded
+
+- Reverse-content disposition now includes a body-level comparison of reading-rules.md, schwa-e-caduc.md, silent-final-consonants.md and silent-final-vowels.md against FR-018/019, FR-027–032.
+- reading-rules.md has a distinct cross-topic decoding algorithm and should not be discarded as a simple duplicate; retain as a concise support overview if useful.
+- The schwa orphan largely overlaps canonical FR-027. The silent-final orphans contain some additional heuristics and practice to migrate selectively.
+- Keep liaison, enchaînement and élision distinct. Do not infer that a final written vowel itself creates liaison.
+- Reverse disposition and benchmark documents were updated. No source article, route, redirect or taxonomy was changed.
+- Next: continue the remaining orphan clusters, prioritising material whose learner-facing diagnostics/examples are not preserved by canonical destinations. Migration/deletion remains separate and requires explicit redirect and route verification.
+
+### Spanish-Grammar — PCIC prosody body verification
+
+- The detailed PCIC map now includes direct body-level verification of the principal pronunciation/prosody candidate pages.
+- Confirmed real coverage: grapheme/phoneme examples, selected consonant/vowel contrasts, syllable division, diphthongs/triphthongs/hiatus and lexical/written stress.
+- Still partial/unproven: phrase stress, melodic-unit segmentation, systematic intonation contours, rhythm, pause types, phonological groups, tempo and connected-speech resyllabification.
+- The strongest gap candidate is rhythm and pauses, already introduced by PCIC at A1–A2. Questions, tag questions and discourse fillers provide local adjacent coverage, not a full prosody curriculum.
+- Updated PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md and PCIC-INVENTORY-CROSSWALK-2026-11-29.md. No article body or architecture was changed.
+- Next: define a bounded page architecture and descriptor-to-owner map before proposing new article content; preserve the distinction between pronunciation, orthography and prosody.
+
+### Live PR and CI snapshot — 2026-11-30
+
+- Portuguese PR [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14): open, draft, unmerged. On branch HEAD e7836f4edc60ae0385ec2d1a30edfe2cd033c2ee, Reference QA run 46383293797 completed successfully; Validate static site run 46383293566 was still in progress at the last poll. Recheck the exact latest HEAD and final run conclusion.
+- French PR [#5](https://github.com/ClippyFirst/French-Grammar/pull/5): open, draft, unmerged. No workflow runs were visible for the current audit branch at the last poll; do not report CI green.
+- Spanish PR [#32](https://github.com/ClippyFirst/Spanish-Grammar/pull/32): open, draft, unmerged. The latest successful QA run 46378191188 was on the previous branch HEAD cad556bef25630aa390a0f92b19c02656c78b8a2, not on the subsequent documentation commit. No run for the then-current HEAD 4c061a4b1a3fc15717ffd9fb794167e49b4d1624 was visible. Recheck; do not report the new tip as green.
+- The above are point-in-time observations. After this handoff commit, re-fetch all three branch SHAs, PR head SHAs and workflow runs before any final status claim.
+
+### Scope and safety
+
+Continue only on audit/coverage-benchmark-2026-11-29. Do not modify main, merge or close PRs, alter article bodies/frontmatter, delete orphan pages, add redirects, or mass-upgrade editorial statuses without a separate explicit approval. Firecrawl is not to be used. Do not describe structural mapping or successful CI as linguistic verification.

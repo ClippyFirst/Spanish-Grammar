@@ -1,0 +1,114 @@
+# Spanish Grammar Repository Completion Implementation Plan
+
+> **For agentic workers:** Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox syntax for tracking.
+
+**Goal:** Bring Spanish-Grammar to evidence-backed, learner-useful, technically verified completion without confusing structural coverage with linguistic certification.
+
+**Architecture:** Preserve Astro/MDX/TypeScript, stable URLs, and the current grammar-reference product model. Finish the PCIC crosswalk, integrate the stacked content changes, then perform claim-level, regional, navigation, accessibility, and release QA.
+
+**Tech Stack:** Astro, MDX, TypeScript, Node.js, Pagefind, GitHub Actions, PCIC, RAE/ASALE references.
+
+**Spec:** `docs/audits/current/MASTER-EXECUTION-PLAN-AND-CHAT-HANDOFF.md`, `COMPREHENSIVE-COMPETENCY-AUDIT-2026-10-18.md`, and the PCIC crosswalk in PR #32.
+
+## Global Constraints
+
+- Keep the product a grammar reference, not an LMS or mandatory course.
+- Preserve stable canonical article paths and IDs.
+- Distinguish grammaticality, norm, frequency, register, region, pragmatics, and hypotheses.
+- Do not generalize a form to all Spain or all Latin America without evidence.
+- Use RAE/ASALE, PCIC, and suitable specialist sources for claims; corpus evidence does not by itself establish a norm.
+- Do not mass-upgrade `review_status` to verified.
+- Do not merge, close, retarget, or publish PRs without explicit approval.
+- Treat exact-HEAD QA, browser testing, accessibility, SEO, and publication readiness as separate gates.
+
+## Review Focus
+
+- A 208-page inventory can look complete while individual claims/examples remain unverified.
+- Regional variation can be erased by a generic “Spain vs Latin America” label.
+- New overview pages can duplicate existing specialist pages or overstate coverage.
+- A green build does not prove browser, accessibility, search, or deployment behavior.
+- Stacked PRs can be individually green but based on stale dependency commits.
+
+---
+
+### Task 1: Integrate and verify the current PR #32–37 stack
+
+**Files:** PR #32 audit crosswalk; PR #33–37 content pages, metadata, and handoff.
+
+- [ ] Reconcile exact current base/head SHAs for #32–37.
+- [ ] Synchronize #33 with the current #32 audit branch; #33 is currently based on an older #32 SHA and reports non-mergeable.
+- [ ] Re-synchronize #34–37 against their immediate dependency after #33 changes.
+- [ ] Ensure #36 has an exact-HEAD QA run; #37's green run is useful but does not replace #36's own status.
+- [ ] Preserve all PRs as draft and unmerged; do not retarget or close them.
+- [ ] Record exact test/workflow results for each final branch head.
+
+### Task 2: Complete the PCIC coverage crosswalk
+
+**Files:** `docs/audits/current/*PCIC*`, competency matrix, topic coverage matrix, handoff.
+
+- [ ] Reconcile all PCIC grammar, pronunciation/prosody, orthography, functions, and pragmatic-strategy descriptors with current canonical articles.
+- [ ] Give every descriptor a disposition: sufficient, partial, absent, duplicate, out of scope, or research required.
+- [ ] Separate missing topics from insufficient depth, examples, metadata, navigation, and evidence.
+- [ ] Confirm the 208-article/17-category baseline against the live tree.
+- [ ] Preserve the crosswalk's limits; structural mapping is not claim-level verification.
+
+### Task 3: Finish bounded interaction and prosody content work
+
+**Files:** `rhythm-pauses-timing.mdx`, `connected-speech-resyllabification.mdx`, `intonation-and-melodic-units.mdx`, `conversation-management.mdx`, demonstrative/pronoun pages.
+
+- [ ] Validate the current content and source locators in PR #33–37.
+- [ ] Check examples, regional caveats, terminology, and Ukrainian explanations against the cited sources.
+- [ ] Ensure overview pages link to, rather than duplicate, existing specialist pages.
+- [ ] Keep draft status until the declared scope is independently reviewed.
+- [ ] Run exact-HEAD QA after integration.
+
+### Task 4: Complete high-risk claim-level review
+
+**Files:** canonical pages and claim-level audit/coverage matrices.
+
+- [ ] Review article/zero-article distinctions and cross-page consistency.
+- [ ] Review `ser/estar/hay`, event-location readings, and copular complements.
+- [ ] Review tense/aspect and regional distribution of compound tenses.
+- [ ] Review subjunctive, conditional, sequence of tenses, and mood selection.
+- [ ] Review `por/para`, personal `a`, valency, clitic placement, and tonic-pronoun doubling.
+- [ ] Review agreement, relative clauses, negation, and high-impact Ukrainian translations.
+- [ ] For each change, record the exact claim, direct source locator, decision, uncertainty, and affected pages.
+
+### Task 5: Complete regional and register validation
+
+**Files:** `SPANISH-VARIETY-COVERAGE-MATRIX-2026-10-18.md`, canonical content, claim ledger.
+
+- [ ] Check the regional scope of every material usage claim.
+- [ ] Use country/subregion labels where evidence supports them; do not use a continent-wide label as a shortcut.
+- [ ] Review voseo, address systems, imperatives, clitics, leísmo/laísmo/loísmo, tense/aspect, subjunctive, pronunciation and pragmatic routines.
+- [ ] Separate neutral editorial recommendations from actual shared dialect features.
+- [ ] Mark insufficient evidence as unverified rather than filling gaps with intuition.
+
+### Task 6: Complete metadata, navigation, and search quality
+
+**Files:** frontmatter, canonical topic registry, related links, Pagefind/search audits.
+
+- [ ] Verify every canonical topic has one appropriate owner or an explicit justified multi-page relationship.
+- [ ] Review prerequisites/related/contrast links for useful direction and no loops or dead targets.
+- [ ] Verify page statuses, source locators, title/description metadata, and stable URLs.
+- [ ] Test search for accents, partial queries, aliases, and multiword queries.
+- [ ] Avoid adding new topics unless a demonstrated PCIC or learner-facing gap remains.
+
+### Task 7: Complete technical, browser, accessibility, and SEO QA
+
+**Files:** workflows, route/navigation components, build configuration, QA report.
+
+- [ ] Verify current npm scripts and exact-HEAD full QA.
+- [ ] Investigate any Pages 404 separately from grammar QA.
+- [ ] Test home, categories, search, comparison pages, complex MDX/tables, and all new pages.
+- [ ] Test mobile/desktop, keyboard, focus, zoom 200%, screen-reader names, contrast, and reduced motion.
+- [ ] Verify console/runtime errors, overflow, sitemap, robots, canonical URLs, Pagefind, and deployed base paths.
+- [ ] Record browser/version, viewport, URL, date, result, and defects; keep the gate open if browser access is unavailable.
+
+### Task 8: Final review and release readiness
+
+- [ ] Re-check all PR dependencies, base/head, review state, and exact-head CI.
+- [ ] Perform whole-branch review; fix Critical/Important findings with RED→GREEN tests.
+- [ ] Record deferred minors and unresolved evidence limits.
+- [ ] Prepare a release-readiness report.
+- [ ] Ask for explicit merge/publish approval; do not merge or deploy before it.

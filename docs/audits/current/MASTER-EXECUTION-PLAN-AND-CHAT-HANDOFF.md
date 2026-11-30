@@ -1033,3 +1033,24 @@ This checkpoint supersedes the earlier Portuguese progress and next-action snaps
 ### Scope and safety
 
 Continue only on audit/coverage-benchmark-2026-11-29. Do not modify main, merge or close PRs, alter article bodies/frontmatter, delete orphan pages, add redirects, or mass-upgrade editorial statuses without a separate explicit approval. Firecrawl is not to be used. Do not describe structural mapping or successful CI as linguistic verification.
+
+
+## 2026-11-30 superseding checkpoint — latest continuation
+
+This section supersedes the earlier 2026-11-30 continuation snapshot above where the Portuguese progress or CI state has changed.
+
+### Updated Portuguese progress
+
+Sections AH and AI are now complete in the structural crosswalk:
+- AH, interjections/exclamatives (814–830): 0 reviewed/published structural closures; 17 partial. The interjections and exclamatives owners, plus focused exclamative/intonation owners, are draft-status.
+- AI, sentence types/polarity/illocutionary force (831–853): 4 dedicated/plausible embedded published owners; 19 partial. Strongest published coverage is declarative baseline, interrogatives, imperative paradigms and negation. Advanced sentence-type distinctions remain partial or draft-status.
+- Cumulative Portuguese progress: units **1–853 of 889**, **601 dedicated/plausible embedded candidate owners and 252 partial units**.
+- Both Portuguese crosswalk and benchmark documents were updated. Next is AJ, additional constituent/discourse structures (854–863), followed by AK and AL.
+
+### Updated exact-head CI snapshot before this handoff update
+
+- Portuguese branch HEAD 96945eaa716607a6a19c23fd8c430b9737e53578: Reference QA run 46383767213 succeeded on exact HEAD. Validate static site run 46383767212 was still running; its static job had completed checkout/Node setup and was installing dependencies. Do not call it green until the exact run concludes successfully.
+- French branch HEAD ec613b35e9a97819ef448ea67976843341d79f07: no workflow runs visible for the branch; no CI claim.
+- Spanish branch HEAD b27d057b6f5c7771d59bba5cf7ecd3d4c8b04d57: QA run 46383515182 succeeded on exact HEAD.
+
+This handoff update itself creates a new Spanish documentation commit. Re-fetch the new Spanish HEAD and its QA run before describing the new tip as green. No PR was merged and all three PRs remain drafts.

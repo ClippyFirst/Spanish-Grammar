@@ -921,3 +921,73 @@ The branch `docs/grammar-reference-architecture-2026-10-18` was live at `eea5fa3
 - The pass includes the three article-page role/link edits, claim audit §67, coverage matrix §67, high-risk audit §9, and the handoff checkpoint at that SHA.
 - This QA-result note creates a documentation-only commit; verify CI on the exact new HEAD before reporting the current tip as green.
 - **Next action:** inspect the live markup-normalization backlog and choose one high-risk page with a visible source-level mixed-emphasis candidate. Compare the raw MDX with the normalization plugin and rendered/build expectations before changing anything; do not bulk-rewrite the remaining candidates because the current scanner flags candidates, not proven rendered defects.
+
+
+---
+
+## Cross-repository audit continuation — live handoff (2026-11-30)
+
+This section records the approved parallel coverage/reverse-content audit for the three Ukrainian-language grammar repositories. It is a dated operational snapshot, not a replacement for the historical entries above. Continue on the existing audit branches; do not merge, close, rebase, retarget or alter their base branches without explicit approval.
+
+### Active PR and CI state at handoff
+
+| Repository | Audit PR | State | Base SHA | Current audit HEAD | Exact-HEAD CI |
+|---|---:|---|---|---|---|
+| `ClippyFirst/Portuguese-Grammar` | [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14) | open, draft, unmerged | `a0ddc6db8580aa93e8d14bcf1154d23d3788013b` | `012c58dc995297f1d3625bd3b3665041472dd526` | Reference QA run `46373377348` and Validate Static run `46373377393` were queued when checked. Poll both; do not infer success from earlier SHAs. |
+| `ClippyFirst/French-Grammar` | [#5](https://github.com/ClippyFirst/French-Grammar/pull/5) | open, draft, unmerged | `1359e9c8a0673f2f77b13bbe416a24a2a716b04a` | `8091981d3d37fbd96263811e36334e438b3803af` | No workflow runs were visible for this exact HEAD. Do not report CI green. |
+| `ClippyFirst/Spanish-Grammar` | [#32](https://github.com/ClippyFirst/Spanish-Grammar/pull/32) | open, draft, unmerged | `774c5133fc0297a9e885e95144b237ce875e519a` | `8a2d01e4bc6c5a194e961d6f6eaf9f3cbc3b51be` | QA run `46371856948` completed successfully on this exact HEAD. A handoff-doc update creates a new HEAD; verify the resulting SHA separately. |
+
+All three branches are `audit/coverage-benchmark-2026-11-29`. The recorded base SHAs are unchanged. All PRs remain drafts and unmerged. No `main` branch, article body, article frontmatter, route, redirect or taxonomy implementation was changed during this continuation; changes in this batch are audit documentation only.
+
+### Portuguese-Grammar — completed structural crosswalk through unit 412
+
+The inventory/catalog crosswalk now covers sections A–Q, units 1–412. Current structural totals: **299 dedicated/plausible embedded candidate owners and 113 partial units**. These are not claim-level closure or a quality score.
+
+New sections completed in this continuation:
+- L — mood and modality, units 289–312: 19 candidate owners / 5 partial.
+- M — infinitive, gerund and participle, units 313–340: 25 / 3.
+- N — verbal periphrases and aspectual constructions, units 341–360: 18 / 2.
+- O — `se` and related constructions, units 361–373: 13 / 0.
+- P — negation, units 374–390: 14 / 3.
+- Q — questions and interrogatives, units 391–412: 20 / 2.
+
+Concrete findings to retain:
+- The `comecar-a` catalog title advertises começar a / continuar a / deixar de, but the selected page body explains only começar a. Treat this as a real catalog/body mismatch; do not count a title as substantive coverage.
+- `infinitival-reduced-clauses`, `gerundial-reduced-clauses) and `modal-clauses` have catalog rows while their module entries are marked `status: draft`. The inspected loader selects pages by catalog ID from all modules without filtering editorial status. This is a publication-policy question; no code was changed.
+- Draft rhetorical-question and sentence-type/intonation pages are similarly catalog-linked despite `status: draft`.
+- The next structural section is R, sentence structure and syntax (unit 413 onward). Keep syntax, information structure, clitic order, ellipsis, subordination and discourse functions distinct.
+
+### French-Grammar — reverse-content audit expanded
+
+The reverse-content disposition document now records further source-to-canonical comparisons. Newly confirmed/high-value findings:
+- `subordination.md` has stale in-body FR-475–FR-484 labels that conflict with the current matrix. These labels must not be copied into frontmatter or used as mapping evidence. A separate FR-485–FR-494 collision had already been recorded in `indirect-speech.md`.
+- `verb-groups.md) concerns morphological conjugation groups I/II/III. Its correct owner is FR-291 `verb-types.md`, not FR-007 `verb-phrase.md` or FR-450 `verb-group-expansion.md` (syntactic groupe verbal). The earlier candidate mapping is corrected in the audit.
+- `complex-sentences.md`, `subordination.md), `relative-clauses.md) and `temporal-conjunctions.md) contain synthesis, algorithms, examples and exercises not demonstrably preserved by shorter canonical owners.
+- `reading-rules.md) is a cross-topic decoding overview; preserve its integrated reading algorithm while distributing phonological phenomena to the relevant canonical pages.
+- The demonstrative and indefinite pronoun overviews span multiple canonical owners; the two-verb infinitive-pronoun guide is substantially more detailed than the short canonical pronoun-order page. Preserve its clitic-host decision procedure, two-complement cases, faire/laisser/perception examples and Ukrainian contrast.
+- All inspected canonical targets remain `status: review). No mass status upgrade, article edit, deletion, redirect or route change has been made.
+- Continue reviewing the remaining orphan/review articles by content clusters. Before any migration or retirement, compare unique examples, diagnostics, exercises and Ukrainian contrasts at claim level; do not treat a matrix path as proof of content equivalence.
+
+### Spanish-Grammar — PCIC prosody reassessment
+
+A recursive tree check and body-level lexical search covered all **208 MDX articles** under `src/content/es/`, supplemented by direct inspection of the high-signal pronunciation, spelling, question, tag-question, word-order, interjection and discourse pages.
+
+Current refined assessment:
+- Syllable division, diphthongs, triphthongs and hiatus have real coverage.
+- Written accentuation and stress classes have real but partial coverage; they do not substitute for phrase stress or prosodic phrasing.
+- Intonation appears in question/tag-question and information-structure contexts, but a systematic contour inventory and production/perception progression were not found.
+- Rhythm, pause types, timing/speech rate and phonological groups are a strong likely in-scope gap candidate.
+- Connected-speech resyllabification remains unproven; syllable division in citation forms does not establish running-speech boundary processes.
+- Do not create a new article solely from a keyword scan. First map the exact PCIC descriptors, intended scope and level progression; preserve the distinction between pronunciation, orthography and prosody.
+
+### Next execution order
+
+1. Poll Portuguese Reference QA and Validate Static on exact HEAD `012c58dc995297f1d3625bd3b3665041472dd526`. If either fails, inspect the actual failing step before editing; do not infer grammar failure from infrastructure-only failures.
+2. Continue Portuguese section R from the canonical inventory, beginning at unit 413. Update both the crosswalk and benchmark checkpoint, maintain running totals and distinguish candidate mapping from claim-level closure.
+3. Continue French reverse-content disposition for the remaining review/orphan cluster. Prioritise content likely to be lost on retirement; correct mapping errors in the audit record before considering any content migration.
+4. Continue Spanish PCIC descriptor-to-article mapping and claim-level verification for prosody. Only propose a new article after confirming the descriptor gap against the full inventory and current page bodies.
+5. Keep all edits on the three existing audit branches. No PR merge, main-branch write, route/redirect change, deletion or mass status upgrade without explicit approval.
+
+### Handoff QA rule
+
+This handoff update creates a new documentation-only commit. Verify the exact resulting Spanish audit HEAD and its QA workflow before describing the current tip as green. A successful run on `8a2d01e4bc6c5a194e961d6f6eaf9f3cbc3b51be` does not certify the new handoff commit.

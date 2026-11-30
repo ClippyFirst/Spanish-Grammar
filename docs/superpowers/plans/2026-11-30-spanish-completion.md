@@ -49,7 +49,7 @@
 - [ ] Reconcile all PCIC grammar, pronunciation/prosody, orthography, functions, and pragmatic-strategy descriptors with current canonical articles.
 - [ ] Give every descriptor a disposition: sufficient, partial, absent, duplicate, out of scope, or research required.
 - [ ] Separate missing topics from insufficient depth, examples, metadata, navigation, and evidence.
-- [ ] Confirm the 208-article/17-category baseline against the live tree.
+- [x] Confirm the 208-article/17-category baseline against the live tree (rechecked 2026-12-01 at PR #32 HEAD c82d242; 208 MDX files, 17 categories, counts unchanged).
 - [ ] Preserve the crosswalk's limits; structural mapping is not claim-level verification.
 
 ### Task 3: Finish bounded interaction and prosody content work

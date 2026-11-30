@@ -197,3 +197,29 @@ The scan was supplemented by direct reading of the high-signal pages and nearby 
 **Conclusion:** the broad search supports promoting rhythm/pauses/timing from a filename-only suspicion to a strong likely in-scope gap candidate. It still does not authorize creating a new article without first checking the intended scope and the precise PCIC descriptor set. If implemented, the focused owner should cover perception and production, rhythm, pause types, tempo/speech rate, phonological groups, syntax/information-structure interactions and regional/register notes; do not overload the alphabet or spelling pages.
 
 **Limitations:** this is a systematic lexical/body scan plus targeted manual inspection, not a semantic proof that no indirect explanation exists. A term may be expressed without the searched label; any newly discovered candidate should be assessed by explanation, examples, constraints and level progression rather than word occurrence alone.
+
+
+### 10.3. Full 208-article body scan — multilingual lexical sweep and false-positive review
+
+The recursive source tree contains **208 MDX articles** under `src/content/es/`. Every article body was fetched and searched in batches. The second sweep expanded beyond Spanish/English labels to Ukrainian content terms, including phonetic/prosodic vocabulary, rhythm, pauses, tempo, speech rate, stress and syllabification. This was important because the explanatory prose is primarily Ukrainian, while filenames and metadata may be Spanish or English.
+
+**No article body was found that teaches a systematic rhythm–pause–timing framework.** Matches were checked in context rather than counted mechanically:
+
+- `conjunctions/discourse-fillers.mdx` says discourse markers can signal a pause, reformulation or speaker stance. This is a pragmatic use of fillers, not instruction on pause types, placement, duration, phonological grouping or timing.
+- `spelling/punctuation-capitalization.mdx` warns that a comma is not merely a pause and should not be inserted solely because a pause is heard. This is a useful orthographic/syntactic warning, not prosody instruction.
+- `sentence-structure/relative-clauses.mdx` refers to syntactic and prosodic organization when distinguishing relative-clause interpretations. It does not explain phrase-level prosodic structure or teach its production/perception.
+- `micro-constructions/emphatic-reduplication.mdx` notes separate stress/intonational prominence in emphatic repetition. This is construction-specific, not a general stress/intonation system.
+- `fundamentals/alphabet-pronunciation.mdx` includes phonetic contrasts, regional pronunciation and a short stress account; it does not cover the PCIC rhythm/pause/timing descriptors.
+- `spelling/diphthongs-hiatus.mdx` is a real syllable/vowel-sequence owner; `spelling/accent-marks.mdx` and `spelling/stress-and-accents-review.mdx` are real written-accent/lexical-stress owners. They remain distinct from connected-speech resyllabification and phrase-level prosody.
+- `regional/caribbean.mdx`, `regional/colombia-canarias.mdx`, `regional/rioplatense.mdx` and `regional/southern-cone.mdx` mention selected regional phonetic realizations or stress patterns. They do not constitute a systematic allophone inventory or an integrated prosodic account.
+
+The lexical sweep also returned many false positives: “ритм” appeared in generic prose meaning a workflow or pattern; “наголос” in imperative-clitic spelling and regional voseo examples; “фонетичний” in the coordinating conjunction y/e/o alternation and object-pronoun se; “пауза” in discourse-marker or punctuation contexts. These matches were individually interpreted by their surrounding explanation, not treated as evidence of PCIC prosody coverage.
+
+**Refined disposition:**
+1. Rhythm, pause types, speech rate/tempo, phonological groups and pause–syntax correspondence: **strong likely in-scope gap candidate**, with no substantive article-level owner found.
+2. Connected-speech resyllabification: **unproven / likely partial**; syllable division in words and vowel sequences does not establish resyllabification across word boundaries.
+3. Intonation: **partial/distributed**; there are construction-specific and pragmatic mentions, but no systematic melodic-unit segmentation, contour inventory or perception/production progression.
+4. Syllables, vowel sequences and lexical stress: **genuine but bounded coverage**; retain the distinction between syllabification, lexical stress, written accentuation, phrase stress and prosodic phrasing.
+5. Phoneme/allophone variation: **partial/distributed**; regional pages cover selected contrasts and realizations, not a demonstrated full inventory with conditioning environments.
+
+This is stronger evidence than a filename-only or targeted-page audit, but remains a lexical-plus-contextual semantic audit. It cannot prove that no explanation is expressed using unsearched terminology. Before authoring a new topic, map each PCIC descriptor to an explicit claim, explanation, example, learner operation and CEFR progression, and check for any semantically equivalent passage missed by the term sweep. No article, frontmatter, route or taxonomy file was changed.

@@ -204,3 +204,8 @@ A fresh recursive Git tree inventory was run against the current PR #32 head `c8
 | **Total** | **208** |
 
 This matches the earlier `main` baseline count in Section 2 exactly. The count verifies the repository's current article/category structure only; it does not verify PCIC descriptor coverage or claim-level correctness. The tree response was complete (`truncated: false`).
+
+
+## Progress record — 2026-12-01: PCIC §4 rhythm/pause source reconciliation
+
+Opened the official A1–A2, B1–B2 and C1–C2 pronunciation inventories and reconciled §4.1–4.2 descriptor progression in the detailed crosswalk. The audit now records: A1–A2 rhythmic tendency, obligatory/virtual/filled pauses and phonological group; B1–B2 no-pause syntactic groupings, pause–syntax/information alignment and andante tempo; C1–C2 emotional/paralinguistic pauses and discourse-sensitive tempo. Exact examples and section locators are recorded in the companion detailed mapping. The gap remains in-scope and unresolved: adjacent filler/punctuation articles do not provide the required instruction. This is a source-audit checkpoint, not article implementation or PCIC closure.

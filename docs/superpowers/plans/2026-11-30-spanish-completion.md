@@ -159,3 +159,8 @@ Produced `docs/audits/current/PCIC-SOCIAL-RELATIONS-CROSSWALK-2026-12-01.md`, a 
 ## Progress record — 2026-12-01: PCIC social-routines overview implementation
 
 Implemented the proposed single levelled overview on the existing PR #32 audit branch. The new draft page maps 21 PCIC §5 functions to selected levelled exponents, preserves the B1–B2-only status of §5.19–5.20, and links to specialist owners rather than duplicating their full teaching content. Added a focused regression check to `npm run qa`; RED was observed on the test-only commit because the article did not yet exist, and the check passed after the page was added. Exact-head full QA passed on `2232f6cf9ef9266ab42c954dcabe4cc7ee63e72a` ([run 46669351798](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46669351798)). The page remains draft; no mass status upgrade or PR #33 synchronization was performed.
+
+
+## Progress record — 2026-12-01: PCIC Funciones §6 discourse-structuring crosswalk
+
+Added a 31-position descriptor-to-owner map in `docs/audits/current/PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md` §10.15, using the official PCIC index's level availability. Explicitly separated chapter 5 function §6 (*Estructurar el discurso*) from chapter 6 *Tácticas y estrategias pragmáticas* and chapter 7 discourse genres. The live connector/filler/interjection/reported-speech owners supply partial or embedded material, but do not establish full coverage of phone/message exchanges, digression control, interruption/resumption, floor allocation or negotiated closing. No content page or review status changed.

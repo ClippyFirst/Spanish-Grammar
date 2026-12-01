@@ -6,7 +6,7 @@
 
 ## Scope and reading rules
 
-PCIC §5 contains 21 numbered positions. The inventories distinguish A1/A2, B1/B2 and C1/C2 separately; the table below preserves their progression in grouped columns. A dash in the PCIC source is an unpopulated inventory slot at that level, not a missing item in this repository. In particular, §5.20 is unpopulated at all three level bands, and §5.19 is populated only at B1–B2.
+PCIC §5 contains 21 numbered positions. The inventories distinguish A1/A2, B1/B2 and C1/C2 separately; the table below preserves their progression in grouped columns. A dash in the PCIC source is an unpopulated inventory slot at that level, not a missing item in this repository. Both §5.19 and §5.20 are populated at B1–B2 only; §5.20 includes the response formula «De tu parte».
 
 The repository currently has no dedicated social-routines article. The relevant existing pages are:
 
@@ -41,7 +41,7 @@ The repository currently has no dedicated social-routines article. The relevant 
 | 5.17 | Formular buenos deseos | A1: no exponent; A2: luck, travel and meal wishes | B1: wishes for rest, enjoyment, success, travel and recovery; B2: expanded `que...` formulas and more nuanced travel/health wishes | C1: elaborate success/travel wishes; C2: formal and colloquial wishes for rest and time away | Not located as a function. |
 | 5.18 | Responder a felicitaciones y buenos deseos | A1: no exponent; A2: `(muchas) gracias` | B1: `igualmente`, `tú también`, `para ti también`; B2: `lo mismo digo`, `eso espero` | C1: `a ver si es verdad`; C2: no additional exponent | Not located as a function. |
 | 5.19 | Enviar y transmitir saludos, recuerdos | No exponent listed at A1/A2 | B1: `recuerdos/saludos a/de...`; B2: relaying greetings, hugs and kisses on someone else's behalf | No exponent listed at C1/C2 | Not located as a function. This function is explicitly populated only at B1–B2 in the PCIC inventory. |
-| 5.20 | — (unpopulated PCIC slot) | No exponent | No exponent | No exponent | Out of scope for exponent mapping: PCIC leaves this numbered slot unpopulated at all levels. Preserve the number only as a source placeholder. |
+| 5.20 | Responder al envío de saludos, recuerdos | No exponent listed at A1/A2 | B1: `De tu parte` | No exponent listed at C1/C2 | Not located as a function. This response routine is explicitly populated only at B1–B2 in the PCIC inventory. |
 | 5.21 | Despedirse | A1: `adiós`, `hasta mañana`, weekday farewells, `chao`; A2: `hasta luego`, written `besos/abrazo` | B1–B2: conversational, telephone and written leave-taking formulas with contact/goodbye intentions | C1: maintaining contact, qualified/extended leave-taking and written formal closure; C2: concise and familiar variants | Not located as a function. Discourse fillers/connectors are not substitutes for leave-taking formulas. |
 
 ## Findings
@@ -50,7 +50,7 @@ The repository currently has no dedicated social-routines article. The relevant 
 2. **The most consequential gaps are complete interactional pairs and sequences:** greeting → response; introduction → response; welcome → response; apology → response; thanks → response; congratulations/wishes → response; and leave-taking.
 3. **Level progression is part of the requirement.** The inventory moves from short conventional formulas at A1–A2 to register-sensitive, affective, honorific, written and elaborated formulas at B1–C2. A single undifferentiated phrase list would not close the gap.
 4. **Do not build 20 standalone pages.** The smallest useful next implementation is one learner-facing social-routines overview, grouped by interactional sequence and level, with precise links to the existing address/interjection/discourse pages. It should mark region/register only where the PCIC or repository sources justify it. Keep §6 discourse-structuring material separate.
-5. **Conservative disposition:** §5.1–5.3 are partial/distributed; §5.4–5.18 and §5.21 have no direct routine owner in the checked tree (with adjacent general resources only); §5.19 is a B1–B2-only gap; §5.20 is an unpopulated source slot, not a repository omission.
+5. **Conservative disposition:** §5.1–5.3 are partial/distributed; §5.4–5.18 and §5.21 have no direct routine owner in the checked tree (with adjacent general resources only); §5.19 and §5.20 are B1–B2-only routine gaps in the repository; the other level bands leave those slots unpopulated in PCIC.
 
 ## Sources
 

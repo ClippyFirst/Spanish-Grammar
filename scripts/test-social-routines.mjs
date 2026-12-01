@@ -16,8 +16,8 @@ for (let n = 1; n <= 21; n += 1) {
 }
 
 assert.match(content, /De tu parte/, 'B1–B2 response to transmitted greetings must be retained');
-assert.match(content, /solo en B1–B2/i, '5.19–5.20 must not be projected onto unpopulated levels');
+assert.match(content, /лише на B1–B2/i, '5.19–5.20 must not be projected onto unpopulated levels');
 assert.match(content, /tú|usted/, 'address-form choices must be explicit');
-assert.match(content, /no implica que una fórmula sea universal/i, 'pragmatic formulas must not be universalized');
+assert.match(content, /не означає, що вона універсальна/i, 'pragmatic formulas must not be universalized');
 
 console.log('social-routines content checks passed');

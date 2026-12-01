@@ -144,3 +144,5 @@ Rechecked PR #33's refined rhythm/pause article against official PCIC §4.1–4.
 
 **Progress correction (2026-12-01):** Corrected the prior §10.9 claim after re-reading the complete PR #33 article body: there is no vowel-quality/reduction/hipoarticulation passage at all. The gap is omission, not compressed wording. A future content addition would need to distinguish B1–B2 clear-vowel orientation, rapid/familiar relaxation and regionally qualified weakening from C1–C2 register-conditioned hipoarticulation. No PR #33 content or dependency was changed. Detailed mapping §10.10 records the correction.
 undefined
+
+**Progress record (2026-12-01):** Completed one bounded PCIC function audit for `Influir en el interlocutor`. The imperative overview and detailed imperative page cover paradigms, pronoun placement and regional address forms; `modality-speech-acts` covers directive illocutionary force and mitigation. Functional coverage remains partial because the full range of requests, permission, prohibition, advice, persuasion and indirect directives is not mapped by level/register. The detailed imperative page remains draft. No content, metadata or status changed.

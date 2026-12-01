@@ -117,3 +117,8 @@
 ## Progress record — 2026-12-01: exact-head QA recheck for PR #32
 
 The current PR #32 HEAD at the start of this checkpoint, `33de816b0061bdf9d6bf5649e735fb440a551814`, has a completed successful QA run: [run 46524600267](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46524600267). This verifies the plan/crosswalk documentation commit that records the live-tree baseline recheck. The earlier crosswalk-only run 46524579224 was cancelled and is not used as evidence. PR #32 remains open/draft and unmerged; this checkpoint does not synchronize dependent PRs #33–37 or verify their exact heads.
+
+
+## Progress record — 2026-12-01: PCIC §4 rhythm/pause source reconciliation
+
+Completed one bounded Task 2 source-audit unit: opened the official PCIC pronunciation inventories for A1–A2, B1–B2 and C1–C2 and reconciled §4.1–4.2 progression. The detailed map now records rhythm, obligatory/virtual/filled pauses, phonological-group boundaries, no-pause syntactic groupings, pause–syntax/information alignment, and level-specific tempo/emotional functions with direct section locators and examples. The rhythm/pause/timing content gap remains open; no article was created and no descriptor was marked covered. Companion commits: detailed mapping a913f031b8846d2bc4fc917dc7749b641fe94798; crosswalk 45f9080a8f80df368703f082ff74bdf735f0118b. Exact-head QA for the resulting plan/crosswalk update must be checked before technical verification is claimed.

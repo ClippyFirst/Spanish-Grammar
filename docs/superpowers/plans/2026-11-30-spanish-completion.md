@@ -150,3 +150,7 @@ undefined
 ## Progress record — 2026-12-01: PCIC function Relacionarse socialmente
 
 Completed a bounded Task 2 function audit against PCIC section 5 at A1–A2, B1–B2 and C1–C2. Existing pages cover address-form paradigms, selected attention-getting interjections, discourse fillers/turn-management and general politeness/mitigation, but not a levelled function-to-exponent map for greetings, introductions, welcomes, apologies, gratitude, condolences, congratulations, good wishes and leave-taking. Disposition remains partial rather than absent; no new standalone article is justified before a descriptor-to-exponent crosswalk is made. Detailed evidence and official source locators are in `PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md` §10.13. No content, metadata or review status changed.
+
+## Progress record — 2026-12-01: PCIC §5 social-routines crosswalk
+
+Produced `docs/audits/current/PCIC-SOCIAL-RELATIONS-CROSSWALK-2026-12-01.md`, a 21-position descriptor-to-exponent map for §5 across A1–A2, B1–B2 and C1–C2. It identifies existing partial owners for address forms, interjections, discourse fillers and general speech-act mitigation; most formulaic routines and their response pairs still lack direct learner-facing owners. The map preserves the source distinction that §5.19 is populated only at B1–B2 and §5.20 is unpopulated at all levels. Recommended smallest content step: one levelled social-routines overview with exact cross-links, not a set of standalone articles. Detailed mapping §10.14 now links the artifact. No content page or review status changed.

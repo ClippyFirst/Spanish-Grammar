@@ -452,3 +452,50 @@ Primary source locators: [PCIC A1–A2, section 5](https://cvc.cervantes.es/ense
 ### 10.14. PCIC function — Relacionarse socialmente: descriptor-to-exponent crosswalk (2026-12-01)
 
 Created the dedicated 21-position crosswalk at `PCIC-SOCIAL-RELATIONS-CROSSWALK-2026-12-01.md`. It maps PCIC §5.1–5.21 across A1–A2, B1–B2 and C1–C2 and distinguishes source-unpopulated cells from repository gaps. Key correction: both §5.19 (sending/transmitting greetings) and §5.20 (responding to transmitted greetings) are populated only at B1–B2; §5.20 includes `De tu parte`. A1–A2 and C1–C2 leave those positions unpopulated. The map rechecks five live owners: address pronouns, interjections, modality/speech acts, discourse fillers and discourse connectors. Existing coverage is partial/distributed for §5.1–5.3; direct learner-facing owners were not found for most other routines, including response pairs, condolences, toasts, congratulations, good wishes and leave-taking. The proposed smallest implementation is one levelled social-routines overview, not 20 separate articles. §6 discourse structuring remains separate. No article body, frontmatter, metadata or review status changed.
+
+
+### 10.15. PCIC Funciones §6 — Estructurar el discurso: 31-position descriptor-to-owner crosswalk (2026-12-01)
+
+**Scope distinction.** This is *chapter 5, function 6* (*Estructurar el discurso*), not *chapter 6, Tácticas y estrategias pragmáticas* (whose §1 separately covers discourse construction/interpretation, markers, deixis, constituent-order shifts and citation procedures). Nor is it PCIC chapter 7 on discourse genres and text products. Keep these inventories related but non-interchangeable.
+
+**Official level availability** below follows the PCIC index; an unlisted level is not inferred as a curricular requirement.
+
+| PCIC function | Official level availability | Relevant live repository owner(s) | Disposition / boundary |
+|---|---|---|---|
+| 6.1 Establish communication and react | A1–A2, B1–B2 | `sentence-structure/interjections.mdx`; `conjunctions/discourse-fillers.mdx` | Partial: attention-getting and reaction forms exist, but no complete paired routine map. |
+| 6.2 Greet and respond to a greeting | A1–A2, B1–B2, C1–C2 | `sentence-structure/social-routines.mdx` | Draft umbrella page includes greetings and responses; not independently reviewed as a full interactional sequence. |
+| 6.3 Ask for a person and respond | A1–A2, B1–B2, C1–C2 | `sentence-structure/social-routines.mdx`; `conjunctions/discourse-fillers.mdx` | Partial: the social-routines page is not a switchboard/telephone exchange guide; response patterns and context need checking. |
+| 6.4 Ask for an extension/room and respond | A1–A2, B1–B2, C1–C2 | No direct owner found in inspected interaction pages | Likely gap: telephone/hotel transactional formulae are not supplied by general connectors. |
+| 6.5 Ask whether a message can be left | A1–A2, B1–B2, C1–C2 | No direct owner found in inspected interaction pages | Likely gap: message-taking and permission/availability pair not mapped. |
+| 6.6 Ask about the general state of things and respond | B1–B2, C1–C2 | `sentence-structure/social-routines.mdx`; `conjunctions/discourse-fillers.mdx` | Partial: greeting/reaction and discourse markers are adjacent, but no levelled state-of-affairs exchange is taught. |
+| 6.7 Ask someone to begin a story and react | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx` | Partial: `a ver`, `bueno`, `pues` organize interaction; no dedicated prompt/response sequence. |
+| 6.8 Introduce the topic of a story and react | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx`; `conjunctions/discourse-connectors.mdx` | Partial: topic-opening markers are represented only selectively; reactions and level progression remain unmapped. |
+| 6.9 Indicate that one follows a story with interest | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx`; `sentence-structure/interjections.mdx` | Partial: attention/reaction markers occur, but the listener-feedback function needs its own explicit contrast with attention-getting. |
+| 6.10 Control the interlocutor's attention | B1–B2, C1–C2 | `sentence-structure/interjections.mdx`; `conjunctions/discourse-fillers.mdx` | Partial: `mira`/`oye` are noted as attention and turn-management forms; context/register distinctions need descriptor-level review. |
+| 6.11 Introduce a fact | B1–B2, C1–C2 | `conjunctions/discourse-connectors.mdx` | Partial: connectors organize logical relations, but fact-introducing formulas are not comprehensively mapped. |
+| 6.12 Organize information | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-connectors.mdx` | Partial: additive, contrastive and consequence relations are covered; sequencing, framing and information-structuring devices are not systematically levelled. |
+| 6.13 Connect elements | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-connectors.mdx`; coordinating-conjunction pages | Embedded coverage: logical connectors and coordination exist, but their PCIC functional progression is not yet cross-mapped. |
+| 6.14 Reformulate what was said | B1–B2, C1–C2 | `conjunctions/discourse-connectors.mdx`; `conjunctions/discourse-fillers.mdx` | Partial: `es decir`/`o sea` are present; clarification, correction and reformulation strategies need differentiation. |
+| 6.15 Highlight an element | B1–B2, C1–C2 | `sentence-structure/emphasis-polarity-focus.mdx`; `sentence-structure/verum-focus.mdx` | Embedded candidate: grammatical focus exists; functional exponent and discourse-position mapping remain open. |
+| 6.16 Introduce other people's words | B1–B2, C1–C2 | `sentence-structure/reported-speech.mdx` | Embedded coverage: reported speech exists; formulaic attribution and source-introduction routines are not exhaustively mapped. |
+| 6.17 Quote | B1–B2, C1–C2 | `sentence-structure/reported-speech.mdx` | Partial: reporting structures exist, but direct quotation, citation framing and discourse function are not fully mapped. |
+| 6.18 Open a digression | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx`; `conjunctions/discourse-connectors.mdx` | Likely gap: no explicit digression-opening/return sequence found in inspected owners. |
+| 6.19 Close a digression | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx`; `conjunctions/discourse-connectors.mdx` | Likely gap: no explicit return-to-main-thread sequence found. |
+| 6.20 Reject a topic or aspect of a topic | B1–B2, C1–C2 | `sentence-structure/modality-speech-acts.mdx` | Partial: mitigation/refusal is adjacent, but topic rejection and negotiation are not mapped as discourse-management functions. |
+| 6.21 Interrupt | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx` | Partial: turn-management is mentioned, but interruption strategies, politeness and response are not taught as a progression. |
+| 6.22 Indicate that discourse can resume | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx` | Likely gap: no explicit resumption-after-interruption inventory found. |
+| 6.23 Ask someone to be quiet | A1–A2, B1–B2, C1–C2 | `sentence-structure/modality-speech-acts.mdx`; `sentence-structure/interjections.mdx` | Partial: directives and interjections are adjacent, but silence-request formulae and register are not mapped. |
+| 6.24 Give someone the floor | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx` | Likely gap: no explicit floor-allocation/hand-over sequence found. |
+| 6.25 Indicate a wish to continue speaking | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx` | Partial: turn-management is described generally, but self-selection/continuation formulae are not mapped. |
+| 6.26 Conclude a story | A1–A2, B1–B2, C1–C2 | `conjunctions/discourse-connectors.mdx`; `sentence-structure/social-routines.mdx` | Partial: connectors and leave-taking are distinct; narrative-closing formulae need explicit treatment. |
+| 6.27 Introduce a new topic | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx`; `conjunctions/discourse-connectors.mdx` | Partial: transition markers exist selectively; topic-shift function and register remain unmapped. |
+| 6.28 Propose closing | A1–A2, B1–B2, C1–C2 | `sentence-structure/social-routines.mdx`; `conjunctions/discourse-fillers.mdx` | Partial: leave-taking and conversational markers exist; proposing closure before leave-taking is distinct. |
+| 6.29 Accept closing | B1–B2 | `sentence-structure/social-routines.mdx` | Partial: response-to-goodbye is not necessarily acceptance of a proposed conversational close. |
+| 6.30 Reject closing by introducing a new topic | B1–B2, C1–C2 | `conjunctions/discourse-fillers.mdx` | Likely gap: no explicit refusal-to-close plus topic-reopening sequence found. |
+| 6.31 Say goodbye and respond to goodbyes | A1–A2, B1–B2 | `sentence-structure/social-routines.mdx` | Draft umbrella owner includes leave-taking, but response pairs and the source's A1–B2-only level range require focused review. |
+
+**Synthesis.** The live connector and filler pages provide real embedded coverage for logical relations, reformulation markers, attention, hesitation and general turn management. The draft social-routines overview supplies adjacent greeting/leave-taking material. These are not enough to claim the full 31-function interaction inventory is covered: telephone/message exchanges, digression management, interruption/resumption, floor allocation, closing negotiation and levelled response pairs remain particularly thin. Treat this as a descriptor-to-owner audit, not a claim-level validation of every example.
+
+**Architecture decision.** Do not create 31 separate articles. The smallest useful next step is a single interaction-management overview or a compact extension of the existing draft social-routines page only if it can stay distinct from logical connectors, discourse fillers and the separate PCIC *Tácticas y estrategias pragmáticas* inventory. Keep chapter 7 discourse genres/macrofunctions separate as well.
+
+Primary locator: [PCIC official index, Funciones §6 and Tácticas y estrategias pragmáticas §1](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm), consulted 2026-12-01.

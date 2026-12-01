@@ -8,7 +8,7 @@
 
 PCIC §5 contains 21 numbered positions. The inventories distinguish A1/A2, B1/B2 and C1/C2 separately; the table below preserves their progression in grouped columns. A dash in the PCIC source is an unpopulated inventory slot at that level, not a missing item in this repository. Both §5.19 and §5.20 are populated at B1–B2 only; §5.20 includes the response formula «De tu parte».
 
-The repository currently has no dedicated social-routines article. The relevant existing pages are:
+The repository now has a draft levelled overview at `src/content/es/sentence-structure/social-routines.mdx`. It maps all 21 functions to selected PCIC exponents and links to specialist pages, but remains `review_status: draft`; this is an umbrella owner, not evidence that every phrase, regional use or pragmatic condition has been independently validated. The row-level dispositions below describe the specialist coverage that existed before this overview was added; read them together with the new draft owner. The relevant existing specialist pages are:
 
 - `src/content/es/pronouns/tu-usted-vosotros-ustedes.mdx`: address pronouns, person/number agreement and regional/social distribution; `review_status: draft`.
 - `src/content/es/sentence-structure/interjections.mdx`: interjections such as `¡eh!` and `¡oye!`, attention-getting and context-sensitive reactions; verified, but not a greeting/apology/thanks inventory.
@@ -59,3 +59,8 @@ The repository currently has no dedicated social-routines article. The relevant 
 - [PCIC — Funciones C1–C2, §5 Relacionarse socialmente](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_c1-c2.htm)
 
 **Verification boundary:** This document was prepared from the official PCIC inventory pages and a direct read of the five current repository owners listed above. It does not verify every proposed formula against RAE/ASALE or corpora, and it does not change any article's review status.
+
+
+## Implementation checkpoint — 2026-12-01: draft levelled overview added
+
+Added `src/content/es/sentence-structure/social-routines.mdx` as the smallest umbrella implementation proposed by this crosswalk. It covers all 21 PCIC §5 positions with selected A1–A2, B1–B2 and C1–C2 examples, preserves source-unpopulated level cells, explicitly keeps §5.19–5.20 at B1–B2 only (including `De tu parte`), and links to the existing address-pronoun, interjection, discourse-filler and speech-act specialist pages. The page remains `review_status: draft`; this does not mark the descriptors fully covered or certify regional frequency/pragmatic appropriateness. A focused regression script is included in repository QA. Exact-head full QA passed on `2232f6cf9ef9266ab42c954dcabe4cc7ee63e72a`: [run 46669351798](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46669351798). QA includes the new content check, typecheck, MDX/table validation, content/link/graph/design audits, build (238 pages), and rendered-navigation audit. No dependent PR #33 was synchronized or modified.

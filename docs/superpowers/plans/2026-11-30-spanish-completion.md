@@ -146,3 +146,7 @@ Rechecked PR #33's refined rhythm/pause article against official PCIC §4.1–4.
 undefined
 
 **Progress record (2026-12-01):** Completed one bounded PCIC function audit for `Influir en el interlocutor`. The imperative overview and detailed imperative page cover paradigms, pronoun placement and regional address forms; `modality-speech-acts` covers directive illocutionary force and mitigation. Functional coverage remains partial because the full range of requests, permission, prohibition, advice, persuasion and indirect directives is not mapped by level/register. The detailed imperative page remains draft. No content, metadata or status changed.
+
+## Progress record — 2026-12-01: PCIC function Relacionarse socialmente
+
+Completed a bounded Task 2 function audit against PCIC section 5 at A1–A2, B1–B2 and C1–C2. Existing pages cover address-form paradigms, selected attention-getting interjections, discourse fillers/turn-management and general politeness/mitigation, but not a levelled function-to-exponent map for greetings, introductions, welcomes, apologies, gratitude, condolences, congratulations, good wishes and leave-taking. Disposition remains partial rather than absent; no new standalone article is justified before a descriptor-to-exponent crosswalk is made. Detailed evidence and official source locators are in `PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md` §10.13. No content, metadata or review status changed.

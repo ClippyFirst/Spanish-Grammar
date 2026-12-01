@@ -19,7 +19,8 @@
     "audit:design:components": "node scripts/audit-design-components.mjs",
     "audit:mdx": "node scripts/audit-mdx-preflight.mjs",
     "audit:tables": "node scripts/audit-mdx-tables.mjs",
-    "qa": "npm run typecheck && npm run audit:mdx && npm run audit:tables && npm run validate && npm run links && npm run audit:graph && npm run audit:design && npm run audit:final && npm run build && npm run audit:rendered-navigation",
+    "test:social-routines": "node scripts/test-social-routines.mjs",
+    "qa": "npm run test:social-routines && npm run typecheck && npm run audit:mdx && npm run audit:tables && npm run validate && npm run links && npm run audit:graph && npm run audit:design && npm run audit:final && npm run build && npm run audit:rendered-navigation",
     "audit:final": "node scripts/audit-final-content.mjs",
     "audit:rendered-navigation": "node scripts/audit-rendered-navigation.mjs"
   },

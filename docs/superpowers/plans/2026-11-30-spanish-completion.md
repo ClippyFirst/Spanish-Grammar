@@ -112,3 +112,8 @@
 - [ ] Record deferred minors and unresolved evidence limits.
 - [ ] Prepare a release-readiness report.
 - [ ] Ask for explicit merge/publish approval; do not merge or deploy before it.
+
+
+## Progress record — 2026-12-01: exact-head QA recheck for PR #32
+
+The current PR #32 HEAD at the start of this checkpoint, `33de816b0061bdf9d6bf5649e735fb440a551814`, has a completed successful QA run: [run 46524600267](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46524600267). This verifies the plan/crosswalk documentation commit that records the live-tree baseline recheck. The earlier crosswalk-only run 46524579224 was cancelled and is not used as evidence. PR #32 remains open/draft and unmerged; this checkpoint does not synchronize dependent PRs #33–37 or verify their exact heads.

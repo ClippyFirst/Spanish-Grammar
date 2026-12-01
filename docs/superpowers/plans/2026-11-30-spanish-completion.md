@@ -154,3 +154,8 @@ Completed a bounded Task 2 function audit against PCIC section 5 at A1–A2, B1�
 ## Progress record — 2026-12-01: PCIC §5 social-routines crosswalk
 
 Produced `docs/audits/current/PCIC-SOCIAL-RELATIONS-CROSSWALK-2026-12-01.md`, a 21-position descriptor-to-exponent map for §5 across A1–A2, B1–B2 and C1–C2. It identifies existing partial owners for address forms, interjections, discourse fillers and general speech-act mitigation; most formulaic routines and their response pairs still lack direct learner-facing owners. The map preserves the source distinction that §5.19 and §5.20 are populated only at B1–B2; §5.20 includes the response formula `De tu parte`, while A1–A2 and C1–C2 leave both positions unpopulated. Recommended smallest content step: one levelled social-routines overview with exact cross-links, not a set of standalone articles. Detailed mapping §10.14 now links the artifact. No content page or review status changed.
+
+
+## Progress record — 2026-12-01: PCIC social-routines overview implementation
+
+Implemented the proposed single levelled overview on the existing PR #32 audit branch. The new draft page maps 21 PCIC §5 functions to selected levelled exponents, preserves the B1–B2-only status of §5.19–5.20, and links to specialist owners rather than duplicating their full teaching content. Added a focused regression check to `npm run qa`; RED was observed on the test-only commit because the article did not yet exist, and the check passed after the page was added. Exact-head full QA passed on `2232f6cf9ef9266ab42c954dcabe4cc7ee63e72a` ([run 46669351798](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46669351798)). The page remains draft; no mass status upgrade or PR #33 synchronization was performed.

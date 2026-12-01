@@ -398,3 +398,14 @@ Re-opened the official PCIC A1–A2, B1–B2 and C1–C2 pronunciation inventori
 | §6 tempo and §7 progression | B1–B2 §4.2.3 names tempo sosegado or andante; C1–C2 §4.2.1–4.2.2 covers emotional/paralinguistic pauses and adaptation of rhythm/tempo to discourse structures. | Andante is now represented without a metronomic claim. The C1–C2 paragraph remains broad and lacks a worked parenthetical/affective example, so advanced discourse use remains partial. |
 
 **Disposition:** the refinement resolves the three previously identified omissions, but does not establish complete PCIC §4 closure. Most important remaining precision item: distinguish the B1–B2 pedagogical descriptor of non-reduced vowels from C1–C2 register-conditioned hipoarticulation; then expand the no-pause inventory and advanced paralinguistic examples if the page's advertised scope requires it. No review-status change is justified. No content branch, base SHA or dependent PR was modified during this audit.
+
+
+### 10.9. PCIC vowel-quality progression: B1–B2 vs C1–C2 (2026-12-01)
+
+Re-opened the official PCIC inventories and checked the exact level descriptors against the rhythm guide's sentence about weakening in fast spontaneous speech.
+
+- **B1–B2 §1.1:** lists *pureza de las vocales (timbre nítido)* and *mantenimiento del timbre en las vocales inacentuadas* (official inventory lines 15–20); §4.1.1 labels the rhythm descriptor *inexistencia de reducción vocálica* (lines 172–175).
+- **B1–B2 §5.1.1:** separately allows relaxation of unstressed vowels in *pronunciación rápida y familiar*, with examples such as *lunes* and *capítulo*, and notes regionally bounded weakening in Mexico's highlands and Andean regions (lines 210–220).
+- **C1–C2 §1.1:** retains clear vowel timbre as a broad articulatory orientation (lines 15–20), while §5.1.1 explicitly contrasts *hiperarticulación* and *hipoarticulación* according to register, social context and communicative setting; spontaneous speech may lose defining vowel features and even elide them (lines 186–199).
+
+**Finding:** the guide's current sentence that weakening may occur in fast spontaneous speech is too compressed: it risks blending the B1–B2 learning target, B1–B2 rapid/familiar relaxation, regionally specified weakening, and C1–C2 register-conditioned hipoarticulation. These are not contradictory descriptors, but different scopes and conditions. Keep the article draft until it distinguishes them explicitly. No article text, review status, or dependent PR branch was changed in this audit pass. Direct source: [PCIC B1–B2](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_b1-b2.htm) and [PCIC C1–C2](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm).

@@ -377,3 +377,8 @@ Read the full draft `fundamentals/rhythm-pauses-timing.mdx` and its link from `a
 - The article remains `review_status: draft`; its own closing note correctly says regional examples and individual claims need further review. This pass did not independently validate every specialist source claim or add audio/listening tasks.
 
 **Disposition:** a useful draft with strong scope discipline, not yet a full exact descriptor closure for PCIC §4. Keep it draft. This audit branch records the review only; it does not modify PR #33 or synchronize the stacked PRs.
+
+
+### 10.7. PR #33 rhythm guide refinement checkpoint (2026-12-01)
+
+On PR #33 branch `content/add-spanish-rhythm-pauses-timing`, content HEAD `d68904922bd396da11cb352d34ab213299dce431`, added three targeted refinements identified in §10.6: (1) an explicit definition of *pausa virtual* as a potential phonological-group boundary whose realization depends on delivery, distinguished from a meaning-contrasting obligatory pause; (2) an enumeration example showing one possible grouping boundary; and (3) the PCIC B1–B2 descriptor *tempo andante*, explained as a moderate-tempo orientation rather than a metronomic rule. The article remains `review_status: draft`; this is a bounded descriptor refinement, not complete claim-level review. The PR #33 branch currently has no check run attached to this exact content HEAD, so the new content has not yet received exact-head repository QA. Do not treat the prior green run on `b873ef...` as verification of these changes. PR #33 remains open/draft and is not synchronized or retargeted in this checkpoint.

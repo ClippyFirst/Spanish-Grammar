@@ -364,3 +364,16 @@ The official PCIC inventories were opened at all three levels and the §4.1–4.
 - [PCIC Pronunciación C1–C2](https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm), §§4.1.1–4.1.2 and §§4.2.1–4.2.2. Its examples cover emotional/paralinguistic pauses, measured public-address tempo and faster parenthetical delivery.
 
 **Coverage decision:** the rhythm/pause/timing domain remains a strong in-scope content gap. Existing filler and punctuation pages cover adjacent phenomena but do not teach the complete descriptor progression. A dedicated owner under fundamentals remains the smallest adequate content architecture for PCIC §4; no article was created in this audit task. Keep intonation (§2), syllable/stress (§3), connected-speech linking (§5.3–5.4) and written punctuation (Orthography §3) separate. PCIC is a pedagogical inventory: its rhythmic descriptions are not a claim that every speaker or variety has identical timing.
+
+
+### 10.6. Bounded source/content review of PR #33 rhythm guide (2026-12-01)
+
+Read the full draft `fundamentals/rhythm-pauses-timing.mdx` and its link from `alphabet-pronunciation.mdx` on PR #33 HEAD `b873ef632f9350950775051f6ae59d7ddc7ad75c`. The article's scope is appropriately separate from spelling/stress, intonation contours and connected-speech resyllabification; it avoids absolute claims about equal syllable duration or the impossibility of vowel weakening, and correctly warns that punctuation is not a mechanical pause instruction. Its examples and the A1–C2 progression broadly align with the PCIC §4 inventories already mapped in §10.4. Related navigation is layout-generated and the overview links to the specialist page rather than duplicating its teaching content.
+
+**Remaining precision gaps before any status upgrade:**
+- PCIC A1–A2 explicitly distinguishes *pausas obligatorias* from *pausas virtuales*. The draft describes meaning-/structure-changing pauses and information-grouping pauses but does not name or define the virtual-pause category explicitly, even though `Vino María // con su hijo` appears as a phonological-group example. Make the mapping visible rather than leaving it implicit.
+- The A1–A2 examples should also represent an enumeration boundary, not only a contrastive `no` and phrase grouping.
+- B1–B2 names a predominant *andante* tempo; the draft gives useful situational tempo guidance but does not teach or name that descriptor. Avoid turning it into a rigid metronomic rule.
+- The article remains `review_status: draft`; its own closing note correctly says regional examples and individual claims need further review. This pass did not independently validate every specialist source claim or add audio/listening tasks.
+
+**Disposition:** a useful draft with strong scope discipline, not yet a full exact descriptor closure for PCIC §4. Keep it draft. This audit branch records the review only; it does not modify PR #33 or synchronize the stacked PRs.

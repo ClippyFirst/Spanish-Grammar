@@ -132,3 +132,8 @@ Completed one bounded Task 3 review of the full draft rhythm/pauses/tempo articl
 ## Progress record — 2026-12-01: PR #33 PCIC rhythm guide refinement
 
 Completed one bounded Task 3 content refinement on the existing PR #33 branch, without synchronizing its stale base. Added an explicit explanation of *pausa virtual*, an enumeration grouping example, and *tempo andante* as a moderate B1–B2 tempo orientation rather than a fixed timing rule. The page remains `review_status: draft`; this is not a full linguistic sign-off. Detailed audit is in `PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md` §10.7 (content HEAD `d68904922bd396da11cb352d34ab213299dce431`). No exact-head QA run is attached to that PR #33 content HEAD, so prior QA at `b873ef...` is not claimed as verification of the new edits. PR #33 remains open/draft, unmerged, and not retargeted.
+
+
+## Progress record — 2026-12-01: PCIC claim-level review of rhythm guide
+
+Rechecked PR #33's refined rhythm/pause article against official PCIC §4.1–4.2 at A1–A2, B1–B2 and C1–C2, plus C1–C2 §5.1.1 for spontaneous hipoarticulation. The three targeted refinements are present, but the guide remains partial: B1–B2's non-reduction descriptor needs explicit separation from C1–C2 register-conditioned vowel weakening; the no-pause list is representative rather than exhaustive; and advanced paralinguistic/parenthetical examples remain broad. Findings and descriptor mapping are recorded in detailed inventory mapping §10.8. No PR #33 content, review status, base or dependent branch was changed. This is a claim-level source cross-check, not linguistic sign-off; exact-head CI for PR #33's content HEAD remains absent.

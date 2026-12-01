@@ -345,3 +345,22 @@ Before implementation, the new owner should:
 - keep phonetic stress, written accentuation, intonation contours and rhythm conceptually separate.
 
 **Decision:** the bounded PCIC §4 gap is now sufficiently specified to support a separate implementation proposal. No article, folder, navigation, taxonomy or content was created or changed in this audit checkpoint.
+
+
+
+### 10.4. PCIC §4 rhythm, pauses and timing — exact level/source reconciliation (2026-12-01)
+
+The official PCIC inventories were opened at all three levels and the §4.1–4.2 descriptors checked directly. The progression is more specific than a generic note about “rhythm” or discourse fillers:
+
+| PCIC descriptor | A1–A2 (direct inventory) | B1–B2 (direct inventory) | C1–C2 (direct inventory) |
+|---|---|---|---|
+| **4.1 Rhythm in spoken language** | Perceive the Spanish tendency toward syllabic rhythm, while treating it as a tendency rather than an absolute isochrony rule; compare rhythmic profiles with other languages. | Notice the lack of systematic vowel reduction and practise simple rhythmic sequences such as proverbs, short poems and popular songs. | Reproduce regular rhythmic models (proverbs, songs, poems, prose) and recognize rhythmic alterations, including shifted stress in songs. |
+| **4.2 Pause types and phonological group** | Distinguish obligatory pauses (meaning/structure and enumeration), virtual pauses, and filled pauses (hesitation vowel eee, nasal hesitation mmm, lengthened esto/este, discourse markers such as pues/bueno, light interjections); introduce the phonological group and its extent. | Avoid pauses inside tightly bound groups (article+noun, noun+adjective, verb+clitic, adverb+verb, preposition+complement, compound tenses and verbal periphrases); align pauses with syntax/information structure, including restrictive vs explanatory relatives. | Interpret paralinguistic/emotional pauses and adapt rhythm/tempo to discourse structure (e.g. slower public address, faster parentheticals). |
+| **Timing / tempo** | Included in the §4 heading, but the A1–A2 §4 inventory focuses on rhythm and pause perception; do not invent a separate tempo rule here. | The inventory names a predominant measured/andante tempo. | The inventory asks learners to adapt tempo to discourse structure and contrasts measured with faster parenthetical delivery. |
+
+**Direct primary-source locators:**
+- [PCIC Pronunciación A1–A2](https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm), §4.1.1 and §§4.2.1–4.2.4. Its examples include *No tenemos que seguir* vs *No, tenemos que seguir* (meaning-changing obligatory pause), *Era alto, rubio, guapo* (enumeration), *Vino María // con su hijo* (virtual pause), and hesitation/filler realizations.
+- [PCIC Pronunciación B1–B2](https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_b1-b2.htm), §§4.1.1–4.1.2 and §§4.2.1–4.2.3. Its no-pause examples cover article+noun, noun+adjective, verb+clitic, preposition+complement, compound forms and periphrases; it explicitly connects pause distribution to syntax/information structure and names an andante tempo.
+- [PCIC Pronunciación C1–C2](https://cvc.cervantes.es/Ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm), §§4.1.1–4.1.2 and §§4.2.1–4.2.2. Its examples cover emotional/paralinguistic pauses, measured public-address tempo and faster parenthetical delivery.
+
+**Coverage decision:** the rhythm/pause/timing domain remains a strong in-scope content gap. Existing filler and punctuation pages cover adjacent phenomena but do not teach the complete descriptor progression. A dedicated owner under fundamentals remains the smallest adequate content architecture for PCIC §4; no article was created in this audit task. Keep intonation (§2), syllable/stress (§3), connected-speech linking (§5.3–5.4) and written punctuation (Orthography §3) separate. PCIC is a pedagogical inventory: its rhythmic descriptions are not a claim that every speaker or variety has identical timing.

@@ -171,3 +171,12 @@ Added §10.16 to the detailed PCIC mapping: a descriptor-to-owner crosswalk for 
 
 
 **Mapping correction (2026-12-01):** During tree-level validation of the new §10.16 crosswalk, the provisional path `sentence-structure/cohesion-reference.mdx` was found not to exist on the audit branch. Removed that non-existent owner reference and recorded that no dedicated cohesion/reference article was found in the inspected content tree; the remaining pronoun and discourse-marker owners are retained as distributed candidates. This correction is documentation-only and does not alter the coverage disposition.
+
+
+## Progress record — 2026-12-02: PCIC Pronunciación §2.1 at B1–B2 and C1–C2
+
+Added §10.17 to `PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md`, reconciling the official levelled inventories with the live 208-article audit tree. The pass separates §2.1 melodic-unit segmentation from contour patterns (§§2.2–2.4) and rhythm/pauses (§4).
+
+At B1–B2, the map records punctuation-to-melody correspondence (colon, semicolon, ellipsis, parentheses/brackets), irregular melodic-unit length in dialogue, and syntax-aligned segmentation for fronted complements, verb-before-subject clauses, subordinates, reduced clauses and parentheticals. At C1–C2, it records reading vs spontaneous speech, text style/register and implicit author intent, segmentation without punctuation, intonation-resolved ambiguity, and the melodic realization of topicalization/focalization.
+
+The inspected owners (`questions.mdx`, `word-order.mdx`, `modality-speech-acts.mdx`, `punctuation-capitalization.mdx`) provide adjacent syntax, punctuation and speech-act coverage but do not demonstrate the full descriptor progression. Disposition remains partial/distributed. PR #35's separate intonation overview is acknowledged as a draft implementation, not counted as full closure. No article body, review status or dependent PR was changed. Official locators: PCIC B1–B2 and C1–C2, Pronunciación §2.1.

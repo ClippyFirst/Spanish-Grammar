@@ -1239,3 +1239,20 @@ The inspected owners establish substantial adjacent coverage:
 **Boundary of the evidence:** these modules do not, in the inspected passages, develop covert citation, echoic allusion, attributed paraphrase, source-responsibility contrasts or a systematic lexical cohesion sequence (repetition → synonymy/hypernymy → forward reference). The presence of *según parece* is evidence of a limited evidential/stance owner, not proof of a complete evidentiality system. The connectors' reformulation class and *o sea* are real reformulation coverage, but do not by themselves establish a full correction/reformulation taxonomy.
 
 **Disposition:** retain the existing PCIC §1.5 and lexical-cohesion partial statuses; do not create duplicate pages or promote these claims to complete. The next useful step is a targeted search of the remaining source modules specifically for attributed paraphrase/source marking and lexical-chain mechanisms, then a claim-level comparison with the PCIC descriptors. No learner-facing article, route, canonical ID or review status changed.
+
+
+## 2026-12-02 follow-up — targeted scan of remaining Spanish discourse-adjacent owners
+
+Extended the content-level review beyond the five previously inspected owners. Read the full learner-facing bodies of:
+
+- `sentence-structure/modality-speech-acts.mdx`
+- `sentence-structure/dislocation.mdx`
+- `sentence-structure/ellipsis.mdx`
+- `sentence-structure/emphasis-polarity-focus.mdx`
+- `sentence-structure/interjections.mdx`
+- `sentence-structure/social-routines.mdx`
+- `sentence-structure/verum-focus.mdx`
+
+The modality/speech-acts page confirms a bounded epistemic/evidential-adjacent owner through `al parecer`, `según parece` and `me parece que`, while explicitly treating these as expressions of information presentation and speaker commitment rather than claiming a complete evidential system. The remaining inspected pages cover their named constructions (dislocation, ellipsis, focus/polarity, interjections, social routines and verum focus); this pass found no developed treatment of covert citation, attributed paraphrase, echoic allusion, source responsibility or a systematic lexical-chain sequence in those bodies.
+
+**Disposition:** this extends the negative evidence across a further seven relevant owners, but it is still a bounded topical scan, not a proof that no such material exists anywhere in all 208 articles. Keep PCIC §1.5 and lexical cohesion partial; preserve all current owners and metadata. The next efficient check is a targeted scan of the remaining content files for source-attribution constructions and lexical-chain examples, rather than creating a new article from a path-name search. No learner-facing article, canonical ID, route or review status changed.

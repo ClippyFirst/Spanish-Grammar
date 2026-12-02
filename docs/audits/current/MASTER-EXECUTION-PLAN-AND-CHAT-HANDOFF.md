@@ -1167,3 +1167,10 @@ The following state was checked directly against GitHub after PRs #33–#37 were
 The exact-HEAD QA results are technical checks only. They do not establish claim-level correctness of the rhythm, resyllabification, intonation, conversation-management or discourse-reference content, and do not authorize changing any article from draft to verified.
 
 **Next audit action:** reconcile the #36/#35 dependency, then independently review the new PCIC content at claim/example level, with particular attention to regional prosody, interactional formulas, register and Ukrainian translations. Keep all new pages draft until that review is documented.
+
+
+## 2026-12-02 crosswalk reconciliation — PCIC social and discourse functions
+
+Rechecked the live detailed PCIC map against the social-routines implementation. The 21-position PCIC §5 *Relacionarse socialmente* crosswalk is now paired with the draft `social-routines.mdx` overview; its level cells preserve source-unpopulated positions, and it remains draft pending formula-level pragmatic/regional review. The separate 31-position PCIC function §6 *Estructurar el discurso* map is already present in detailed-map §10.15, and chapter 6 *Tácticas y estrategias pragmáticas* §1 is separately mapped in §10.16. These are three distinct inventories and must not be conflated.
+
+**Next bounded action:** continue claim-level review of chapter 6 §1 against the actual discourse-filler, discourse-connector, focus, reported-speech and reference page bodies. Prioritise textual deixis, reformulation vs correction, contact-control vs turn-yielding, and covert citation. Do not create another overview or mark the draft social-routines page verified until its formulas have been checked against PCIC and appropriate usage sources. No learner-facing page, canonical ID, route or review status changed in this checkpoint.

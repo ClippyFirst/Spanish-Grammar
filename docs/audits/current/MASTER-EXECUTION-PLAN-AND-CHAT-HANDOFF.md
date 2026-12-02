@@ -1222,3 +1222,20 @@ Enumerated the complete recursive Git tree for the Spanish audit branch (tree re
 The inspected reported-speech pages teach overt quotation/report transformations, and the connectors/fillers teach discourse relations and interactional markers. None of those inspected bodies explicitly teaches covert citation, echoic allusion, attributed paraphrase, source-responsibility or evidential-distance contrasts. The connectors page also does not establish a systematic lexical-chain progression. Do not create a new page or upgrade PCIC §1.5 on this evidence. A full-content search across the repository's source modules is still required; GitHub's code-search endpoint returned zero results for the query set but is treated as inconclusive rather than proof of absence.
 
 **Disposition:** retain §1.5 and lexical cohesion as partial; keep existing owners and canonical IDs unchanged. Next step is a content-level scan of the remaining Spanish module files (not just filenames) for attribution/evidentiality/echoic mention and lexical repetition, synonym chains, hypernymy and forward textual reference. No learner-facing article, route or review status changed.
+
+
+## 2026-12-02 follow-up — source-module claim check for discourse, stance and cohesion
+
+Inspected the full learner-facing bodies of `conjunctions/discourse-connectors.mdx`, `conjunctions/discourse-fillers.mdx`, `sentence-structure/reported-speech.mdx`, `adverbs/focus-and-stance.mdx`, and `sentence-structure/modality-speech-acts.mdx`.
+
+The inspected owners establish substantial adjacent coverage:
+
+- `discourse-connectors` classifies contrast, consequence/inference, addition, explanation/reformulation, exemplification and sequencing; it also distinguishes discourse connectors from syntactic conjunctions and discusses punctuation.
+- `discourse-fillers` covers *bueno, pues, o sea, mira, oye, a ver* and *en plan*, including topic transition, response, reformulation, attention-getting, interaction management, register and regional scope.
+- `reported-speech` teaches overt direct-to-indirect transformations for statements, questions and directives, plus temporal/person/place deixis and speaker perspective.
+- `focus-and-stance` covers focus particles and sentence-level stance adverbs such as *francamente, sinceramente, evidentemente, posiblemente*.
+- `modality-speech-acts` explicitly treats *según parece, al parecer, por lo visto* as expressions that frame information and speaker commitment, with possible evidential/epistemic shades; it correctly warns against classifying every token as a purely evidential marker.
+
+**Boundary of the evidence:** these modules do not, in the inspected passages, develop covert citation, echoic allusion, attributed paraphrase, source-responsibility contrasts or a systematic lexical cohesion sequence (repetition → synonymy/hypernymy → forward reference). The presence of *según parece* is evidence of a limited evidential/stance owner, not proof of a complete evidentiality system. The connectors' reformulation class and *o sea* are real reformulation coverage, but do not by themselves establish a full correction/reformulation taxonomy.
+
+**Disposition:** retain the existing PCIC §1.5 and lexical-cohesion partial statuses; do not create duplicate pages or promote these claims to complete. The next useful step is a targeted search of the remaining source modules specifically for attributed paraphrase/source marking and lexical-chain mechanisms, then a claim-level comparison with the PCIC descriptors. No learner-facing article, route, canonical ID or review status changed.

@@ -1188,3 +1188,14 @@ Re-read the live owners named in detailed-map §10.16: `conjunctions/discourse-c
 - **Information structurers and discourse thread (descriptors 1.1–1.2): partial.** Existing examples of sequencing, framing, and pronoun/demonstrative reference are real owners, but this batch did not establish the complete levelled progression for maintaining topic, lexical chains, digression, ordering, and closure.
 
 **Disposition:** preserve the existing pages as distinct owners; do not create another overview or mark them more complete on the basis of lexical examples alone. Next smallest audit: inspect reported-speech pages for covert citation/attribution/allusion and inspect cohesion/reference owners for lexical chains and forward textual deixis. No learner-facing article, canonical ID, route or review status changed.
+
+
+## 2026-12-02 focused claim audit — reported speech and covert citation (PCIC chapter 6 §1.5)
+
+Re-read `sentence-structure/reported-speech.mdx` and `sentence-structure/reported-speech-review.mdx` against the §10.16 mapping.
+
+- **Direct and indirect reported speech:** present. The overview gives direct → indirect transformations for statements, questions and commands/requests, and explains the change of temporal/deictic reference point. The review page adds tense-perspective contrasts, indirect interrogatives and subjunctive in reported directives. These are substantive owners, not merely keyword matches.
+- **Covert/implicit citation and attribution:** not demonstrated. Neither inspected body explains how a speaker can allude to, echo, paraphrase or implicitly attribute another voice/claim without an overt reporting clause or quotation. There is no contrast among direct quotation, indirect report, attributed paraphrase, free indirect style/echoic mention, and covert citation; nor are source responsibility, evidential distance or stance toward the borrowed proposition taught.
+- **Boundary:** the presence of reported-speech examples does not close PCIC §1.5. The descriptor is levelled at B1–B2 and C1–C2 in the official index; do not invent an A1–A2 requirement. Keep the two existing reported-speech pages as formal owners and avoid creating a duplicate overview. A future addition should be a focused subsection or linked specialist page only if corpus-wide owner search confirms no existing treatment under quotation, attribution, evidentiality or discourse stance.
+
+**Disposition:** §1.5 remains partial. No learner-facing article, canonical ID, route or review status changed. The next bounded check is a repository-wide search for existing attribution/evidentiality/echoic-mention owners before deciding whether any new content is warranted.

@@ -1279,3 +1279,21 @@ The additional pages confirm adjacent grammatical owners for relative reference,
 A fresh read of the open PR #32 metadata confirms that the branch `audit/coverage-benchmark-2026-11-29` currently points to **`87f18a33527ab3e8f6603f31fd716a9713963f9c`**. The earlier handoff value `c334bc3a1a4ffb26ac5186379add8d123495fd89` is not the current PR HEAD and must not be used for exact-head verification. The PR remains open, draft, unmerged and based on `main`.
 
 The current exact HEAD has a completed successful `QA` workflow run for the `pull_request` event. No `push`-event workflow run was returned for this SHA. This is a verification correction only; it does not change the PCIC coverage disposition, learner-facing content, canonical IDs, routes or review status. PR #33 remains separate and untouched.
+
+
+## 2026-12-02 follow-up — additional attribution, cohesion and interaction owners
+
+The branch tree was enumerated recursively at exact PR #32 HEAD: 377 tracked entries, including 214 files under `src/content/` with supported content extensions. The following additional live owners were manually opened in this pass:
+
+- `conjunctions/discourse-connectors.mdx` and `conjunctions/discourse-fillers.mdx`: the former distinguishes contrast, consequence, addition, reformulation, exemplification and sequencing, and notes punctuation/integration differences; the latter covers `bueno`, `pues`, `o sea`, `mira`, `oye` and `a ver` with register, regionality and turn-organization functions. Neither develops source attribution, echoic quotation or a systematic taxonomy of turn-entry/holding/yielding/closure.
+- `sentence-structure/reported-speech.mdx` and `reported-speech-review.mdx`: substantive overt direct/indirect reporting, indirect questions, directives, tense perspective and temporal/spatial deixis are present. The examples do not demonstrate covert citation, attributed paraphrase, echoic allusion, source responsibility or evidential distance.
+- `sentence-structure/modality-speech-acts.mdx` and `adverbs/focus-and-stance.mdx`: epistemic/deontic modality and stance are present; `al parecer`, `según parece`, `por lo visto` and stance adverbs are not by themselves a developed account of who is responsible for a proposition or whose voice is being echoed.
+- `pronouns/demonstrative-pronouns.mdx` and `pronouns/relative-pronouns.mdx`: demonstratives explicitly cover backward discourse reference and relative forms cover antecedent reference, including `lo cual` referring to a prior proposition/situation. These are genuine reference mechanisms, but not a systematic lexical-chain progression or forward textual deixis treatment.
+- `sentence-structure/ellipsis.mdx`, `dislocation.mdx` and `emphasis-polarity-focus.mdx`: cover recoverability, topic/focus organization, clitic resumption and contrastive emphasis. They do not amount to lexical cohesion or covert attribution coverage.
+- `sentence-structure/interjections.mdx` and `social-routines.mdx`: cover interactional reactions and social formulas; the latter remains `draft`. Neither should be upgraded to verified or treated as a full interaction-management inventory on this sample.
+
+**Interpretation:** the inventory confirms multiple adjacent owners, so a new general overview would risk duplication. The remaining issue is depth and explicit distinctions: covert/echoic attribution, attributed paraphrase and source responsibility; systematic lexical repetition/synonym chains and forward textual reference; and a more granular interaction-management account. The inspected modules are a manually reviewed topical sample, not an exhaustive semantic scan of all 214 content files. Do not infer repository-wide absence from this sample, and keep PCIC §1.5 and lexical cohesion partial. No learner-facing content, canonical ID, route or review status changed.
+
+## 2026-12-02 verification correction — current PR #32 exact HEAD
+
+Fresh PR metadata confirms #32 remains open, draft, unmerged and based on `main`, on branch `audit/coverage-benchmark-2026-11-29`. The current HEAD at the time of this audit is `1c9285548c80f587b637f14d2f4f743f3f5dd367`; its `pull_request` workflow `QA` completed successfully (run 46959655509). The older handoff note naming `87f18a33527ab3e8f6603f31fd716a9713963f9c` is superseded by the newer HEAD. PR #33 remains untouched.

@@ -1297,3 +1297,8 @@ The branch tree was enumerated recursively at exact PR #32 HEAD: 377 tracked ent
 ## 2026-12-02 verification correction — current PR #32 exact HEAD
 
 Fresh PR metadata confirms #32 remains open, draft, unmerged and based on `main`, on branch `audit/coverage-benchmark-2026-11-29`. The current HEAD at the time of this audit is `1c9285548c80f587b637f14d2f4f743f3f5dd367`; its `pull_request` workflow `QA` completed successfully (run 46959655509). The older handoff note naming `87f18a33527ab3e8f6603f31fd716a9713963f9c` is superseded by the newer HEAD. PR #33 remains untouched.
+
+
+## 2026-12-02 verification correction — PR #32 latest exact HEAD
+
+A subsequent live PR metadata check supersedes the earlier exact-HEAD note above. PR #32 currently points to `cc9f9be2fb6fc2fae75a5643e0170b9a42b56748` on `audit/coverage-benchmark-2026-11-29`, still open, draft, unmerged and based on `main`. The `pull_request` QA workflow for this exact SHA completed successfully (run 931). The prior recorded SHA `1c9285548c80f587b637f14d2f4f743f3f5dd367` is historical, not the current PR head. PR #33 remains out of scope and untouched. This is a verification-record correction only; no learner-facing content, metadata, canonical ID, route or review status changed.

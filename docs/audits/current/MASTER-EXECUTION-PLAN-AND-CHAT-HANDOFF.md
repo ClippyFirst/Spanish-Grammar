@@ -1302,3 +1302,8 @@ Fresh PR metadata confirms #32 remains open, draft, unmerged and based on `main`
 ## 2026-12-02 verification correction — PR #32 latest exact HEAD
 
 A subsequent live PR metadata check supersedes the earlier exact-HEAD note above. PR #32 currently points to `cc9f9be2fb6fc2fae75a5643e0170b9a42b56748` on `audit/coverage-benchmark-2026-11-29`, still open, draft, unmerged and based on `main`. The `pull_request` QA workflow for this exact SHA completed successfully (run 931). The prior recorded SHA `1c9285548c80f587b637f14d2f4f743f3f5dd367` is historical, not the current PR head. PR #33 remains out of scope and untouched. This is a verification-record correction only; no learner-facing content, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 verification correction — exact current PR #32 HEAD (latest check)
+
+Live PR metadata currently reports HEAD `feaa68dd1dffa56ddb4ecbb286bc3413a00ee731` on `audit/coverage-benchmark-2026-11-29`. PR #32 remains open, draft, unmerged and based on `main`. The `pull_request` QA workflow for this exact SHA completed successfully (run 46970268497). No `push`-event run or combined commit status was returned for this SHA at the time of the check. Earlier recorded HEADs, including `cc9f9be2fb6fc2fae75a5643e0170b9a42b56748`, are historical and must not be used for exact-HEAD verification. PR #33 remains out of scope and untouched. This is a verification-record correction only; no learner-facing content, metadata, canonical ID, route or review status changed.

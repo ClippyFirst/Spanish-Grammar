@@ -921,3 +921,405 @@ The branch `docs/grammar-reference-architecture-2026-10-18` was live at `eea5fa3
 - The pass includes the three article-page role/link edits, claim audit §67, coverage matrix §67, high-risk audit §9, and the handoff checkpoint at that SHA.
 - This QA-result note creates a documentation-only commit; verify CI on the exact new HEAD before reporting the current tip as green.
 - **Next action:** inspect the live markup-normalization backlog and choose one high-risk page with a visible source-level mixed-emphasis candidate. Compare the raw MDX with the normalization plugin and rendered/build expectations before changing anything; do not bulk-rewrite the remaining candidates because the current scanner flags candidates, not proven rendered defects.
+
+
+---
+
+## Cross-repository audit continuation — live handoff (2026-11-30)
+
+This section records the approved parallel coverage/reverse-content audit for the three Ukrainian-language grammar repositories. It is a dated operational snapshot, not a replacement for the historical entries above. Continue on the existing audit branches; do not merge, close, rebase, retarget or alter their base branches without explicit approval.
+
+### Active PR and CI state at handoff
+
+| Repository | Audit PR | State | Base SHA | Current audit HEAD | Exact-HEAD CI |
+|---|---:|---|---|---|---|
+| `ClippyFirst/Portuguese-Grammar` | [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14) | open, draft, unmerged | `a0ddc6db8580aa93e8d14bcf1154d23d3788013b` | `012c58dc995297f1d3625bd3b3665041472dd526` | Reference QA run `46373377348` and Validate Static run `46373377393` were queued when checked. Poll both; do not infer success from earlier SHAs. |
+| `ClippyFirst/French-Grammar` | [#5](https://github.com/ClippyFirst/French-Grammar/pull/5) | open, draft, unmerged | `1359e9c8a0673f2f77b13bbe416a24a2a716b04a` | `8091981d3d37fbd96263811e36334e438b3803af` | No workflow runs were visible for this exact HEAD. Do not report CI green. |
+| `ClippyFirst/Spanish-Grammar` | [#32](https://github.com/ClippyFirst/Spanish-Grammar/pull/32) | open, draft, unmerged | `774c5133fc0297a9e885e95144b237ce875e519a` | `8a2d01e4bc6c5a194e961d6f6eaf9f3cbc3b51be` | QA run `46371856948` completed successfully on this exact HEAD. A handoff-doc update creates a new HEAD; verify the resulting SHA separately. |
+
+All three branches are `audit/coverage-benchmark-2026-11-29`. The recorded base SHAs are unchanged. All PRs remain drafts and unmerged. No `main` branch, article body, article frontmatter, route, redirect or taxonomy implementation was changed during this continuation; changes in this batch are audit documentation only.
+
+### Portuguese-Grammar — completed structural crosswalk through unit 412
+
+The inventory/catalog crosswalk now covers sections A–Q, units 1–412. Current structural totals: **299 dedicated/plausible embedded candidate owners and 113 partial units**. These are not claim-level closure or a quality score.
+
+New sections completed in this continuation:
+- L — mood and modality, units 289–312: 19 candidate owners / 5 partial.
+- M — infinitive, gerund and participle, units 313–340: 25 / 3.
+- N — verbal periphrases and aspectual constructions, units 341–360: 18 / 2.
+- O — `se` and related constructions, units 361–373: 13 / 0.
+- P — negation, units 374–390: 14 / 3.
+- Q — questions and interrogatives, units 391–412: 20 / 2.
+
+Concrete findings to retain:
+- The `comecar-a` catalog title advertises começar a / continuar a / deixar de, but the selected page body explains only começar a. Treat this as a real catalog/body mismatch; do not count a title as substantive coverage.
+- `infinitival-reduced-clauses`, `gerundial-reduced-clauses` and `modal-clauses` have catalog rows while their module entries are marked `status: draft`. The inspected loader selects pages by catalog ID from all modules without filtering editorial status. This is a publication-policy question; no code was changed.
+- Draft rhetorical-question and sentence-type/intonation pages are similarly catalog-linked despite `status: draft`.
+- The next structural section is R, sentence structure and syntax (unit 413 onward). Keep syntax, information structure, clitic order, ellipsis, subordination and discourse functions distinct.
+
+### French-Grammar — reverse-content audit expanded
+
+The reverse-content disposition document now records further source-to-canonical comparisons. Newly confirmed/high-value findings:
+- `subordination.md` has stale in-body FR-475–FR-484 labels that conflict with the current matrix. These labels must not be copied into frontmatter or used as mapping evidence. A separate FR-485–FR-494 collision had already been recorded in `indirect-speech.md`.
+- `verb-groups.md` concerns morphological conjugation groups I/II/III. Its correct owner is FR-291 `verb-types.md`, not FR-007 `verb-phrase.md` or FR-450 `verb-group-expansion.md` (syntactic groupe verbal). The earlier candidate mapping is corrected in the audit.
+- `complex-sentences.md`, `subordination.md`, `relative-clauses.md` and `temporal-conjunctions.md` contain synthesis, algorithms, examples and exercises not demonstrably preserved by shorter canonical owners.
+- `reading-rules.md` is a cross-topic decoding overview; preserve its integrated reading algorithm while distributing phonological phenomena to the relevant canonical pages.
+- The demonstrative and indefinite pronoun overviews span multiple canonical owners; the two-verb infinitive-pronoun guide is substantially more detailed than the short canonical pronoun-order page. Preserve its clitic-host decision procedure, two-complement cases, faire/laisser/perception examples and Ukrainian contrast.
+- All inspected canonical targets remain `status: review`. No mass status upgrade, article edit, deletion, redirect or route change has been made.
+- Continue reviewing the remaining orphan/review articles by content clusters. Before any migration or retirement, compare unique examples, diagnostics, exercises and Ukrainian contrasts at claim level; do not treat a matrix path as proof of content equivalence.
+
+### Spanish-Grammar — PCIC prosody reassessment
+
+A recursive tree check and body-level lexical search covered all **208 MDX articles** under `src/content/es/`, supplemented by direct inspection of the high-signal pronunciation, spelling, question, tag-question, word-order, interjection and discourse pages.
+
+Current refined assessment:
+- Syllable division, diphthongs, triphthongs and hiatus have real coverage.
+- Written accentuation and stress classes have real but partial coverage; they do not substitute for phrase stress or prosodic phrasing.
+- Intonation appears in question/tag-question and information-structure contexts, but a systematic contour inventory and production/perception progression were not found.
+- Rhythm, pause types, timing/speech rate and phonological groups are a strong likely in-scope gap candidate.
+- Connected-speech resyllabification remains unproven; syllable division in citation forms does not establish running-speech boundary processes.
+- Do not create a new article solely from a keyword scan. First map the exact PCIC descriptors, intended scope and level progression; preserve the distinction between pronunciation, orthography and prosody.
+
+### Next execution order
+
+1. Poll Portuguese Reference QA and Validate Static on exact HEAD `012c58dc995297f1d3625bd3b3665041472dd526`. If either fails, inspect the actual failing step before editing; do not infer grammar failure from infrastructure-only failures.
+2. Continue Portuguese section R from the canonical inventory, beginning at unit 413. Update both the crosswalk and benchmark checkpoint, maintain running totals and distinguish candidate mapping from claim-level closure.
+3. Continue French reverse-content disposition for the remaining review/orphan cluster. Prioritise content likely to be lost on retirement; correct mapping errors in the audit record before considering any content migration.
+4. Continue Spanish PCIC descriptor-to-article mapping and claim-level verification for prosody. Only propose a new article after confirming the descriptor gap against the full inventory and current page bodies.
+5. Keep all edits on the three existing audit branches. No PR merge, main-branch write, route/redirect change, deletion or mass status upgrade without explicit approval.
+
+### Handoff QA rule
+
+This handoff update creates a new documentation-only commit. Verify the exact resulting Spanish audit HEAD and its QA workflow before describing the current tip as green. A successful run on `8a2d01e4bc6c5a194e961d6f6eaf9f3cbc3b51be` does not certify the new handoff commit.
+
+
+## 2026-11-30 continuation checkpoint — three-repository audit
+
+This checkpoint supersedes the earlier Portuguese progress and next-action snapshot above where they conflict. All work remains documentation-only on the existing audit branches.
+
+### Portuguese-Grammar — section AG completed
+
+- Structural crosswalk now covers units **1–813 of 889**.
+- Running totals: **597 dedicated/plausible embedded candidate owners and 216 partial units**. These are structural mappings, not content closure.
+- Section AG (conjunctions/connective expressions, units 782–813) identifies the key taxonomic risk: coordinating conjunctions must be distinguished from mobile connective adverbs and discourse markers. It also records incomplete correlative patterns and four draft-status clause owners.
+- Both INVENTORY-CATALOG-CROSSWALK-2026-11-29.md and REFERENCE-BENCHMARKS-AND-COVERAGE-REASSESSMENT-2026-11-29.md were updated.
+- Next: section AH, interjections and exclamative expressions (units 814–830), then section AI (831–853), followed by AJ (854–889). Structural mapping must still be followed by claim-level review.
+
+### French-Grammar — pronunciation/reading-rule cluster expanded
+
+- Reverse-content disposition now includes a body-level comparison of reading-rules.md, schwa-e-caduc.md, silent-final-consonants.md and silent-final-vowels.md against FR-018/019, FR-027–032.
+- reading-rules.md has a distinct cross-topic decoding algorithm and should not be discarded as a simple duplicate; retain as a concise support overview if useful.
+- The schwa orphan largely overlaps canonical FR-027. The silent-final orphans contain some additional heuristics and practice to migrate selectively.
+- Keep liaison, enchaînement and élision distinct. Do not infer that a final written vowel itself creates liaison.
+- Reverse disposition and benchmark documents were updated. No source article, route, redirect or taxonomy was changed.
+- Next: continue the remaining orphan clusters, prioritising material whose learner-facing diagnostics/examples are not preserved by canonical destinations. Migration/deletion remains separate and requires explicit redirect and route verification.
+
+### Spanish-Grammar — PCIC prosody body verification
+
+- The detailed PCIC map now includes direct body-level verification of the principal pronunciation/prosody candidate pages.
+- Confirmed real coverage: grapheme/phoneme examples, selected consonant/vowel contrasts, syllable division, diphthongs/triphthongs/hiatus and lexical/written stress.
+- Still partial/unproven: phrase stress, melodic-unit segmentation, systematic intonation contours, rhythm, pause types, phonological groups, tempo and connected-speech resyllabification.
+- The strongest gap candidate is rhythm and pauses, already introduced by PCIC at A1–A2. Questions, tag questions and discourse fillers provide local adjacent coverage, not a full prosody curriculum.
+- Updated PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md and PCIC-INVENTORY-CROSSWALK-2026-11-29.md. No article body or architecture was changed.
+- Next: define a bounded page architecture and descriptor-to-owner map before proposing new article content; preserve the distinction between pronunciation, orthography and prosody.
+
+### Live PR and CI snapshot — 2026-11-30
+
+- Portuguese PR [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14): open, draft, unmerged. On branch HEAD e7836f4edc60ae0385ec2d1a30edfe2cd033c2ee, Reference QA run 46383293797 completed successfully; Validate static site run 46383293566 was still in progress at the last poll. Recheck the exact latest HEAD and final run conclusion.
+- French PR [#5](https://github.com/ClippyFirst/French-Grammar/pull/5): open, draft, unmerged. No workflow runs were visible for the current audit branch at the last poll; do not report CI green.
+- Spanish PR [#32](https://github.com/ClippyFirst/Spanish-Grammar/pull/32): open, draft, unmerged. The latest successful QA run 46378191188 was on the previous branch HEAD cad556bef25630aa390a0f92b19c02656c78b8a2, not on the subsequent documentation commit. No run for the then-current HEAD 4c061a4b1a3fc15717ffd9fb794167e49b4d1624 was visible. Recheck; do not report the new tip as green.
+- The above are point-in-time observations. After this handoff commit, re-fetch all three branch SHAs, PR head SHAs and workflow runs before any final status claim.
+
+### Scope and safety
+
+Continue only on audit/coverage-benchmark-2026-11-29. Do not modify main, merge or close PRs, alter article bodies/frontmatter, delete orphan pages, add redirects, or mass-upgrade editorial statuses without a separate explicit approval. Firecrawl is not to be used. Do not describe structural mapping or successful CI as linguistic verification.
+
+
+## 2026-11-30 superseding checkpoint — latest continuation
+
+This section supersedes the earlier 2026-11-30 continuation snapshot above where the Portuguese progress or CI state has changed.
+
+### Updated Portuguese progress
+
+Sections AH and AI are now complete in the structural crosswalk:
+- AH, interjections/exclamatives (814–830): 0 reviewed/published structural closures; 17 partial. The interjections and exclamatives owners, plus focused exclamative/intonation owners, are draft-status.
+- AI, sentence types/polarity/illocutionary force (831–853): 4 dedicated/plausible embedded published owners; 19 partial. Strongest published coverage is declarative baseline, interrogatives, imperative paradigms and negation. Advanced sentence-type distinctions remain partial or draft-status.
+- Cumulative Portuguese progress: units **1–853 of 889**, **601 dedicated/plausible embedded candidate owners and 252 partial units**.
+- Both Portuguese crosswalk and benchmark documents were updated. Next is AJ, additional constituent/discourse structures (854–863), followed by AK and AL.
+
+### Updated exact-head CI snapshot before this handoff update
+
+- Portuguese branch HEAD 96945eaa716607a6a19c23fd8c430b9737e53578: Reference QA run 46383767213 succeeded on exact HEAD. Validate static site run 46383767212 was still running; its static job had completed checkout/Node setup and was installing dependencies. Do not call it green until the exact run concludes successfully.
+- French branch HEAD ec613b35e9a97819ef448ea67976843341d79f07: no workflow runs visible for the branch; no CI claim.
+- Spanish branch HEAD b27d057b6f5c7771d59bba5cf7ecd3d4c8b04d57: QA run 46383515182 succeeded on exact HEAD.
+
+This handoff update itself creates a new Spanish documentation commit. Re-fetch the new Spanish HEAD and its QA run before describing the new tip as green. No PR was merged and all three PRs remain drafts.
+
+
+## 2026-11-30 superseding checkpoint — three-repository continuation
+
+This checkpoint supersedes the earlier 2026-11-30 notes where they describe the Portuguese crosswalk as still ending at unit 853 or the Spanish prosody gap as awaiting the broad body scan. Work remains audit-only on `audit/coverage-benchmark-2026-11-29`; `main` is unchanged, all three PRs remain open/draft/unmerged, and no article body, route, redirect or taxonomy change was made.
+
+### Portuguese-Grammar — structural inventory pass completed
+
+- The incremental `INVENTORY-CATALOG-CROSSWALK-2026-11-29.md` now covers all **889/889** canonical inventory units through sections AJ–AL.
+- Final structural disposition: **604 dedicated/plausible embedded candidate owners; 285 partial units**. This is not claim-level linguistic closure.
+- Section AJ (854–863): one plausible embedded owner (ellipsis); nine partial.
+- Section AK (864–875): one dedicated owner (compound prepositional locutions); eleven partial.
+- Section AL (876–889): one dedicated/plausible embedded owner (discourse markers); thirteen partial.
+- Correction from the first AL comparison: null direct/oblique objects, null possessors, VP ellipsis, bare nominals and Brazilian topic-subject constructions all have substantive dedicated page bodies in `src/content/pages/core-production-3.ts`, but each is **draft**. The null-subject subtype and secondary-stress candidates are also draft; minimal answers has review/draft candidate bodies that need reconciliation.
+- Latest branch SHA: `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7`; PR #14 remains draft/unmerged.
+- Exact-HEAD CI is **pending**: Reference QA run `46396477893` and Validate static site run `46396477886` are queued on this SHA. Earlier SHA `96945eaa716607a6a19c23fd8c430b9737e53578` passed Reference QA and static validation, but that does not verify the latest documentation commits.
+
+### French-Grammar — two further reverse-content clusters compared
+
+- The reverse disposition register still covers all 54 files outside the forward canonical matrix (49 review, 5 deprecated); this is classification, not permission to delete or redirect.
+- New extraction cluster comparison:
+  - `extraction-long-distance.md` is largely duplicative of canonical FR-735;
+  - `extraction.md` contains useful diagnostic framing (extraction vs inversion/question strategy; extraction vs dislocation) that should be preserved only where absent from FR-735;
+  - FR-688 remains a distinct owner for long-distance dependency/agreement diagnostics.
+- New nominal/verbless utterance cluster comparison:
+  - `nominal-utterances.md` is a cross-topic synthesis of FR-733 (phrase/énoncé), FR-734 (nominal/verbless/elliptical utterances) and FR-458 (recoverable ellipsis);
+  - `verbless-nominal-utterances.md` is a shorter duplicate candidate;
+  - preserve the distinction between a contextually complete verbless utterance and ellipsis requiring recoverable omitted material.
+- **Systemic content-integrity blocker:** literal `§§MDEMPH<number>§§` placeholders occur throughout both clusters and in their canonical destination bodies. The extraction cluster counts are 55/7/46/38 across four files; the utterance cluster counts are 50/6/63/41/20 across five files. These are not learner-facing examples. Verify whether they are literal source tokens or a transformation artifact and restore source material from authoritative references before migration or closure. No replacements were guessed.
+- Latest branch SHA: `c41d25045dbe490e2f22c72a69c6eb8ac95475f8`; PR #5 remains draft/unmerged. No CI run was returned for this latest documentation-only SHA; do not claim current-head CI green.
+
+### Spanish-Grammar — PCIC prosody gap bounded
+
+- The full 208-article body scan and multilingual lexical sweep continue to support rhythm/pauses/timing as the strongest likely in-scope gap.
+- Direct official PCIC checks at A1–A2, B1–B2 and C1–C2 now ground the descriptor progression: rhythm perception/production; obligatory, virtual and filled pauses; phonological-group concept/extent; no-pause syntactic groupings; pause–syntax/information-structure alignment; tempo; paralinguistic/emotional pauses and discourse-sensitive tempo adaptation.
+- A bounded one-page architecture is recorded in `PCIC-DETAILED-INVENTORY-MAPPING-2026-11-29.md`: proposed `src/content/es/fundamentals/rhythm-pauses-timing.mdx`, reusing the existing `fundamentals` category and covering PCIC §4.1–4.2 only. It explicitly excludes detailed intonation contours, lexical stress/tilde, segmental phoneme inventory and connected-speech resyllabification.
+- Existing owners are mapped as partial/distributed: alphabet/pronunciation for selected segmental contrasts; questions/tag questions/speech acts/interjections for local intonation; diphthong/hiatus and accent pages for syllable/lexical stress; discourse fillers for hesitation markers; punctuation for written structure. None closes the rhythm/pause descriptors.
+- Connected-speech resyllabification/linking under PCIC 3.1.2 and 5.3 remains a separate follow-up candidate, not silently bundled into the rhythm article.
+- No new article or taxonomy was created. Latest branch SHA: `87b466dde7663b211eda0414b71b7bdae25af457`; PR #32 remains draft/unmerged. The earlier SHA `728e7de318670993dcaa6e2be9d6acced7e55351` passed QA; no CI run was returned for the latest documentation-only SHA.
+
+### Shared controls and next actions
+
+1. Poll Portuguese exact-HEAD CI and record the final outcomes for `bb7aece5...`.
+2. Continue French reverse-content comparisons in priority order, with the placeholder-token issue treated as a blocker to any content migration; do not change source articles or redirects.
+3. Continue Spanish PCIC descriptor mapping outside pronunciation/prosody; do not implement the proposed rhythm page until the user separately approves content creation.
+4. Update each PR summary/handoff only when exact branch/CI state is verified. Never merge PRs or alter `main` without separate explicit approval.
+
+
+## 2026-11-30 later continuation checkpoint — French quotation cluster and CI follow-up
+
+This checkpoint adds the latest French reverse-content comparison. It does not authorize content migration, redirects, deletion, PR merge or changes to `main`.
+
+### French-Grammar — quotation cluster
+
+- Compared unmapped `quotation.md` and `quoting.md` against canonical FR-620 `quotation-punctuation.md` and FR-057 `direct-indirect-speech-punctuation.md`.
+- FR-620 owns quotation typography (guillemets, spaces, colon, dialogue dash and punctuation); FR-057 owns direct/indirect speech punctuation. The broader `quotation.md` also covers verbatim vs embedded citation, source framing, nested quotation and deictic/pronoun/tense shifts, so its content must be split across quotation and reported-speech owners after exact destination verification. The shorter `quoting.md` is largely duplicative.
+- Literal `§§MDEMPH<number>§§` placeholders were counted in `quotation.md` (26), `quoting.md` (6) and FR-620 (15); FR-057 had none. Together with extraction and nominal-utterance clusters, this confirms the placeholder issue affects multiple canonical and orphan pages. Treat it as a content-integrity blocker; do not invent replacements.
+- Latest French branch SHA at this checkpoint: `8dd15128ae6c4f11a95f9d97b89f2a4df202f960`; PR #5 remains open/draft/unmerged. No workflow run was returned for the latest documentation-only commit.
+
+### Current CI follow-up before this handoff update
+
+- Portuguese exact HEAD `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7`: Reference QA run `46396477893` succeeded; Validate static site run `46396477886` was still in progress at the last poll.
+- Spanish pre-handoff HEAD `cf65a8f6f457a8dc177bd063a1b15b37f6506047`: QA run `46397064028` was in progress. This handoff update advances the Spanish audit branch; verify the workflow on the resulting HEAD before reporting final CI status.
+- All three PRs remain open/draft/unmerged. No merge was performed.
+
+
+## 2026-11-30 final verification checkpoint — CI outcomes
+
+- Portuguese exact branch HEAD `bb7aece5ed2dc93be88c4fd1c27e773275bf42f7` passed both required workflows:
+  - Reference QA `46396477893` — success.
+  - Validate static site `46396477886` — success.
+- Spanish QA run `46397064028` completed successfully on `cf65a8f6f457a8dc177bd063a1b15b37f6506047`. The current Spanish audit branch subsequently advanced with documentation-only handoff updates; no grammar article or code changed after that successful QA. No run was returned for the final handoff-only HEAD.
+- French has no workflow run returned for its latest documentation-only audit commits. CI status is unverified, not green.
+- The three `main` branch SHAs remained unchanged at the last check: Portuguese `a0ddc6db8580aa93e8d14bcf1154d23d3788013b`, French `1359e9c8a0673f2f77b13bbe416a24a2a716b04a`, Spanish `774c5133fc0297a9e885e95144b237ce875e519a`.
+- PR #14 (Portuguese), #5 (French) and #32 (Spanish) remain open, draft and unmerged.
+
+
+## 2026-11-30 continuation checkpoint — PCIC prosody guide and exact-head QA
+
+### Spanish-Grammar — bounded rhythm/pause guide created
+
+- The previously bounded PCIC §4.1–4.2 gap has now been addressed in a separate dependent draft PR: [PR #33 — Add draft guide to Spanish rhythm, pauses and tempo](https://github.com/ClippyFirst/Spanish-Grammar/pull/33).
+- Adds `src/content/es/fundamentals/rhythm-pauses-timing.mdx` and links it from the existing alphabet/pronunciation overview. The page follows the PCIC progression across A1–A2, B1–B2 and C1–C2: rhythm perception/production, pause types, `grupo fónico`, pause–syntax/information-structure alignment, tempo, and paralinguistic/discourse-sensitive pauses.
+- The page remains explicitly `draft`; no taxonomy, canonical IDs or route architecture was added. Connected-speech resyllabification/linking remains a separate follow-up candidate and is not silently bundled into this guide.
+- PR #33 exact HEAD `da259725448ba0bda33716e13d8226097eb47c14` passed the full GitHub Actions QA workflow: run [46453004188](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46453004188). This is a successful build/QA signal, not specialist linguistic sign-off.
+- PR #32 remains the separate structural PCIC crosswalk/audit PR; exact HEAD `bcde9089199133b79768327d26803f01f3219b8c` passed QA run [46397336827](https://github.com/ClippyFirst/Spanish-Grammar/actions/runs/46397336827).
+
+### Current Spanish PR state
+
+- PR #32 — audit/crosswalk, open/draft/unmerged, QA green on exact HEAD.
+- PR #33 — bounded draft guide, open/draft/unmerged, QA green on exact HEAD.
+- Neither PR is merged. The article remains draft; review the source alignment, examples and rendered navigation before any publication-status change.
+
+
+
+## Live refresh — 2026-11-30, PR dependency and exact-HEAD audit
+
+The following state was checked directly against GitHub after PRs #33–#37 were opened. All six PRs remain open, draft and unmerged. Every PR has zero submitted reviews and zero inline review threads.
+
+| PR | Base branch / SHA | Head branch / SHA | Exact-HEAD QA | Integration state |
+|---|---|---|---|---|
+| [#32](https://github.com/ClippyFirst/Spanish-Grammar/pull/32) | `main` / `774c5133fc0297a9e885e95144b237ce875e519a` | `audit/coverage-benchmark-2026-11-29` / `e6a512c4ba3457c3c2492ebcb6d98c803da600c0` | QA success | Mergeable; audit base |
+| [#33](https://github.com/ClippyFirst/Spanish-Grammar/pull/33) | #32 head / `e6a512c4ba3457c3c2492ebcb6d98c803da600c0` | `content/add-spanish-rhythm-pauses-timing` / `b873ef632f9350950775051f6ae59d7ddc7ad75c` | QA success | Mergeable; stacked on #32 |
+| [#34](https://github.com/ClippyFirst/Spanish-Grammar/pull/34) | #33 head / `b873ef632f9350950775051f6ae59d7ddc7ad75c` | `content/add-spanish-connected-speech-resyllabification` / `b269c003cc4a25dc6c5abdef0b845ed2f45b0e9c` | QA success | Mergeable; stacked on #33 |
+| [#35](https://github.com/ClippyFirst/Spanish-Grammar/pull/35) | #34 head / `b269c003cc4a25dc6c5abdef0b845ed2f45b0e9c` | `content/add-spanish-intonation-guide` / `6bf7483c20d10624bdee467577f7015403e76232` | QA success | Mergeable; stacked on #34 |
+| [#36](https://github.com/ClippyFirst/Spanish-Grammar/pull/36) | PR metadata still records prior base SHA `c181d945bb5cae096e382a326d1969dca6f7d942`; current base branch #35 is `6bf7483c20d10624bdee467577f7015403e76232` | `content/add-spanish-conversation-management` / `7d1d06dbec6f9a88bd7e631de919fc35d4ec84f9` | No run on exact current HEAD; earlier QA on `1ceeeb82773a9caa7c2ed95280734a10b3333c16` is historical only | GitHub reports `mergeable: false`; compare against current #35 head is diverged, 11 commits ahead / 7 behind |
+| [#37](https://github.com/ClippyFirst/Spanish-Grammar/pull/37) | #36 head / `7d1d06dbec6f9a88bd7e631de919fc35d4ec84f9` | `content/review-spanish-discourse-reference` / `e754d5c4240b73b802a58fdc4b424ee74102d215` | QA success | Mergeable against the current #36 head; remains dependent on #36 |
+
+**Disposition:** the #32 → #33 → #34 → #35 → #36 → #37 chain is not ready for integration. PR #36 must first be reconciled with the latest #35 base; after that, re-evaluate #37 against the changed #36 head. No branch synchronization, merge, close, retarget or main-branch change was performed in this audit.
+
+The exact-HEAD QA results are technical checks only. They do not establish claim-level correctness of the rhythm, resyllabification, intonation, conversation-management or discourse-reference content, and do not authorize changing any article from draft to verified.
+
+**Next audit action:** reconcile the #36/#35 dependency, then independently review the new PCIC content at claim/example level, with particular attention to regional prosody, interactional formulas, register and Ukrainian translations. Keep all new pages draft until that review is documented.
+
+
+## 2026-12-02 crosswalk reconciliation — PCIC social and discourse functions
+
+Rechecked the live detailed PCIC map against the social-routines implementation. The 21-position PCIC §5 *Relacionarse socialmente* crosswalk is now paired with the draft `social-routines.mdx` overview; its level cells preserve source-unpopulated positions, and it remains draft pending formula-level pragmatic/regional review. The separate 31-position PCIC function §6 *Estructurar el discurso* map is already present in detailed-map §10.15, and chapter 6 *Tácticas y estrategias pragmáticas* §1 is separately mapped in §10.16. These are three distinct inventories and must not be conflated.
+
+**Next bounded action:** continue claim-level review of chapter 6 §1 against the actual discourse-filler, discourse-connector, focus, reported-speech and reference page bodies. Prioritise textual deixis, reformulation vs correction, contact-control vs turn-yielding, and covert citation. Do not create another overview or mark the draft social-routines page verified until its formulas have been checked against PCIC and appropriate usage sources. No learner-facing page, canonical ID, route or review status changed in this checkpoint.
+
+
+## 2026-12-02 claim-level audit — PCIC chapter 6 §1 discourse construction
+
+Re-read the live owners named in detailed-map §10.16: `conjunctions/discourse-connectors.mdx`, `conjunctions/discourse-fillers.mdx`, `adverbs/focus-and-stance.mdx`, `verbs/deictic-motion.mdx`, and `pronouns/demonstrative-pronouns.mdx`. This is a bounded page-body audit, not a complete level-by-level PCIC verification.
+
+- **Textual deixis (descriptor 1.3): partial.** The demonstrative page explicitly extends `este/ese/aquel` from physical distance to discourse distance, including reference to a previously mentioned problem. The deictic-motion page covers spatial/deictic centre shifts for `ir/venir/llevar/traer`. Neither gives a systematic textual-deixis inventory for pointing to preceding/following discourse segments, propositions, or portions of a text; personal and temporal deixis are distributed elsewhere. Retain partial.
+- **Reformulation vs correction (descriptor 1.2 reformulators): partial.** `es decir` and `o sea` are explicitly introduced as explanation/reformulation; `o sea` is also shown as a conversational marker. The pages do not contrast clarification, paraphrase, recapitulation, rectification/correction, and self-repair, nor explain how the marker changes the speaker's commitment to the prior wording. Retain partial.
+- **Contact controllers (descriptor 1.2): partial.** `mira`, `oye`, and `a ver` are described as attention-getting and interaction-organising forms; the page notes possible turn-management. It does not separate checking contact/listener uptake, soliciting feedback, holding the floor, interruption, yielding the turn, and closing an exchange. Retain partial.
+- **Discourse operators (descriptor 1.2): partial.** The focus/stance page explains focus association, scope sensitivity, negative polarity, and sentence-oriented stance adverbs. It does not provide a PCIC-aligned operator inventory or systematic contrasts between operator scope and connective/reformulator scope.
+- **Covert citation (descriptor 1.5): not closed by inspected owners.** The reported-speech pages are listed as candidate owners in §10.16, but were not part of this specific body read; no closure claim is made. The descriptor is officially scoped to B1–B2/C1–C2 only.
+- **Information structurers and discourse thread (descriptors 1.1–1.2): partial.** Existing examples of sequencing, framing, and pronoun/demonstrative reference are real owners, but this batch did not establish the complete levelled progression for maintaining topic, lexical chains, digression, ordering, and closure.
+
+**Disposition:** preserve the existing pages as distinct owners; do not create another overview or mark them more complete on the basis of lexical examples alone. Next smallest audit: inspect reported-speech pages for covert citation/attribution/allusion and inspect cohesion/reference owners for lexical chains and forward textual deixis. No learner-facing article, canonical ID, route or review status changed.
+
+
+## 2026-12-02 focused claim audit — reported speech and covert citation (PCIC chapter 6 §1.5)
+
+Re-read `sentence-structure/reported-speech.mdx` and `sentence-structure/reported-speech-review.mdx` against the §10.16 mapping.
+
+- **Direct and indirect reported speech:** present. The overview gives direct → indirect transformations for statements, questions and commands/requests, and explains the change of temporal/deictic reference point. The review page adds tense-perspective contrasts, indirect interrogatives and subjunctive in reported directives. These are substantive owners, not merely keyword matches.
+- **Covert/implicit citation and attribution:** not demonstrated. Neither inspected body explains how a speaker can allude to, echo, paraphrase or implicitly attribute another voice/claim without an overt reporting clause or quotation. There is no contrast among direct quotation, indirect report, attributed paraphrase, free indirect style/echoic mention, and covert citation; nor are source responsibility, evidential distance or stance toward the borrowed proposition taught.
+- **Boundary:** the presence of reported-speech examples does not close PCIC §1.5. The descriptor is levelled at B1–B2 and C1–C2 in the official index; do not invent an A1–A2 requirement. Keep the two existing reported-speech pages as formal owners and avoid creating a duplicate overview. A future addition should be a focused subsection or linked specialist page only if corpus-wide owner search confirms no existing treatment under quotation, attribution, evidentiality or discourse stance.
+
+**Disposition:** §1.5 remains partial. No learner-facing article, canonical ID, route or review status changed. The next bounded check is a repository-wide search for existing attribution/evidentiality/echoic-mention owners before deciding whether any new content is warranted.
+
+
+## 2026-12-02 focused owner audit — discourse attribution and cohesion
+
+Inspected the live owners mapped to PCIC chapter 6 §1: `conjunctions/discourse-connectors.mdx`, `conjunctions/discourse-fillers.mdx`, `adverbs/focus-and-stance.mdx`, `pronouns/demonstrative-pronouns.mdx`, and the two reported-speech pages.
+
+- **Discourse connectors:** the page has a useful functional inventory (contrast, consequence, addition, reformulation, exemplification and sequencing), examples, punctuation notes and a contrast between discourse connectors and clause-linking forms. It does not distinguish attributed paraphrase, allusion or echoic citation; connector coverage is not citation/attribution coverage.
+- **Fillers and interactional markers:** the page covers *bueno, pues, o sea, mira, oye, a ver*, register, regionality and some turn-management. It does not systematically separate listener-contact checking, feedback solicitation, floor-holding, interruption, turn-yielding and exchange closure. This confirms the earlier partial disposition for contact controllers; no closure upgrade.
+- **Focus/stance adverbs:** the page distinguishes focus-sensitive adverbs from sentence-level stance adverbs and gives epistemic examples (*evidentemente, posiblemente*). It does not teach source attribution or the difference between the speaker's own evidential commitment and a proposition echoed from another voice.
+- **Demonstratives:** *este/ese/aquel* are explicitly extended to discourse distance and previously mentioned content. This is genuine textual-deixis coverage, but it does not yet map forward reference to following discourse segments or lexical chains across a text.
+- **Reported speech:** the two existing pages cover overt direct/indirect reporting, questions, directives, tense perspective and deictic shifts. They still do not demonstrate covert citation, allusive attribution, echoic mention or source-responsibility management.
+- **Cohesion owner boundary:** the chapter map identifies demonstratives and discourse connectors as owners; this pass did not establish a dedicated lexical-chain treatment in the inspected bodies. Do not declare lexical cohesion absent repository-wide on this limited sample, and do not create a new page until the full content tree is searched.
+
+**Disposition:** retain PCIC §1.5 and the related information-structuring descriptors as partial. Existing pages are real owners for overt reporting, discourse connectives, stance and backward textual reference, but they do not close covert citation or lexical-chain progression. Next bounded step: inspect the complete Spanish content tree for terms/owners covering attribution, evidentiality, allusion, echoic mention, lexical repetition, synonym chains and forward textual reference. No learner-facing page, canonical ID, route or review status changed.
+
+
+## 2026-12-02 bounded repository-owner search — covert citation and lexical cohesion
+
+Enumerated the complete recursive Git tree for the Spanish audit branch (tree response was not truncated) and inspected the available relevant owners: `conjunctions/discourse-connectors.mdx`, `conjunctions/discourse-fillers.mdx`, `sentence-structure/reported-speech.mdx`, `sentence-structure/reported-speech-review.mdx`, plus the demonstrative and focus/stance owners reviewed in the preceding claim audit. The tree contains no separately named Spanish article with an obvious path for quotation, attribution, evidentiality, lexical chains or cohesion; this is only a path-level discovery signal, not proof that the concepts are absent from all module files or differently titled pages.
+
+The inspected reported-speech pages teach overt quotation/report transformations, and the connectors/fillers teach discourse relations and interactional markers. None of those inspected bodies explicitly teaches covert citation, echoic allusion, attributed paraphrase, source-responsibility or evidential-distance contrasts. The connectors page also does not establish a systematic lexical-chain progression. Do not create a new page or upgrade PCIC §1.5 on this evidence. A full-content search across the repository's source modules is still required; GitHub's code-search endpoint returned zero results for the query set but is treated as inconclusive rather than proof of absence.
+
+**Disposition:** retain §1.5 and lexical cohesion as partial; keep existing owners and canonical IDs unchanged. Next step is a content-level scan of the remaining Spanish module files (not just filenames) for attribution/evidentiality/echoic mention and lexical repetition, synonym chains, hypernymy and forward textual reference. No learner-facing article, route or review status changed.
+
+
+## 2026-12-02 follow-up — source-module claim check for discourse, stance and cohesion
+
+Inspected the full learner-facing bodies of `conjunctions/discourse-connectors.mdx`, `conjunctions/discourse-fillers.mdx`, `sentence-structure/reported-speech.mdx`, `adverbs/focus-and-stance.mdx`, and `sentence-structure/modality-speech-acts.mdx`.
+
+The inspected owners establish substantial adjacent coverage:
+
+- `discourse-connectors` classifies contrast, consequence/inference, addition, explanation/reformulation, exemplification and sequencing; it also distinguishes discourse connectors from syntactic conjunctions and discusses punctuation.
+- `discourse-fillers` covers *bueno, pues, o sea, mira, oye, a ver* and *en plan*, including topic transition, response, reformulation, attention-getting, interaction management, register and regional scope.
+- `reported-speech` teaches overt direct-to-indirect transformations for statements, questions and directives, plus temporal/person/place deixis and speaker perspective.
+- `focus-and-stance` covers focus particles and sentence-level stance adverbs such as *francamente, sinceramente, evidentemente, posiblemente*.
+- `modality-speech-acts` explicitly treats *según parece, al parecer, por lo visto* as expressions that frame information and speaker commitment, with possible evidential/epistemic shades; it correctly warns against classifying every token as a purely evidential marker.
+
+**Boundary of the evidence:** these modules do not, in the inspected passages, develop covert citation, echoic allusion, attributed paraphrase, source-responsibility contrasts or a systematic lexical cohesion sequence (repetition → synonymy/hypernymy → forward reference). The presence of *según parece* is evidence of a limited evidential/stance owner, not proof of a complete evidentiality system. The connectors' reformulation class and *o sea* are real reformulation coverage, but do not by themselves establish a full correction/reformulation taxonomy.
+
+**Disposition:** retain the existing PCIC §1.5 and lexical-cohesion partial statuses; do not create duplicate pages or promote these claims to complete. The next useful step is a targeted search of the remaining source modules specifically for attributed paraphrase/source marking and lexical-chain mechanisms, then a claim-level comparison with the PCIC descriptors. No learner-facing article, route, canonical ID or review status changed.
+
+
+## 2026-12-02 follow-up — targeted scan of remaining Spanish discourse-adjacent owners
+
+Extended the content-level review beyond the five previously inspected owners. Read the full learner-facing bodies of:
+
+- `sentence-structure/modality-speech-acts.mdx`
+- `sentence-structure/dislocation.mdx`
+- `sentence-structure/ellipsis.mdx`
+- `sentence-structure/emphasis-polarity-focus.mdx`
+- `sentence-structure/interjections.mdx`
+- `sentence-structure/social-routines.mdx`
+- `sentence-structure/verum-focus.mdx`
+
+The modality/speech-acts page confirms a bounded epistemic/evidential-adjacent owner through `al parecer`, `según parece` and `me parece que`, while explicitly treating these as expressions of information presentation and speaker commitment rather than claiming a complete evidential system. The remaining inspected pages cover their named constructions (dislocation, ellipsis, focus/polarity, interjections, social routines and verum focus); this pass found no developed treatment of covert citation, attributed paraphrase, echoic allusion, source responsibility or a systematic lexical-chain sequence in those bodies.
+
+**Disposition:** this extends the negative evidence across a further seven relevant owners, but it is still a bounded topical scan, not a proof that no such material exists anywhere in all 208 articles. Keep PCIC §1.5 and lexical cohesion partial; preserve all current owners and metadata. The next efficient check is a targeted scan of the remaining content files for source-attribution constructions and lexical-chain examples, rather than creating a new article from a path-name search. No learner-facing article, canonical ID, route or review status changed.
+
+
+## 2026-12-02 follow-up — remaining textual-reference owner sample
+
+Extended the bounded source-module scan to six additional relevant bodies:
+
+- `pronouns/relative-pronouns.mdx`
+- `pronouns/demonstrative-pronouns.mdx`
+- `verbs/deictic-motion.mdx`
+- `sentence-structure/compound-complex.mdx`
+- `sentence-structure/reported-speech-review.mdx`
+- `sentence-structure/word-order.mdx`
+
+The additional pages confirm adjacent grammatical owners for relative reference, demonstrative deixis, motion deixis, clause embedding and reported-speech tense/deictic shifts. The reported-speech review provides further overt-report transformations (including `Dijo que venía/vendría al día siguiente`). The scan did not find a developed treatment of covert/echoic attribution, attributed paraphrase, source responsibility or a systematic lexical-chain progression in these inspected bodies.
+
+**Evidence boundary:** this is now a broader topical sample across the discourse, pronoun, verb and sentence-structure areas, but not an exhaustive machine-verified scan of every source module. Token searches are imperfect for concepts expressed without the searched vocabulary. Keep PCIC §1.5 and lexical cohesion partial; do not infer repository-wide absence or create a duplicate overview from this evidence. The next step, if pursued, should be a controlled full-source corpus scan with manual review of positive hits and a recorded file inventory. No learner-facing article, route, canonical ID or review status changed.
+
+
+## 2026-12-02 verification correction — audit PR exact head
+
+A fresh read of the open PR #32 metadata confirms that the branch `audit/coverage-benchmark-2026-11-29` currently points to **`87f18a33527ab3e8f6603f31fd716a9713963f9c`**. The earlier handoff value `c334bc3a1a4ffb26ac5186379add8d123495fd89` is not the current PR HEAD and must not be used for exact-head verification. The PR remains open, draft, unmerged and based on `main`.
+
+The current exact HEAD has a completed successful `QA` workflow run for the `pull_request` event. No `push`-event workflow run was returned for this SHA. This is a verification correction only; it does not change the PCIC coverage disposition, learner-facing content, canonical IDs, routes or review status. PR #33 remains separate and untouched.
+
+
+## 2026-12-02 follow-up — additional attribution, cohesion and interaction owners
+
+The branch tree was enumerated recursively at exact PR #32 HEAD: 377 tracked entries, including 214 files under `src/content/` with supported content extensions. The following additional live owners were manually opened in this pass:
+
+- `conjunctions/discourse-connectors.mdx` and `conjunctions/discourse-fillers.mdx`: the former distinguishes contrast, consequence, addition, reformulation, exemplification and sequencing, and notes punctuation/integration differences; the latter covers `bueno`, `pues`, `o sea`, `mira`, `oye` and `a ver` with register, regionality and turn-organization functions. Neither develops source attribution, echoic quotation or a systematic taxonomy of turn-entry/holding/yielding/closure.
+- `sentence-structure/reported-speech.mdx` and `reported-speech-review.mdx`: substantive overt direct/indirect reporting, indirect questions, directives, tense perspective and temporal/spatial deixis are present. The examples do not demonstrate covert citation, attributed paraphrase, echoic allusion, source responsibility or evidential distance.
+- `sentence-structure/modality-speech-acts.mdx` and `adverbs/focus-and-stance.mdx`: epistemic/deontic modality and stance are present; `al parecer`, `según parece`, `por lo visto` and stance adverbs are not by themselves a developed account of who is responsible for a proposition or whose voice is being echoed.
+- `pronouns/demonstrative-pronouns.mdx` and `pronouns/relative-pronouns.mdx`: demonstratives explicitly cover backward discourse reference and relative forms cover antecedent reference, including `lo cual` referring to a prior proposition/situation. These are genuine reference mechanisms, but not a systematic lexical-chain progression or forward textual deixis treatment.
+- `sentence-structure/ellipsis.mdx`, `dislocation.mdx` and `emphasis-polarity-focus.mdx`: cover recoverability, topic/focus organization, clitic resumption and contrastive emphasis. They do not amount to lexical cohesion or covert attribution coverage.
+- `sentence-structure/interjections.mdx` and `social-routines.mdx`: cover interactional reactions and social formulas; the latter remains `draft`. Neither should be upgraded to verified or treated as a full interaction-management inventory on this sample.
+
+**Interpretation:** the inventory confirms multiple adjacent owners, so a new general overview would risk duplication. The remaining issue is depth and explicit distinctions: covert/echoic attribution, attributed paraphrase and source responsibility; systematic lexical repetition/synonym chains and forward textual reference; and a more granular interaction-management account. The inspected modules are a manually reviewed topical sample, not an exhaustive semantic scan of all 214 content files. Do not infer repository-wide absence from this sample, and keep PCIC §1.5 and lexical cohesion partial. No learner-facing content, canonical ID, route or review status changed.
+
+## 2026-12-02 verification correction — current PR #32 exact HEAD
+
+Fresh PR metadata confirms #32 remains open, draft, unmerged and based on `main`, on branch `audit/coverage-benchmark-2026-11-29`. The current HEAD at the time of this audit is `1c9285548c80f587b637f14d2f4f743f3f5dd367`; its `pull_request` workflow `QA` completed successfully (run 46959655509). The older handoff note naming `87f18a33527ab3e8f6603f31fd716a9713963f9c` is superseded by the newer HEAD. PR #33 remains untouched.
+
+
+## 2026-12-02 verification correction — PR #32 latest exact HEAD
+
+A subsequent live PR metadata check supersedes the earlier exact-HEAD note above. PR #32 currently points to `cc9f9be2fb6fc2fae75a5643e0170b9a42b56748` on `audit/coverage-benchmark-2026-11-29`, still open, draft, unmerged and based on `main`. The `pull_request` QA workflow for this exact SHA completed successfully (run 931). The prior recorded SHA `1c9285548c80f587b637f14d2f4f743f3f5dd367` is historical, not the current PR head. PR #33 remains out of scope and untouched. This is a verification-record correction only; no learner-facing content, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 verification correction — exact current PR #32 HEAD (latest check)
+
+Live PR metadata currently reports HEAD `feaa68dd1dffa56ddb4ecbb286bc3413a00ee731` on `audit/coverage-benchmark-2026-11-29`. PR #32 remains open, draft, unmerged and based on `main`. The `pull_request` QA workflow for this exact SHA completed successfully (run 46970268497). No `push`-event run or combined commit status was returned for this SHA at the time of the check. Earlier recorded HEADs, including `cc9f9be2fb6fc2fae75a5643e0170b9a42b56748`, are historical and must not be used for exact-HEAD verification. PR #33 remains out of scope and untouched. This is a verification-record correction only; no learner-facing content, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 claim-level sample — PCIC §5 level allocation in social-routines.mdx
+
+Compared selected rows of the draft `src/content/es/sentence-structure/social-routines.mdx` against the official PCIC §5 inventories for A1–A2, B1–B2 and C1–C2. This is a bounded level-allocation/source-exponent check, not a full formula-by-formula validation or regional corpus review.
+
+**Confirmed level-allocation defects in the draft table:**
+
+- §5.2 places `Todo va sobre ruedas` and `No estoy en mi mejor momento` in the C1 group, but the PCIC C1–C2 table places both in its C2 column. `No me puedo quejar` appears in both columns and can remain shared if labelled accordingly.
+- §5.3 places `Señora ministra` in the C2 group, but PCIC lists it under C1; the C2 column instead gives `Oye, tu cara me suena` and formal address forms such as `Embajador` / `Su Ilustrísima`.
+- §5.5 places `Me han hablado mucho de ti` in C2, but PCIC lists it under C1; `Por fin te conozco` is C2.
+- §5.10 places `Confío en que sabrá aceptar mis disculpas` in C1, but PCIC lists it under C2. The C1 column includes `Mil perdones` and `No sé qué puedo hacer para reparar / compensar`.
+
+The sample also confirms that the source's empty level cells must remain explicit: PCIC §5.19–5.20 are unpopulated at C1–C2, just as they are at A1–A2; their B1–B2 exponents should not be promoted to the other bands. The current draft's explanatory caveat on empty cells is therefore important.
+
+**Disposition:** keep the page at `review_status: draft`; do not count this implementation as complete or raise its status. Correct the identified level assignments and then continue a row-by-row comparison of every formula and source level before any review promotion. No learner-facing content, frontmatter, metadata, status, route or PR description was changed in this audit. Official evidence: PCIC [A1–A2 §5](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_a1-a2.htm), [B1–B2 §5](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_b1-b2.htm), [C1–C2 §5](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_c1-c2.htm). Relevant C1–C2 source entries include §§5.1–5.5 and 5.10 (official page, social-relations section).

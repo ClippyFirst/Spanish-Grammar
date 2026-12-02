@@ -1307,3 +1307,19 @@ A subsequent live PR metadata check supersedes the earlier exact-HEAD note above
 ## 2026-12-02 verification correction — exact current PR #32 HEAD (latest check)
 
 Live PR metadata currently reports HEAD `feaa68dd1dffa56ddb4ecbb286bc3413a00ee731` on `audit/coverage-benchmark-2026-11-29`. PR #32 remains open, draft, unmerged and based on `main`. The `pull_request` QA workflow for this exact SHA completed successfully (run 46970268497). No `push`-event run or combined commit status was returned for this SHA at the time of the check. Earlier recorded HEADs, including `cc9f9be2fb6fc2fae75a5643e0170b9a42b56748`, are historical and must not be used for exact-HEAD verification. PR #33 remains out of scope and untouched. This is a verification-record correction only; no learner-facing content, metadata, canonical ID, route or review status changed.
+
+
+## 2026-12-02 claim-level sample — PCIC §5 level allocation in social-routines.mdx
+
+Compared selected rows of the draft `src/content/es/sentence-structure/social-routines.mdx` against the official PCIC §5 inventories for A1–A2, B1–B2 and C1–C2. This is a bounded level-allocation/source-exponent check, not a full formula-by-formula validation or regional corpus review.
+
+**Confirmed level-allocation defects in the draft table:**
+
+- §5.2 places `Todo va sobre ruedas` and `No estoy en mi mejor momento` in the C1 group, but the PCIC C1–C2 table places both in its C2 column. `No me puedo quejar` appears in both columns and can remain shared if labelled accordingly.
+- §5.3 places `Señora ministra` in the C2 group, but PCIC lists it under C1; the C2 column instead gives `Oye, tu cara me suena` and formal address forms such as `Embajador` / `Su Ilustrísima`.
+- §5.5 places `Me han hablado mucho de ti` in C2, but PCIC lists it under C1; `Por fin te conozco` is C2.
+- §5.10 places `Confío en que sabrá aceptar mis disculpas` in C1, but PCIC lists it under C2. The C1 column includes `Mil perdones` and `No sé qué puedo hacer para reparar / compensar`.
+
+The sample also confirms that the source's empty level cells must remain explicit: PCIC §5.19–5.20 are unpopulated at C1–C2, just as they are at A1–A2; their B1–B2 exponents should not be promoted to the other bands. The current draft's explanatory caveat on empty cells is therefore important.
+
+**Disposition:** keep the page at `review_status: draft`; do not count this implementation as complete or raise its status. Correct the identified level assignments and then continue a row-by-row comparison of every formula and source level before any review promotion. No learner-facing content, frontmatter, metadata, status, route or PR description was changed in this audit. Official evidence: PCIC [A1–A2 §5](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_a1-a2.htm), [B1–B2 §5](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_b1-b2.htm), [C1–C2 §5](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_c1-c2.htm). Relevant C1–C2 source entries include §§5.1–5.5 and 5.10 (official page, social-relations section).

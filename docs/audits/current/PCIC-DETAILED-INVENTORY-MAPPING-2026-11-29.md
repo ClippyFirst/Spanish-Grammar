@@ -522,3 +522,40 @@ Primary locator: [PCIC official index, Funciones §6 and Tácticas y estrategias
 **Synthesis.** The repository has meaningful formal owners for pronouns/reference, connectors, fillers, focus, reported speech, questions and negation. This does not yet amount to a complete discourse-pragmatic account: textual deixis, information structuring, contact management, covert citation, oriented interrogatives and the theme/rematization contrast remain the most visible depth checks. Do not create one article per descriptor; first reconcile the existing cohesion, filler, focus and speech-act owners, and only then decide whether a compact discourse-pragmatics overview is justified.
 
 **Level/source discipline.** Level availability above follows the official PCIC index. The index lists §1.5 citation procedures only at B1–B2 and C1–C2; do not infer an A1–A2 curricular requirement for that descriptor. The index lists §1.1–1.4 and §1.6–1.7 across all three level bands. Primary locator: [PCIC official index, chapter 6, §1](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm), consulted 2026-12-01.
+
+
+## 10.17. PCIC Pronunciación §2.1 — melodic-unit segmentation at B1–B2 and C1–C2
+
+**Scope.** This pass is limited to PCIC chapter 3, *Pronunciación y prosodia*, heading 2, *La entonación*, descriptor 2.1, *Segmentación del discurso en unidades melódicas*. It is not the separate rhythm/pause inventory (§4), nor a full audit of melodic contours (§§2.2–2.4).
+
+**Official levelled sources**
+- [PCIC B1–B2, Pronunciación, §2.1](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_b1-b2.htm#2)
+- [PCIC C1–C2, Pronunciación, §2.1](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_c1-c2.htm#2)
+- [PCIC official index](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm), confirming the heading and level availability.
+
+### B1–B2 descriptor reconciliation
+
+| PCIC descriptor | Explicit requirement | Existing repository evidence inspected | Disposition |
+|---|---|---|---|
+| 2.1.1 — punctuation correspondence | Relate melodic-unit boundaries to colon, semicolon, ellipsis, parentheses and brackets. The requirement is a spoken/prosodic correspondence, not simply punctuation rules. | `spelling/punctuation-capitalization.mdx` teaches punctuation, vocatives and the fact that a comma is not a direct transcription of a pause. It does not systematically map the listed marks to melodic-unit segmentation in speech. | Partial: orthographic owner exists; prosodic mapping is not demonstrated. |
+| 2.1.2 — dialogue unit length | Recognize and produce greater irregularity in the length of melodic units during dialogue. | `sentence-structure/questions.mdx` covers direct, indirect and echo questions; `modality-speech-acts.mdx` covers speech-act functions. Neither teaches dialogue-length variation as melodic-unit segmentation. | Not demonstrated by the inspected owners. |
+| 2.1.3 — syntax-to-melody correspondence | Identify and produce boundaries with fronted complements (potentially more than one unit), verb-before-subject clauses (one unit), subordinate clauses (boundary between subordinator and subordinate), reduced clauses and parentheticals. | `sentence-structure/word-order.mdx` covers SVO, topicalization, focus and information structure; `questions.mdx` covers question order and intonation; `punctuation-capitalization.mdx` covers written punctuation. These are relevant syntactic/orthographic foundations, but no inspected body provides the PCIC melodic-boundary contrasts or production practice. | Partial/distributed: syntactic structures have owners; their prosodic segmentation does not. |
+
+PCIC's B1–B2 examples make the distinction concrete: `En el río // se veían barcos` versus a single-unit reading; `Vino Isabel` as one unit; `Si quieres // puedes venir` with a boundary between subordinate and main clause; and parenthetical/reduced-clause examples such as `La chica, cansada de llevar tacones, se descalzó en la fiesta`. These should be used as segmentation examples, not reduced to comma-placement rules.
+
+### C1–C2 descriptor reconciliation
+
+| PCIC descriptor | Explicit requirement | Existing repository evidence inspected | Disposition |
+|---|---|---|---|
+| 2.1.1 — intonation in reading | Account for text style/register and the author's implicit intention; compare reading intonation with spontaneous speech; segment units in unpunctuated text while acknowledging interpretive subjectivity. | `punctuation-capitalization.mdx` describes written punctuation; `word-order.mdx` explains information structure. Neither teaches reading-aloud interpretation, unpunctuated-text segmentation or reading/spontaneous-speech contrasts. | Not demonstrated by the inspected owners. |
+| 2.1.2 — syntactic effects of melodic-unit division | Identify and produce patterns where intonation creates/resolves ambiguity and where marked word order signals topicalization or focalization. | `word-order.mdx` covers topicalization and focus syntactically; `questions.mdx` covers question structure. Neither gives prosodic minimal contrasts for syntactic ambiguity or marked-order production. | Partial: syntactic information structure is present; its melodic realization remains unverified. |
+
+PCIC's C1–C2 examples include ambiguity contrasts such as `Es todo un hombre // de las cavernas` versus `Los chicos (//) que estudian (//) aprobarán`, and marked-order patterns such as `A María la atendieron muy bien` (topicalization) and `Mucho pides tú` (focalization). A learner-facing treatment should explain that the boundary can change attachment or interpretation, and that topicalization/focalization has both syntactic and prosodic realization.
+
+### Overall disposition and implementation boundary
+
+- **§2.1 is partially represented, not closed.** Existing questions, word-order and punctuation articles are legitimate adjacent owners, but none of the inspected canonical bodies teaches the levelled melodic-unit segmentation progression.
+- Do not count punctuation knowledge, clause syntax or general intonation orientation as full coverage of §2.1.
+- The separate draft [PR #35 — Intonation and melodic units](https://github.com/ClippyFirst/Spanish-Grammar/pull/35) provides a broad overview and links to specialist pages. Its current article is still a draft; this pass does not certify it as closing every B1–B2/C1–C2 §2.1 descriptor. A follow-up should add the explicit PCIC contrasts above or document why an item is intentionally outside the grammar-reference scope.
+- Keep §2.1 separate from §2.2–2.4 contour inventories and §4 rhythm/pauses/tempo. Do not duplicate those subjects in a single overloaded section.
+- No canonical article body, frontmatter, review status or PR dependency was changed in this audit pass.

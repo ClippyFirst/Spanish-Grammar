@@ -1272,3 +1272,10 @@ Extended the bounded source-module scan to six additional relevant bodies:
 The additional pages confirm adjacent grammatical owners for relative reference, demonstrative deixis, motion deixis, clause embedding and reported-speech tense/deictic shifts. The reported-speech review provides further overt-report transformations (including `Dijo que venía/vendría al día siguiente`). The scan did not find a developed treatment of covert/echoic attribution, attributed paraphrase, source responsibility or a systematic lexical-chain progression in these inspected bodies.
 
 **Evidence boundary:** this is now a broader topical sample across the discourse, pronoun, verb and sentence-structure areas, but not an exhaustive machine-verified scan of every source module. Token searches are imperfect for concepts expressed without the searched vocabulary. Keep PCIC §1.5 and lexical cohesion partial; do not infer repository-wide absence or create a duplicate overview from this evidence. The next step, if pursued, should be a controlled full-source corpus scan with manual review of positive hits and a recorded file inventory. No learner-facing article, route, canonical ID or review status changed.
+
+
+## 2026-12-02 verification correction — audit PR exact head
+
+A fresh read of the open PR #32 metadata confirms that the branch `audit/coverage-benchmark-2026-11-29` currently points to **`87f18a33527ab3e8f6603f31fd716a9713963f9c`**. The earlier handoff value `c334bc3a1a4ffb26ac5186379add8d123495fd89` is not the current PR HEAD and must not be used for exact-head verification. The PR remains open, draft, unmerged and based on `main`.
+
+The current exact HEAD has a completed successful `QA` workflow run for the `pull_request` event. No `push`-event workflow run was returned for this SHA. This is a verification correction only; it does not change the PCIC coverage disposition, learner-facing content, canonical IDs, routes or review status. PR #33 remains separate and untouched.

@@ -1256,3 +1256,19 @@ Extended the content-level review beyond the five previously inspected owners. R
 The modality/speech-acts page confirms a bounded epistemic/evidential-adjacent owner through `al parecer`, `según parece` and `me parece que`, while explicitly treating these as expressions of information presentation and speaker commitment rather than claiming a complete evidential system. The remaining inspected pages cover their named constructions (dislocation, ellipsis, focus/polarity, interjections, social routines and verum focus); this pass found no developed treatment of covert citation, attributed paraphrase, echoic allusion, source responsibility or a systematic lexical-chain sequence in those bodies.
 
 **Disposition:** this extends the negative evidence across a further seven relevant owners, but it is still a bounded topical scan, not a proof that no such material exists anywhere in all 208 articles. Keep PCIC §1.5 and lexical cohesion partial; preserve all current owners and metadata. The next efficient check is a targeted scan of the remaining content files for source-attribution constructions and lexical-chain examples, rather than creating a new article from a path-name search. No learner-facing article, canonical ID, route or review status changed.
+
+
+## 2026-12-02 follow-up — remaining textual-reference owner sample
+
+Extended the bounded source-module scan to six additional relevant bodies:
+
+- `pronouns/relative-pronouns.mdx`
+- `pronouns/demonstrative-pronouns.mdx`
+- `verbs/deictic-motion.mdx`
+- `sentence-structure/compound-complex.mdx`
+- `sentence-structure/reported-speech-review.mdx`
+- `sentence-structure/word-order.mdx`
+
+The additional pages confirm adjacent grammatical owners for relative reference, demonstrative deixis, motion deixis, clause embedding and reported-speech tense/deictic shifts. The reported-speech review provides further overt-report transformations (including `Dijo que venía/vendría al día siguiente`). The scan did not find a developed treatment of covert/echoic attribution, attributed paraphrase, source responsibility or a systematic lexical-chain progression in these inspected bodies.
+
+**Evidence boundary:** this is now a broader topical sample across the discourse, pronoun, verb and sentence-structure areas, but not an exhaustive machine-verified scan of every source module. Token searches are imperfect for concepts expressed without the searched vocabulary. Keep PCIC §1.5 and lexical cohesion partial; do not infer repository-wide absence or create a duplicate overview from this evidence. The next step, if pursued, should be a controlled full-source corpus scan with manual review of positive hits and a recorded file inventory. No learner-facing article, route, canonical ID or review status changed.

@@ -1159,3 +1159,8 @@ This checkpoint supersedes the earlier instruction to wait for separate approval
 - This handoff-only commit advances the PR #33 head. Recheck QA for the exact resulting SHA before describing the new tip as green.
 
 **Next concrete action:** continue the PCIC descriptor map outside the rhythm/pause page. First verify whether connected-speech resyllabification/linking (PCIC 3.1.2 and 5.3) is already covered by any current owner; if not, define its scope separately and distinguish phonetic resyllabification from orthographic syllabification and vowel coalescence. Do not silently fold it into the rhythm article. Keep article status at `draft` until claims, examples, translations and variety labels have been reviewed.
+
+
+## 2026-12-06 QA revalidation checkpoint — PR #33
+
+The current PR tip had no recorded GitHub Actions check-run, despite earlier successful runs on older commits. This checkpoint advances the branch so the pull-request QA workflow can validate the exact current content and navigation state. The article remains draft; no publication or linguistic sign-off is implied. Record the new run and exact tested SHA after completion.

@@ -1207,3 +1207,8 @@ A body-level pass over the existing owners found no immediate need for another s
 
 **Next concrete action:** review the interaction of demonstratives, definite articles and subject-pronoun omission in multi-sentence examples, then make only evidence-backed cross-link or example changes. No new page until a specific PCIC descriptor remains ownerless.
 
+
+
+## 2026-12-06 QA revalidation checkpoint — PR #36
+
+The Ukrainian gloss for *¿A qué te refieres?* was corrected to «Що саме ти маєш на увазі?». The current PR tip previously had no recorded check-run, so this checkpoint advances the branch to trigger full QA on the exact revised content and navigation state. The article remains draft; record the new run and tested SHA after completion.

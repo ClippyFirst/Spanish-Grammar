@@ -1211,4 +1211,4 @@ A body-level pass over the existing owners found no immediate need for another s
 
 ## 2026-12-06 QA revalidation checkpoint — PR #36
 
-The Ukrainian gloss for *¿A qué te refieres?* was corrected to «Що саме ти маєш на увазі?». The current PR tip previously had no recorded check-run, so this checkpoint advances the branch to trigger full QA on the exact revised content and navigation state. The article remains draft; record the new run and tested SHA after completion.
+The Ukrainian gloss for *¿A qué te refieres?* was corrected to «Що саме ти маєш на увазі?». The current PR tip `23edf98d930890dc7169f02d13f59432a689a070` has no recorded workflow run for either `pull_request` or `push`. The repository's `.github/workflows/qa.yml` defines an unrestricted `pull_request` trigger, so the missing run is not explained by a branch or path filter in that workflow. The cause remains undetermined; this documentation-only checkpoint does not itself establish QA success. Keep the article in draft until a full QA run is recorded against the exact content head.

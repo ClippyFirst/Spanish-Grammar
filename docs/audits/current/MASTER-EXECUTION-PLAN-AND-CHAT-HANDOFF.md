@@ -1173,3 +1173,17 @@ The separate PCIC resyllabification gap identified in the prior checkpoint has n
 - This handoff-only commit advances the PR #34 head. Recheck QA on the resulting exact SHA before calling the latest tip green.
 
 **Next concrete action:** continue PCIC mapping beyond syllable structure. Review the intonation and speech-act descriptors against existing question, discourse-marker and prosody owners; identify overlaps before adding any new page. Keep the current pages in draft until claim-level linguistic review and variety labeling are complete.
+
+
+## 2026-11-30 content implementation checkpoint — intonation and melodic units
+
+The PCIC intonation gap identified in the prior checkpoint is now addressed by [PR #35 — Add draft guide to Spanish intonation and melodic units](https://github.com/ClippyFirst/Spanish-Grammar/pull/35).
+
+- Adds `src/content/es/fundamentals/intonation-and-melodic-units.mdx` and links it from the pronunciation overview, questions, tag questions, modality/speech acts, interjections, rhythm and connected-speech pages.
+- Covers PCIC Pronunciación A1–A2, B1–B2 and C1–C2 §§2.1–2.4: melodic units, statement/question/exclamation contours, vocatives, lists, parentheticals, speech acts, reading vs spontaneous speech and regional variation.
+- Explicitly avoids a universal “all yes/no questions rise” rule and records documented variation across Spanish dialects.
+- The page remains `review_status: draft`; no existing grammar-page body was rewritten, and no canonical taxonomy ID or status upgrade was introduced.
+- The content-only exact HEAD `fae98a6fecfe97417cfab2866bb2a6f340fe02c1` passed the full QA workflow (run 46454630177).
+- This handoff-only commit advances the PR #35 head. Recheck QA on the resulting exact SHA before calling the latest tip green.
+
+**Next concrete action:** move beyond the prosody inventory. Use the PCIC functional inventory to map communicative functions to existing grammatical exponents, starting with social interaction and discourse structuring (greetings, address, turn-taking, repair, reformulation and sequencing). Do not create another article until the current owners have been checked at body level and a specific gap is demonstrated.

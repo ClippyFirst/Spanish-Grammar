@@ -55,5 +55,21 @@ if (fs.existsSync(staleComparison)) {
   console.error('FAIL stale source-extension route exists: comparisons/ser-estar.mdx/index.html');
   failures++;
 }
+
+const homepage = path.join(DIST, 'index.html');
+if (fs.existsSync(homepage)) {
+  const html = fs.readFileSync(homepage, 'utf8');
+  const expectedCanonical = `https://clippyfirst.github.io${BASE}/`;
+  for (const marker of [
+    `<link rel="canonical" href="${expectedCanonical}"`,
+    `<meta property="og:url" content="${expectedCanonical}"`,
+  ]) {
+    if (!html.includes(marker)) {
+      console.error('FAIL homepage canonical metadata must include the GitHub Pages base path: ' + marker);
+      failures++;
+    }
+  }
+}
+
 if (!failures) console.log('Rendered navigation audit: all checks passed.');
 process.exitCode = failures ? 1 : 0;

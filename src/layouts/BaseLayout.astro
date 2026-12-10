@@ -32,7 +32,7 @@ const {
 
 const site = Astro.site ?? new URL('https://example.org');
 const siteUrl = (value: string) =>
-  /^https?:\\/\\//i.test(value) ? new URL(value) : new URL(withBase(value), site);
+  (value.startsWith('https://') || value.startsWith('http://')) ? new URL(value) : new URL(withBase(value), site);
 const canonicalUrl = siteUrl(canonical);
 const ogImageUrl = ogImage ? siteUrl(ogImage) : null;
 ---
